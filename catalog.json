@@ -1,0 +1,332 @@
+{
+  "url": "https://jakiesluchawki.github.io/materialy/",
+  "date": "2026-09-06",
+  "apps": [
+    {
+      "id": "gdzie-zaba",
+      "name": "GDZIE ŻABA",
+      "short": "Mała żaba. Dużo skakania.",
+      "color": "frog",
+      "note": "Dotychczasowe materiały są opublikowane pod nazwą ŻabHop. Poniżej prowadzą do nich bezpośrednie linki.",
+      "cover": "https://jakiesluchawki.github.io/zabhop/felt-frog-optimized.jpg",
+      "alt": "Filcowa zielona żaba, bohaterka ŻabHop.",
+      "web": "https://jakiesluchawki.github.io/gdzie-zaba/",
+      "store": "https://apps.apple.com/pl/app/%C5%BCabhop/id6789961777",
+      "library": "https://jakiesluchawki.github.io/zabhop/premiera/",
+      "packs": [
+        {
+          "title": "Hop, w świat",
+          "note": "Pakiet premierowy ŻabHop: grafiki i teksty do ręcznej publikacji.",
+          "gallery": "https://jakiesluchawki.github.io/zabhop/premiera/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/zabhop/premiera/zabhop-premiera.zip?v=20260903-static-v2",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/zabhop/premiera/#posts",
+              "Galeria postów"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/zabhop/premiera/zabhop-stories.zip?v=20260903-static-v2",
+              "5 JPG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/zabhop/premiera/teksty/facebook.txt",
+              "Gotowy tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/zabhop/premiera/teksty/linkedin.txt",
+              "Gotowy tekst"
+            ],
+            [
+              "Opis na Instagram",
+              "https://jakiesluchawki.github.io/zabhop/premiera/teksty/instagram.txt",
+              "TXT"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wiciograwitacja",
+      "name": "WICIOGRAWITACJA",
+      "short": "Jeszcze chwilę pod gwiazdami.",
+      "color": "cosmic",
+      "note": "W App Store: Kosmiczne Laboratorium. Cztery opowieści, gotowe formaty i malarskie tapety.",
+      "cover": "tapety/wiciograwitacja/desktop/21-swiatlo-w-oknie-desktop.png",
+      "alt": "Ciepłe okno obserwatorium pod malarskim nocnym niebem.",
+      "web": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+      "store": "https://apps.apple.com/pl/app/id6808138806",
+      "library": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/",
+      "wallpapers": "tapety/wiciograwitacja/",
+      "packs": [
+        {
+          "title": "Jeszcze chwilę pod gwiazdami",
+          "note": "NOWE · 6 września 2026. Spokojne zaproszenie do jednego pytania i własnej próby.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ]
+        },
+        {
+          "title": "Wspólne odkrywanie",
+          "note": "Ciekawość i wspólna chwila w domowym obserwatorium.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ]
+        },
+        {
+          "title": "Sześć odkryć",
+          "note": "Od masy i lotu po pory roku i fazy Księżyca.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ]
+        },
+        {
+          "title": "Malarskie obserwatorium",
+          "note": "Obrazy, głosy i atmosfera Kosmicznego Laboratorium.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chmurnik",
+      "name": "CHMURNIK",
+      "short": "W tym niebie jest trochę Astry.",
+      "color": "cloud",
+      "note": "Historie powstawania aplikacji, premierowe pakiety i kolekcja tapet. Wszystkie wcześniejsze materiały pozostają w bibliotece CHMURNIKA.",
+      "cover": "https://jakiesluchawki.github.io/chmurnik/premiera/astra/previews/tapety/01-astra-desktop.jpg",
+      "alt": "Pastelowa chmura na fioletowej gwieździe z kolekcji CHMURNIK Astra.",
+      "web": "https://chmurnik.cloud/",
+      "store": "https://apps.apple.com/pl/app/chmurnik/id6782159027",
+      "library": "https://jakiesluchawki.github.io/chmurnik/assetySM/",
+      "wallpaperLinks": [
+        [
+          "Tapety CHMURNIKA",
+          "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-TAPETY-4K.zip",
+          "Istniejący ZIP · 20 PNG"
+        ]
+      ],
+      "packs": [
+        {
+          "title": "W tym niebie jest trochę Astry",
+          "note": "Kampania z 4 września 2026.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/astra/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-PELNY-PAKIET.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-INSTAGRAM.zip",
+              "ZIP"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-10-STORIES-PNG.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-FACEBOOK.zip",
+              "ZIP"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-LINKEDIN.zip",
+              "ZIP"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ]
+        },
+        {
+          "title": "Zaczęło się od kogoś bliskiego",
+          "note": "Osobista historia. Pakiet z 3 września 2026.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/historia/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-pelny-pakiet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-instagram-karuzela.zip",
+              "Karuzela"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-stories-jpg.zip",
+              "JPG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-facebook.zip",
+              "ZIP"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-linkedin.zip",
+              "ZIP"
+            ]
+          ]
+        },
+        {
+          "title": "Mamy to. CHMURNIK w App Store",
+          "note": "Pakiet premierowy z 2 września 2026.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/chmurnik-polska-2026-09-02.zip",
+              "ZIP"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/chmurnik-storki-pl-2026-09-02.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram, Facebook i LinkedIn",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/",
+              "Grafiki i teksty w galerii"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

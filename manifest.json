@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "url": "https://jakiesluchawki.github.io/materialy/",
+  "files": [
+    {
+      "file": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "assets/nunito-latin-ext-variable.woff2",
+      "bytes": 35464,
+      "sha256": "511ce967375fd2d924483d798f1086a533259fc675181f62944ec1176fe8786d"
+    },
+    {
+      "file": "assets/nunito-latin-variable.woff2",
+      "bytes": 39152,
+      "sha256": "20fc9b6fc618e7c3c68d3ac750a2a5dfbceb8521675458d2cea580b5693e4798"
+    },
+    {
+      "file": "assets/style.css",
+      "bytes": 7321,
+      "sha256": "dc01358c602f8c00f1d6c161d4603cfc611f1bee03280652e962eecd859e5f8c"
+    },
+    {
+      "file": "catalog.json",
+      "bytes": 13294,
+      "sha256": "2d282dc47e42ef08c3dedaf198513dbc27b339e8ebf46aec8ced26697f95ef4f"
+    },
+    {
+      "file": "chmurnik/index.html",
+      "bytes": 5296,
+      "sha256": "87068146432acbcd459352bac160fabeafc3866dc8478e7d625beb95848d5096"
+    },
+    {
+      "file": "gdzie-zaba/index.html",
+      "bytes": 3200,
+      "sha256": "cb6502a01e9eda1c04bb8afd23260079610cbcd50ca3a7ce8c49cfafca4761f5"
+    },
+    {
+      "file": "index.html",
+      "bytes": 3255,
+      "sha256": "1812f453d5637bd94e5e5b52234c6bf9685d058ee231292315c620f5d4f5e9d5"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/01-observatory-milky-way-desktop.png",
+      "bytes": 2725907,
+      "sha256": "8d3605762dbac53ee58912a2bed61e1054132e38d93ac458d49ea309041eb445"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/02-earth-twilight-desktop.png",
+      "bytes": 2826289,
+      "sha256": "3cd05fcbd68d02f81da72d5652d4ace5e7eabe8087757bdd010b046203822f4e"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/03-golden-saturn-desktop.png",
+      "bytes": 2874316,
+      "sha256": "ad00daf713f69c229e422db99d4f59d42a206a1df3e2c028445ed32b2ef58bd6"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/04-moon-pine-hills-desktop.png",
+      "bytes": 2477466,
+      "sha256": "870ae16243e744f37b9ac6d69f02ec00c503f6450060d74999381feba7b9cb6a"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/05-luminous-gravity-well-desktop.png",
+      "bytes": 2795283,
+      "sha256": "bf7db13f22ff72d56bfdb1660641901348a4cc5bd8584db9123bce05e83e3e1e"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/06-apollo-lunar-return-desktop.png",
+      "bytes": 3041482,
+      "sha256": "4b24a601f89af2b3021804a60884977f05c609123c93c49a84cdc4bb6263bef8"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/07-voyager-deep-space-desktop.png",
+      "bytes": 2754152,
+      "sha256": "b4d91646c65c0fddb810fbcb5d227fc140fa4856cfefe180d3a2abe94b7a1dca"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/08-galileo-jupiter-desktop.png",
+      "bytes": 2938070,
+      "sha256": "3c6009fb3b64f1279497dfb3d8364766ad31a59a39b99ad448b7171f5e8779fb"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/09-neptune-crescent-desktop.png",
+      "bytes": 2604457,
+      "sha256": "85860d9add8a2b58cbefed43443d02752e0f057c687fc40102a07b99958c99f7"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/10-tilted-uranus-desktop.png",
+      "bytes": 2926361,
+      "sha256": "952f0ca55d5d42c386d8ef239c20e5851f56b075c14487009e746ffd0d7b795f"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/11-four-seasons-desktop.png",
+      "bytes": 2901866,
+      "sha256": "3eb5a58d6bfb167d977578386e632859ede7b6bb1e9f470e92e49739093f6468"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/12-magnetic-silence-desktop.png",
+      "bytes": 2173147,
+      "sha256": "faad8cf6fe3a5962fbb58581f5fd23186b72dc424a1e4d367d17c02072d9b0b1"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/13-blank-star-notebook-desktop.png",
+      "bytes": 2677246,
+      "sha256": "ad022ee6d3d4bf0fffcaf0b1f2384379b58663f5eae25aa8dc72d50c1a81bf33"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/14-lunar-arc-desktop.png",
+      "bytes": 2623988,
+      "sha256": "e2a98fbd30837b2f876d4eada3ff8a4603e1615cd0c127c3e0eb12ee1ee911ee"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/15-curved-space-play-desktop.png",
+      "bytes": 2816804,
+      "sha256": "156f0e4bf162be169a6b43f01876693e0425109a1804f83320036f116cd7e508"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/16-observatory-comet-desktop.png",
+      "bytes": 2723304,
+      "sha256": "e5bc4568cf59d6fba8ffe97248dc1d4f3c27dad4e98bd577e70897b12072cc4d"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/17-amber-venus-desktop.png",
+      "bytes": 2417137,
+      "sha256": "070c96c425dd11e8016d8710dc5a00293e3b8e192aa0c2f41b1d9ef4ba2aa106"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/18-jupiter-storm-desktop.png",
+      "bytes": 2527929,
+      "sha256": "726e9cddbd3828c67d6bde7623dc08dc1f7b4e89a897e976ac16ce6115c70c3f"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/19-saturn-moonrise-desktop.png",
+      "bytes": 2652173,
+      "sha256": "950759645d3df0e6fd933a05e4627ba20316514dfe8d9b1bb82f8a2e86ec99b5"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/20-cosmic-home-desktop.png",
+      "bytes": 2856860,
+      "sha256": "7fea08d4a5be694110a1723e797415cb1875354284ccc9b9a1f3b47b0ed581d1"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/21-swiatlo-w-oknie-desktop.png",
+      "bytes": 2154738,
+      "sha256": "4dfcc324e96f385871f9d00e9a04bd8e8f81513de5a361a2be3042e5339c56bc"
+    },
+    {
+      "file": "tapety/wiciograwitacja/desktop/22-za-ostatnia-planeta-desktop.png",
+      "bytes": 2187548,
+      "sha256": "b1a073afe5acc11b5d2fda4dc87129af3ec17f4d801fe603c4916b38b3d56210"
+    },
+    {
+      "file": "tapety/wiciograwitacja/downloads.json",
+      "bytes": 658,
+      "sha256": "b4ecc360b69e152853bbaed9e7f4123aefb4377cdeb2bd2e0e484bca14d7f5e1"
+    },
+    {
+      "file": "tapety/wiciograwitacja/index.html",
+      "bytes": 25511,
+      "sha256": "df79f162c0057228d766982c1733b45d7b4d047575bb928c07e0357c4051f3e8"
+    },
+    {
+      "file": "tapety/wiciograwitacja/Kosmiczne-Laboratorium-tapety-komputer-2026-09-05.zip",
+      "bytes": 54034194,
+      "sha256": "218d64f247ee5f6672e90dedaa4bf606d578023eca35426e3664958767a17d3e"
+    },
+    {
+      "file": "tapety/wiciograwitacja/Kosmiczne-Laboratorium-tapety-telefon-2026-09-05.zip",
+      "bytes": 54451691,
+      "sha256": "1fc87db35f02d9c5a479c82ecc940904c8902c719c4aad47237d3eacbd65fb82"
+    },
+    {
+      "file": "tapety/wiciograwitacja/manifest.json",
+      "bytes": 15476,
+      "sha256": "5cea12944b10ef46a522c1e54ce46662b2c9fb028a0360dc7ba638f5ad71a57c"
+    },
+    {
+      "file": "tapety/wiciograwitacja/NOWE-TAPETY.txt",
+      "bytes": 371,
+      "sha256": "308e8a2ccd948ff8aa6f8b7c53b7c5f93f0651738c914affe40099a29a27e0ae"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/01-observatory-milky-way-phone.png",
+      "bytes": 2879377,
+      "sha256": "1c4c50aeaa8d768dc4eb9bff04e4bf015cc02928a4d783e080cbbe8dd63547a6"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/02-earth-twilight-phone.png",
+      "bytes": 2721612,
+      "sha256": "e113ff4ad398fa7a40afa333f4a021667c9b28dc4be60c5593ed74ba88bf5754"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/03-golden-saturn-phone.png",
+      "bytes": 2872175,
+      "sha256": "d6337031058e75e7034aa53a4f62ce40bfceafd57481cf706135b89168aecd8c"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/04-moon-pine-hills-phone.png",
+      "bytes": 2545088,
+      "sha256": "2edfa5e3ce48bfbd3c053e8d39cebdd0fb6d9cc62cef1a329ef4a52ca67893a5"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/05-luminous-gravity-well-phone.png",
+      "bytes": 2679112,
+      "sha256": "f209cafd1a18bbe5da50893bfaaee28ee77a87ce681d4fbafbe641614c64ee47"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/06-apollo-lunar-return-phone.png",
+      "bytes": 3018136,
+      "sha256": "54206c94114c821cde7b71833e626eb8f8753c52f2c050c754d670f36a421a4a"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/07-voyager-deep-space-phone.png",
+      "bytes": 2730453,
+      "sha256": "7b1d6d2352c09536a6556242e81e1684e680a9575f61efc38dc2272a6e351ee6"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/08-galileo-jupiter-phone.png",
+      "bytes": 2937935,
+      "sha256": "39a94a22007b28c635ac700b8ab9847ee5321846432263f446bfe0d07e12cdf8"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/09-neptune-crescent-phone.png",
+      "bytes": 2556899,
+      "sha256": "619ca2e5f6a5934709aa573e252e1688e09fae6931274c461d4cd2e9df4ad0a7"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/10-tilted-uranus-phone.png",
+      "bytes": 2835712,
+      "sha256": "92a6c3bebde27a7619cbb9c97d65217b38699b3effc49a7a44f657591b0630ef"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/11-four-seasons-phone.png",
+      "bytes": 2850665,
+      "sha256": "72e05f8bc80eeaab7a33926a15f978893a601ebedfba9625ac5852a766363e41"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/12-magnetic-silence-phone.png",
+      "bytes": 2555147,
+      "sha256": "4d2453b20d550a359e774744e078609cfe6122ded9c6063d510680644ac08523"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/13-blank-star-notebook-phone.png",
+      "bytes": 2649683,
+      "sha256": "91fce83d318996fa57a855ba589edee975c3270898fd80b7904261126b41e507"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/14-lunar-arc-phone.png",
+      "bytes": 2486037,
+      "sha256": "17b675dd87614037b78aa8eb0aed0c13adc7f5ab4278a1207aa8303e8691ec75"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/15-curved-space-play-phone.png",
+      "bytes": 2979517,
+      "sha256": "f17ac6654ef26b753743e8cbb430168e19d28da890d4da02881fabe9b2a8a9f5"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/16-observatory-comet-phone.png",
+      "bytes": 2709344,
+      "sha256": "4be86e75b06b1c754196197b716f6832a6a8ed208f40d52cf61f98c41f4692c1"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/17-amber-venus-phone.png",
+      "bytes": 2561439,
+      "sha256": "3e617974c21408354f7fe58efbc4e88e65e22e804f6b12a9a70c78471ac49eb8"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/18-jupiter-storm-phone.png",
+      "bytes": 2615115,
+      "sha256": "43f45e2d7c6cb50487449f72bb11ac810cf424cc390c3a2a93aca91abc7030e8"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/19-saturn-moonrise-phone.png",
+      "bytes": 2689600,
+      "sha256": "aae2f23ba26a641d7d6be9e3ee5d156cf24958ca859e238854adfefb0a5cb7aa"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/20-cosmic-home-phone.png",
+      "bytes": 2892228,
+      "sha256": "25c3f132c1d39a5d32801c4e138cec869192a82aefab36c7c52e8be07bda03e9"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/21-swiatlo-w-oknie-phone.png",
+      "bytes": 2386428,
+      "sha256": "6b1f8fee2c9600faf99a02224440de9834f4bcd2c1a7504d8ff8c867a9d0fe9f"
+    },
+    {
+      "file": "tapety/wiciograwitacja/phone/22-za-ostatnia-planeta-phone.png",
+      "bytes": 2163248,
+      "sha256": "09b5c108c6f587eda00fbf24ff119c10f17893063b7e874df2281851ab22477b"
+    },
+    {
+      "file": "tapety/wiciograwitacja/Wiciograwitacja-nowe-tapety-2026-09-06.zip",
+      "bytes": 8837380,
+      "sha256": "ef39bf1cb2c82416371cdb9c5d23e4ce15659d399354bd42be56cb553324c0af"
+    },
+    {
+      "file": "wiciograwitacja/index.html",
+      "bytes": 7904,
+      "sha256": "708047d4d0cc99a690b33dcbcede81234141b7608db3c79da5f426f008680a69"
+    }
+  ]
+}
