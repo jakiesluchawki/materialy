@@ -19,8 +19,8 @@
     },
     {
       "file": "assets/style.css",
-      "bytes": 7321,
-      "sha256": "dc01358c602f8c00f1d6c161d4603cfc611f1bee03280652e962eecd859e5f8c"
+      "bytes": 7347,
+      "sha256": "2cf8fcd799d84d3498c5b8fad8cad15724f83eab91d21020b199169b835160f7"
     },
     {
       "file": "catalog.json",
@@ -155,7 +155,7 @@
     {
       "file": "tapety/wiciograwitacja/downloads.json",
       "bytes": 658,
-      "sha256": "b4ecc360b69e152853bbaed9e7f4123aefb4377cdeb2bd2e0e484bca14d7f5e1"
+      "sha256": "3c444d0d102ce375e115011a9b28b483b759c775ef1d215afbd0d8ec05388c8b"
     },
     {
       "file": "tapety/wiciograwitacja/index.html",
@@ -295,7 +295,7 @@
     {
       "file": "tapety/wiciograwitacja/Wiciograwitacja-nowe-tapety-2026-09-06.zip",
       "bytes": 8837380,
-      "sha256": "ef39bf1cb2c82416371cdb9c5d23e4ce15659d399354bd42be56cb553324c0af"
+      "sha256": "4214147905c5f1240e54d9b9a35cd046b99de94273181462a9a36f96f51fcdc6"
     },
     {
       "file": "wiciograwitacja/index.html",
