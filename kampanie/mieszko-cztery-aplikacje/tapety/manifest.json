@@ -1,0 +1,223 @@
+{
+  "project": "Mieszko Mahboob",
+  "collection": "Cztery aplikacje — tapety",
+  "date": "2026-09-07",
+  "status": "sprawdzone pliki do oceny; posty nieopublikowane",
+  "motif_count": 4,
+  "file_count": 8,
+  "generation_tool": "builtin image_gen__imagegen",
+  "composition": "8 odrębnych natywnych generacji. Piony nie są kadrami poziomów. Bez skalowania w górę.",
+  "content_type": "Ilustracje promocyjne AI, nie fotografie ani ekrany aplikacji.",
+  "references": [
+    {
+      "label": "CHMURNIK",
+      "url": "https://chmurnik.cloud/"
+    },
+    {
+      "label": "Kosmiczne Laboratorium",
+      "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+    },
+    {
+      "label": "ŻabHop",
+      "url": "https://jakiesluchawki.github.io/zabhop/"
+    },
+    {
+      "label": "PogodaPark",
+      "url": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+    }
+  ],
+  "files": [
+    {
+      "file": "01-wspolny-horyzont-desktop.png",
+      "motif": "01-wspolny-horyzont",
+      "title": "Cztery światy, jeden horyzont",
+      "orientation": "desktop",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2877966,
+      "sha256": "1f5fbea8982fd42c497623a48ef7f045bf369f325995a5103a88882cd69b4179",
+      "alt": "Spójny krajobraz od pastelowych chmur z okiem przez park rozrywki i żabę z różowym kompasem do nocnego obserwatorium.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": null
+      }
+    },
+    {
+      "file": "01-wspolny-horyzont-phone.png",
+      "motif": "01-wspolny-horyzont",
+      "title": "Cztery światy, jeden horyzont",
+      "orientation": "phone",
+      "width": 941,
+      "height": 1672,
+      "bytes": 2648045,
+      "sha256": "35671dd7ddcc7927afa962411ed512466c49bd0cdb4e09467f49dc8324c0ee86",
+      "alt": "Spójny krajobraz od pastelowych chmur z okiem przez park rozrywki i żabę z różowym kompasem do nocnego obserwatorium.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": "spokojny górny obszar centralny"
+      }
+    },
+    {
+      "file": "02-mapa-ciekawosci-desktop.png",
+      "motif": "02-mapa-ciekawosci",
+      "title": "Mapa ciekawości",
+      "orientation": "desktop",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2888730,
+      "sha256": "758ecd45fca77c054f5fe96b35f5b0c0ddaf83a70c6e6b901be9221a4cb60e85",
+      "alt": "Filcowa wyspa z czterema obszarami połączonymi ścieżkami: chmury i oko, obserwatorium, żaba z kompasem, park z pogodą.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": null
+      }
+    },
+    {
+      "file": "02-mapa-ciekawosci-phone.png",
+      "motif": "02-mapa-ciekawosci",
+      "title": "Mapa ciekawości",
+      "orientation": "phone",
+      "width": 941,
+      "height": 1672,
+      "bytes": 2665747,
+      "sha256": "52f130a08d33585888bc717c9cbdcdc7e17ca2b1b3cd544c4a6640860e8f53cf",
+      "alt": "Filcowa wyspa z czterema obszarami połączonymi ścieżkami: chmury i oko, obserwatorium, żaba z kompasem, park z pogodą.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": "spokojny górny obszar centralny"
+      }
+    },
+    {
+      "file": "03-nocna-pracownia-desktop.png",
+      "motif": "03-nocna-pracownia",
+      "title": "Nocna pracownia",
+      "orientation": "desktop",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2343441,
+      "sha256": "5f1ce9e60ca0de51debc12be46821dee5429b5f385268debb57af49b36b27cb4",
+      "alt": "Nocna pracownia z czterema miniaturami na stole: chmury z okiem, żaba i kompas, park rozrywki z pogodą, obserwatorium.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": null
+      }
+    },
+    {
+      "file": "03-nocna-pracownia-phone.png",
+      "motif": "03-nocna-pracownia",
+      "title": "Nocna pracownia",
+      "orientation": "phone",
+      "width": 941,
+      "height": 1672,
+      "bytes": 2453943,
+      "sha256": "925297ae4b394872030db68dc2a096a48f89550b2f74424fd1dd4be7fb0642e8",
+      "alt": "Nocna pracownia z czterema miniaturami na stole: chmury z okiem, żaba i kompas, park rozrywki z pogodą, obserwatorium.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": "spokojny górny obszar centralny"
+      }
+    },
+    {
+      "file": "04-wyspy-wyobrazni-desktop.png",
+      "motif": "04-wyspy-wyobrazni",
+      "title": "Wyspy wyobraźni",
+      "orientation": "desktop",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2435210,
+      "sha256": "590fbc09436e6f579567860a94c6014d553ffb8640b84dad1e7d6f1a92f73017",
+      "alt": "Cztery wyspy na spokojnym jeziorze, połączone mostkami: chmury i oko, obserwatorium, park z pogodą, żaba z kompasem.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": null
+      }
+    },
+    {
+      "file": "04-wyspy-wyobrazni-phone.png",
+      "motif": "04-wyspy-wyobrazni",
+      "title": "Wyspy wyobraźni",
+      "orientation": "phone",
+      "width": 941,
+      "height": 1672,
+      "bytes": 2498186,
+      "sha256": "6f4efff5350bce62248ca4096b53f808a31e9eafd996d10c5de7e7fbecab5cf0",
+      "alt": "Cztery wyspy na spokojnym jeziorze, połączone mostkami: chmury i oko, obserwatorium, park z pogodą, żaba z kompasem.",
+      "native_generation": true,
+      "upscaled": false,
+      "cropped": false,
+      "visual_qa": {
+        "all_four_projects_recognizable": true,
+        "frog_and_round_pink_compass": true,
+        "observatory_with_warm_window": true,
+        "weather_and_amusement_park": true,
+        "chmurnik_cloud_and_eye": true,
+        "no_app_ui_or_text": true,
+        "unified_scene": true,
+        "clock_area": "spokojny górny obszar centralny"
+      }
+    }
+  ]
+}

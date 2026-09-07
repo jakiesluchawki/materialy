@@ -19,8 +19,8 @@
     },
     {
       "file": "assets/style.css",
-      "bytes": 7793,
-      "sha256": "561698d5419b6c778df7f38d11b52ce9622e730ab739014a709fc057d7bc6d3d"
+      "bytes": 10057,
+      "sha256": "cb9cccc42f676c7bc7bf86d725465d50ec11b13d56b220f880db4a4f55fba5a6"
     },
     {
       "file": "autor/mieszko-kierunek.png",
@@ -28,34 +28,1089 @@
       "sha256": "d5b36da8682e292c7b1af4a349883a2f763e26c6373afcd480817d2fad52b752"
     },
     {
+      "file": "campaigns.json",
+      "bytes": 27475,
+      "sha256": "9fe30481db989d343a4712d84d22f737bf3e7cca0ed92357ff9072a0ea8cf5f5"
+    },
+    {
       "file": "catalog.json",
-      "bytes": 19435,
-      "sha256": "01f9362bf542984cc880b22cb69c3427d0fd67430796bd899194c99d55977737"
+      "bytes": 28240,
+      "sha256": "adb6ccd64a846af4688c5071b29faaf0ef8e2bfdcaea74af1154cb7693b2c7b0"
     },
     {
       "file": "chmurnik/index.html",
-      "bytes": 7372,
-      "sha256": "9c8ff69684b07b619b93d5a5e51795960b8e17fed0192ebff63d48bcac452e1f"
+      "bytes": 7400,
+      "sha256": "49b148e036a6a4d71aa267de9448dc1afb5d3adc100ca11838fe2cd7b8ea5b9b"
     },
     {
       "file": "gdzie-zaba/index.html",
-      "bytes": 3140,
-      "sha256": "41586d0647e8626222ab32231ca7a2979259f061d8ad3f1f1a55c8c4cceeb7d5"
+      "bytes": 5297,
+      "sha256": "96bed7864f0a61516f3d1759714b9740772f21e82f992d73d49065e60e60d529"
     },
     {
       "file": "index.html",
-      "bytes": 4497,
-      "sha256": "e515f16b60ec7e7cc37f8945ad59f13209d542eeae7c0d54334eeb2a78e4442b"
+      "bytes": 5371,
+      "sha256": "d5406607bc4b815af20059312578ac00e90a922e21b9f23f1f0df692036a7c22"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/ALT-TEXT.json",
+      "bytes": 6040,
+      "sha256": "1c117e9210330c5f5dbdf23cac7884ae9512f01316518e68e85953e9b3c67630"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/facebook/okladka.jpg",
+      "bytes": 167449,
+      "sha256": "83575a7fcd5c0435e1b329fbee01c2524450f010df108a425323f05c0e3860eb"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/index.html",
+      "bytes": 17344,
+      "sha256": "709a296aad6ca5cba65bb7759380a68451850044b1162a4cf9bbfb503b8c37a9"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/01.jpg",
+      "bytes": 386748,
+      "sha256": "9664bd591e1b3660c2a1615f5b73a9d414d90c4c38d25bce6c4322caa0f503c0"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/02.jpg",
+      "bytes": 194758,
+      "sha256": "b64bf68273afd3d432cba5e36375f7201b7965c0c2926bcf5d3570d6d0a1546b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/03.jpg",
+      "bytes": 256083,
+      "sha256": "a11e58c198d685785638d4467b262904c280cd3d45353d0dd13df831edcde320"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/04.jpg",
+      "bytes": 195925,
+      "sha256": "ab5352b0f0a300c211074d78ca8eb28a00ed697d613d89d94eb070c0c89a2e9c"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/05.jpg",
+      "bytes": 306948,
+      "sha256": "4d7cccfe60bf231aa4a909a7d270b585f5588ac7aea5a1144174614437c78ad4"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/06.jpg",
+      "bytes": 391550,
+      "sha256": "45b2cb4aa9f4bbbb61961d295cb610fc439ce358d04c3430cc8f0bd0f116cc73"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/07.jpg",
+      "bytes": 350549,
+      "sha256": "8ba7b763ece5c9969b7b3e8c44c0c5e39a685d20d898048ecc9ba288791b1e50"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/08.jpg",
+      "bytes": 389057,
+      "sha256": "5e16de8c6a1696d0d0aca45088967f0a644b3487229e33cd0bb564ef88aad177"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/09.jpg",
+      "bytes": 353135,
+      "sha256": "679e6d332402e38a8d8d6d31bab6496c644243e9698a0fe0d14a3a8e4d9b2260"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/instagram/10.jpg",
+      "bytes": 337015,
+      "sha256": "e5179a0ce28283a2536c035b420bf12228d82182db1760053770d67900f2f8a6"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/linkedin/mieszko-cztery-aplikacje.pdf",
+      "bytes": 3996145,
+      "sha256": "52e053a5f8ad14d9638579d89a6ddf81648e8061c3cd39e05f472795d4c38a6d"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/manifest.json",
+      "bytes": 14715,
+      "sha256": "bf76d114c6a0e6f35edd235a67db3ebe5e873649a7a748e1236b8e9907aeedbc"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/01.jpg",
+      "bytes": 49449,
+      "sha256": "c73d6327bbe36fe3f5a30edf5a2404a856ce13593c8c2eb12c1c98ce02c7c9b7"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/02.jpg",
+      "bytes": 30755,
+      "sha256": "abbb16c03bef1a723e72534dc1f8b9e7cabcfc87ced843299a8e761c79fd02d4"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/03.jpg",
+      "bytes": 33208,
+      "sha256": "1e67f86844af66bc5c37ac845ac5d04be73b729b931975b6124b655c859f052e"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/04.jpg",
+      "bytes": 29921,
+      "sha256": "49bbb2ddcd926ad446f7408cc1f34d4338f53567552f6e2d82b6eec406e728db"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/05.jpg",
+      "bytes": 37254,
+      "sha256": "912b069a5121566292e174f42a3959b3655bcb5525af0979b09ed8ff68617f3b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/06.jpg",
+      "bytes": 48749,
+      "sha256": "bbb8fe68b37b0316c0abb65d80d50a55dd9f909159b85ccf39606c117221b6c2"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/07.jpg",
+      "bytes": 46471,
+      "sha256": "31041d08eb86231c2a1005eb76622cebc40a5bcc8db08b317586941481db3f1c"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/08.jpg",
+      "bytes": 49771,
+      "sha256": "548d09e27442cf234f5f57f80f3d0c2e824e47dcb24e1deb497f556330380819"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/09.jpg",
+      "bytes": 46142,
+      "sha256": "3d66f6b05f618215580b9fbdf506f3d9c11d86908e7860083fd1dcb449939e25"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/instagram/10.jpg",
+      "bytes": 44022,
+      "sha256": "a0894003e57482e02d4b4fd8914075d42ae9a96903828241c4769e1c23573064"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/01.jpg",
+      "bytes": 56016,
+      "sha256": "5ac0977372d0baee35d6b9b9e31ea648494c88b834edfc7b4d99b3727ddcca27"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/02.jpg",
+      "bytes": 36440,
+      "sha256": "a74e5e979b880246005cf3704ff0e1e92e9b233470926ec8647040a51e6cce43"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/03.jpg",
+      "bytes": 38535,
+      "sha256": "3a9f5bd915b08d4cfc422c79a34fb35a5c94583e0ebe0989d35ee518e68ae0dc"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/04.jpg",
+      "bytes": 35794,
+      "sha256": "5b46721a545832c949c608ea799163a5f6d0eac59459efe6366ef9f4f3645ba1"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/05.jpg",
+      "bytes": 43457,
+      "sha256": "17383b599d322471c85f3a3625700e9d7d0a00aa4648d451fe247fbf636db92f"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/06.jpg",
+      "bytes": 54359,
+      "sha256": "c7b2bdc2bb62f90d8e38a02dfb535d6850ea626d915d52aec677e308a969df73"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/07.jpg",
+      "bytes": 52216,
+      "sha256": "493ff5d945ba268b07c0af1a32ca5191a897faf82d6fb783bc52fd8b9b02fe3b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/08.jpg",
+      "bytes": 56114,
+      "sha256": "0a90b1ae18a21409c1d52b71af8350d18725433fb0f8c31b90c8346c6386f0af"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/09.jpg",
+      "bytes": 52742,
+      "sha256": "42c07b6798441c2d77c6d579b11bbaf3f097970e3e8be2ca7fbe6da19ac3138a"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/stories/10.jpg",
+      "bytes": 49287,
+      "sha256": "08e9bfe9ec8c5ca64b4d2a3c4e6e171ee95da26edf8ad81710d4355ca7d0fcd4"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/01-wspolny-horyzont-desktop.jpg",
+      "bytes": 143478,
+      "sha256": "a26aea046861af1477265707f32883850aa56702d998bfc9563e18c9419bba0e"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/01-wspolny-horyzont-phone.jpg",
+      "bytes": 122869,
+      "sha256": "c213510b8ddfcd11b4e88a9c24ea3ed198ed29e6b0b9913428affbc203038225"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/02-mapa-ciekawosci-desktop.jpg",
+      "bytes": 137870,
+      "sha256": "425c3d663f62397f21f19a2c571d6feb638e8b40e76cbf994c4623e33df75914"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/02-mapa-ciekawosci-phone.jpg",
+      "bytes": 122999,
+      "sha256": "c8bf5743044e81301ee1c7ccea88cf741c32ae1065a54e1e6f66d72d46e79fa2"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/03-nocna-pracownia-desktop.jpg",
+      "bytes": 117250,
+      "sha256": "448f49f9f5b067537ca2dfceee76c9a308303d06dabfe18602a8606e7dcb721c"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/03-nocna-pracownia-phone.jpg",
+      "bytes": 116484,
+      "sha256": "e36911660d746e096b3b4c06f348c991b2925d87893b16cf02c2ef1637d1af7c"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/04-wyspy-wyobrazni-desktop.jpg",
+      "bytes": 113939,
+      "sha256": "c5563cc51eddf0a6f97378593988777507bef450399a7df90e32d5b3f4db5c0b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/previews/tapety/04-wyspy-wyobrazni-phone.jpg",
+      "bytes": 102391,
+      "sha256": "458d51f7753b4df93c6c72fe5258eecdd90346c7891b8836d3d968f4e939c550"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/PUBLIKACJA.txt",
+      "bytes": 683,
+      "sha256": "d2bb060dcbbc1438042a50a373509197c1627855323086b954cb54874f0adf42"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/01.jpg",
+      "bytes": 436293,
+      "sha256": "365e3d8491e59ea68c79d7fc0dc56481b52b464ede64e4f08f2356df71580f93"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/02.jpg",
+      "bytes": 235744,
+      "sha256": "2adf71ed3b41982ba70b8a0d4f77388c150936b03a5305f5783ff78029bc316a"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/03.jpg",
+      "bytes": 299314,
+      "sha256": "749771ef30a380cd605e8ad5433acc8c7021d00b412e4a2b4dbce4679c4ebf1e"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/04.jpg",
+      "bytes": 238303,
+      "sha256": "7356237b20ab43291f4b4a9e5dd429851e86ce2fa96f1ca289e1127ec241c330"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/05.jpg",
+      "bytes": 356638,
+      "sha256": "14fa169378f63dd174a818c9a87913ab93ffc9e68d30b89ff7b591e2c8c09ec9"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/06.jpg",
+      "bytes": 435482,
+      "sha256": "682319aa620ee5fd527f46d27c8366827f4ee8a3cfdb014a26e1475930777680"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/07.jpg",
+      "bytes": 392808,
+      "sha256": "1f4d99842cc8bbc7acef5cb5763403dda36d0cbc56782d69524539bdff7bd50f"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/08.jpg",
+      "bytes": 441398,
+      "sha256": "8e5a2cb28834ef266bdfb197870fe1706b4a15c1ad05c9c558a4a7e2972a5a11"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/09.jpg",
+      "bytes": 401432,
+      "sha256": "99358a02cb3bf6dca14ebd3f44c7ae2210f86fdd4ea4dfcc5960184834101d0a"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/stories/10.jpg",
+      "bytes": 379220,
+      "sha256": "701fa22a89825786be151d9a52bae914fa1896f58152ec417faf1676c2a1f6e8"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/01-wspolny-horyzont-desktop.png",
+      "bytes": 2877966,
+      "sha256": "1f5fbea8982fd42c497623a48ef7f045bf369f325995a5103a88882cd69b4179"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/01-wspolny-horyzont-phone.png",
+      "bytes": 2648045,
+      "sha256": "35671dd7ddcc7927afa962411ed512466c49bd0cdb4e09467f49dc8324c0ee86"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/02-mapa-ciekawosci-desktop.png",
+      "bytes": 2888730,
+      "sha256": "758ecd45fca77c054f5fe96b35f5b0c0ddaf83a70c6e6b901be9221a4cb60e85"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/02-mapa-ciekawosci-phone.png",
+      "bytes": 2665747,
+      "sha256": "52f130a08d33585888bc717c9cbdcdc7e17ca2b1b3cd544c4a6640860e8f53cf"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/03-nocna-pracownia-desktop.png",
+      "bytes": 2343441,
+      "sha256": "5f1ce9e60ca0de51debc12be46821dee5429b5f385268debb57af49b36b27cb4"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/03-nocna-pracownia-phone.png",
+      "bytes": 2453943,
+      "sha256": "925297ae4b394872030db68dc2a096a48f89550b2f74424fd1dd4be7fb0642e8"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/04-wyspy-wyobrazni-desktop.png",
+      "bytes": 2435210,
+      "sha256": "590fbc09436e6f579567860a94c6014d553ffb8640b84dad1e7d6f1a92f73017"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/04-wyspy-wyobrazni-phone.png",
+      "bytes": 2498186,
+      "sha256": "6f4efff5350bce62248ca4096b53f808a31e9eafd996d10c5de7e7fbecab5cf0"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/manifest.json",
+      "bytes": 8092,
+      "sha256": "cd48a8ebe13ae3e3cf337508bd4fa7904ad8f1b360f30fc15053dee1382b4309"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/PROMPTS.json",
+      "bytes": 17905,
+      "sha256": "6632b6c290d9ef76ea9e9693ecf3d503e0d8b5571b9f5433f69a94a9225880ae"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/README.txt",
+      "bytes": 514,
+      "sha256": "42ab66e8fc7b305948d59e94f0ad36c2ae8fe9acc4474997bd687b7ce33cc27f"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/tapety/ZRODLA.txt",
+      "bytes": 785,
+      "sha256": "3572ac1a438c8716d8a608d216094235b59950ace5ef5d626feef69ff70d0efe"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/bluesky.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/facebook.txt",
+      "bytes": 608,
+      "sha256": "d8f35c53a801b340a830a4af4979eb1f13af51127c3696d0c69988ca87bf21a8"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/instagram.txt",
+      "bytes": 897,
+      "sha256": "cf893063f4479b73a31f991c6311d627bc2178513e985af8db8a6a2268c81f82"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/linkedin.txt",
+      "bytes": 1175,
+      "sha256": "3fc59af0a43df451216b8166e1b6854e6df432e632b3e74b739885098127d045"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/mastodon.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/stories-linki.txt",
+      "bytes": 2819,
+      "sha256": "d71aaed454b12d49ef3544e126e97105f6ae99ec6d6988cc00bf3e5bd1b5e62a"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/threads.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/teksty/x.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/uniwersalne/kwadrat.jpg",
+      "bytes": 283301,
+      "sha256": "c69c7183e321620b1a925aec60bc04c3934123b5c419b4f635000bece9ccef77"
+    },
+    {
+      "file": "kampanie/mieszko-cztery-aplikacje/ZRODLA.txt",
+      "bytes": 1108,
+      "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/ALT-TEXT.json",
+      "bytes": 6410,
+      "sha256": "5dcf5bf248d63d97e11f5a158d896c5527cec9649999cd585df091757293a584"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/facebook/okladka.jpg",
+      "bytes": 146661,
+      "sha256": "d876cc94b934416004b89ec24e034f8faec7ee547132497b8fa080081307e85f"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/index.html",
+      "bytes": 17450,
+      "sha256": "ba854ec875c2bca120887a8a79911f71116a030c788b526172838750ab0b050c"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/01.jpg",
+      "bytes": 348675,
+      "sha256": "1518b7e0f5f4533da59413ee200ffec1b2290a193557af24ca8213822758b77a"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/02.jpg",
+      "bytes": 285251,
+      "sha256": "91c00adf2f5c5052d563306f414ebc24a7eebab19c2cc27bc9815802007591c2"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/03.jpg",
+      "bytes": 201196,
+      "sha256": "2e8e3624b77560d72dfbf7c39231c5da9c02e15305449fb695469a26fe675ccb"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/04.jpg",
+      "bytes": 216345,
+      "sha256": "67b22708d3b83a7e6a23cc1f4981c0da1af97052d7c91351f72d504051d43dee"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/05.jpg",
+      "bytes": 216515,
+      "sha256": "830d0b5f969007bd434cd3645ea5186e08bb39d3557870a5cbaa612e3e039f44"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/06.jpg",
+      "bytes": 300360,
+      "sha256": "a2f66a2f58d0708695a97937ec0027badd41e81215b8b028958d545d29f00e36"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/07.jpg",
+      "bytes": 206239,
+      "sha256": "156d1afca3a74ea91740f60e5d2d02aa5beeb6830f89580c3e6067fbba1f84dd"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/08.jpg",
+      "bytes": 295022,
+      "sha256": "4871462d3515e272726d0f853254df89bd9b24d1ae64cd2789b082a58a642f4c"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/09.jpg",
+      "bytes": 333643,
+      "sha256": "dd0dc2b5db5286506accf221f5898c7037b4d410b4fc7706f53aa13dd8fd5cc8"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/instagram/10.jpg",
+      "bytes": 344135,
+      "sha256": "b59e91fc861357f8503ba0df88b88868cf684d59bee95c24c77da987f327a6f6"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/linkedin/pogodapark-zanim-ruszycie.pdf",
+      "bytes": 3478215,
+      "sha256": "abc48805d9ccdddf70478f381ca83b33d65312c5af9e473d9762b17cda32fcb4"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/manifest.json",
+      "bytes": 12644,
+      "sha256": "3b96f3e33c7ade30b422a9e6efb540bfe47dd718982ec90d55be27ad006241b5"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/01.jpg",
+      "bytes": 43405,
+      "sha256": "9db8413f38993dd068b5bb3f0a43b69638d123d85facbe57c3678cda1c44adfa"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/02.jpg",
+      "bytes": 33181,
+      "sha256": "a1c3e3eb00c5d2a13d0a6313e7ad5f37ea9dee93b4b8260726d2397237d784bf"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/03.jpg",
+      "bytes": 29989,
+      "sha256": "a74a0694014c70ea77639ec9df9d6a91f33ca361994b8ea88fc299e5f25b585d"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/04.jpg",
+      "bytes": 32197,
+      "sha256": "28a24f7974ad73114ba1662bd17edf4270fc32fbe2c89cdec3ddc3faa25a3e41"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/05.jpg",
+      "bytes": 31256,
+      "sha256": "bb31dd19e704f556afcb5341da8d65cea80da6ed0cf21e4ea3eec0d809ffb7d4"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/06.jpg",
+      "bytes": 39462,
+      "sha256": "4ec46491090fc399dab77beaed876bb42d0da2da8e60b412c0c3beb7ee2e9e10"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/07.jpg",
+      "bytes": 30237,
+      "sha256": "0bfc8ea09420da35930d0b7951011f8bb1930ef194543a3a7a0c27cdae207e9f"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/08.jpg",
+      "bytes": 38289,
+      "sha256": "28b13d133ea1d846e90b7941931091b23f2476cece83ed4c75918d1d57bcd2ae"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/09.jpg",
+      "bytes": 42351,
+      "sha256": "67e964cf5d46ba895380eff65a64729f45808fa438a50bb758c6cb0bd8ef5b8d"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/instagram/10.jpg",
+      "bytes": 43432,
+      "sha256": "7f9c5073a235d063238b35a7a1d595da0087b5d75c551508307e576180d4aa83"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/01.jpg",
+      "bytes": 49382,
+      "sha256": "5855f170e73e7a5248b66854ba53fcab97a61b1b7a2d17b67f3a6c5197f24340"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/02.jpg",
+      "bytes": 39019,
+      "sha256": "520b0709032544db7e6c8e1b53f2b8c62a68e1154b39f605f409bcad7cf540e1"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/03.jpg",
+      "bytes": 33618,
+      "sha256": "dae48dc85065a1fc471956c63a4d49abe77d70b848ac6e79dfa3ac94c479b5f6"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/04.jpg",
+      "bytes": 36645,
+      "sha256": "4967a66aff82c3bd771d3dff0b940fe844c91a2298c48cd0fadaf4a435162b9d"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/05.jpg",
+      "bytes": 34872,
+      "sha256": "d610c9f49bd7cb329b8acff2e720d9bc61f29c9b7c9fae06abe813a41523d4b8"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/06.jpg",
+      "bytes": 45190,
+      "sha256": "4937e61fd456cc1d88f8a56f5d1db525f70fdc0f6e2855804c82aab1092c904d"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/07.jpg",
+      "bytes": 36045,
+      "sha256": "58589401512406fe27ed07b77043507c52514f21517893afb578efa79911212a"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/08.jpg",
+      "bytes": 43732,
+      "sha256": "99f97f9b3e29d6d76311fe9d77ad8039c80f5f46b063cfbd8104f1b60b462a85"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/09.jpg",
+      "bytes": 47899,
+      "sha256": "4beb586096d56a9e1ebb1780b833472a3923678da03ffa8bbc19739798263fb8"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/stories/10.jpg",
+      "bytes": 49468,
+      "sha256": "47647c5fdb2d1bbbdce3f2c750a0ed28626bff4a67071ce671c4b8b783b29bc8"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/tapety/01-dzien-w-parku-desktop.jpg",
+      "bytes": 124262,
+      "sha256": "c71977cdd0a2fb19645c2ae2436159bbc0c81ff11a05c5dcdffe3f889990fc4d"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/tapety/01-dzien-w-parku-phone.jpg",
+      "bytes": 130189,
+      "sha256": "a1a925d42bd33fe0e4642cd547db4937829eb1f770a2166ed7e08cbe72e88926"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/tapety/02-pogoda-po-drodze-desktop.jpg",
+      "bytes": 112926,
+      "sha256": "fde574fc0bbbefbaef429c926e559d5c916e9502013917b54f52b0363fcf1897"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/previews/tapety/02-pogoda-po-drodze-phone.jpg",
+      "bytes": 110353,
+      "sha256": "f7b331bbe90a472fa7d9b63063d1163d4c1da81335a7668d2c448605af57ec84"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/PUBLIKACJA.txt",
+      "bytes": 680,
+      "sha256": "003b60c46bdd972a9e14df83577183ac451be25fed6c2f601e506a09fd0eafbc"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/01.jpg",
+      "bytes": 392706,
+      "sha256": "56e4c2624f8136d8939870c43c27941ddb0c4dbfba751de0d8d3e514d844e3e2"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/02.jpg",
+      "bytes": 332889,
+      "sha256": "39c0345e13f3d4f27b1248c45f2278bf1b53b7c08e84474a820f9b04b619f5be"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/03.jpg",
+      "bytes": 221181,
+      "sha256": "48f6e4fc433a80ad0db0e6265d07a575604c2da16bac7c20597870d979005c97"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/04.jpg",
+      "bytes": 239221,
+      "sha256": "7957ac6f0f1e15752efcda38750f21cccc3572d641b6a833095a8f9713857080"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/05.jpg",
+      "bytes": 238895,
+      "sha256": "dc5c7c6a24e2753def47ac106cd8c6d5ef8df492587e8cb5da3b801a414f2084"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/06.jpg",
+      "bytes": 340324,
+      "sha256": "32a3d5d49396acb5dc8f60585123eeb581914accabcb5e572a5ccf2971390d47"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/07.jpg",
+      "bytes": 246794,
+      "sha256": "a6d42ad90fdc0e09a4dfd6c7079bc9eb1e5fac0dbe965153ce7c77a3de387b19"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/08.jpg",
+      "bytes": 334531,
+      "sha256": "e261b177f27ba0016b4d0bf31e5bc4bbbe5c9fd8f545d7b72761fe07938b7468"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/09.jpg",
+      "bytes": 377733,
+      "sha256": "d45523b08f6c95c352ffcb60e6dbc4c9e52d3b715f333eac9cde0c63648d5c28"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/stories/10.jpg",
+      "bytes": 387819,
+      "sha256": "8da201364d3af2650ddb64f883386eb007ab1e92bf8f8be0d4b190dfb5a7dc42"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/tapety/01-dzien-w-parku-desktop.png",
+      "bytes": 2741046,
+      "sha256": "8586ea3ed83f6e29f5a5a567f836d24cd4d2c2ec6da942ca51108ab8a9244efe"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/tapety/01-dzien-w-parku-phone.png",
+      "bytes": 2763081,
+      "sha256": "69b2cd3a71a7b1701b899c25c09a7ddfccd3f3f8297f01d7ee7123ed20383022"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/tapety/02-pogoda-po-drodze-desktop.png",
+      "bytes": 2620517,
+      "sha256": "85e93548d12ae8e2a7f6adbfb7150c976e2c4e97565bb36761bf0face79a5b33"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/tapety/02-pogoda-po-drodze-phone.png",
+      "bytes": 2558132,
+      "sha256": "aee56235e165b0bea746b21bc995b0f658ab90a02555410e468f6aaf7e78114e"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/tapety/PROVENANCE.json",
+      "bytes": 7849,
+      "sha256": "4bc83d989c3a9cd66df17befd12ec61204a1bcc19cb153a0d5d2bdb9d60ece67"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/bluesky.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/facebook.txt",
+      "bytes": 683,
+      "sha256": "32b505ce0957949b779006838be60c824027b29410c81202746f8090fae430bd"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/instagram.txt",
+      "bytes": 857,
+      "sha256": "32907b7286d7a8103ee1e93c42836df7cb241cf55f83e1a75ed5f71544dbf7b7"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/linkedin.txt",
+      "bytes": 1116,
+      "sha256": "51f579936164cdca9ea5c1eeb6b8ec3e1a5e782787e33f6a8972ab2faf89dd6b"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/mastodon.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/stories-linki.txt",
+      "bytes": 3015,
+      "sha256": "537abddf0962973fc31552d236d774ec2b4a84817709a8671b447a6230495f07"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/threads.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/teksty/x.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/uniwersalne/kwadrat.jpg",
+      "bytes": 254012,
+      "sha256": "2b4f25f017bb924fbdfedf0c513274d526f835247831726d722ed3208f7aa207"
+    },
+    {
+      "file": "kampanie/pogodapark-zanim-ruszycie/ZRODLA.txt",
+      "bytes": 1108,
+      "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/ALT-TEXT.json",
+      "bytes": 6038,
+      "sha256": "37814556aaefdeeddb39242e4188ee3ce08836693fbf4d411fcc1db605bfeba4"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/facebook/okladka.jpg",
+      "bytes": 109510,
+      "sha256": "2feac19c0e74388255b47392028907cc5850692662c9b337721749f70feeda4e"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/index.html",
+      "bytes": 16899,
+      "sha256": "d6492060589906c7412f08c0acc1894c44779c808cf0868d85e733ee8c33df82"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/01.jpg",
+      "bytes": 250315,
+      "sha256": "90c42940e71920f1960c1a65f705782256162227c434dba2c6e7e55ef9b6c11e"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/02.jpg",
+      "bytes": 200616,
+      "sha256": "260e71257fd4c99d79d559adedf422f822fad7136f1c468f7cfd7e3c23e28c5e"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/03.jpg",
+      "bytes": 185523,
+      "sha256": "d85864ad3b572e8bd66f8d0be1f4963e9e22f904fade04edb0a186405ff5f031"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/04.jpg",
+      "bytes": 194605,
+      "sha256": "e517ad6b8c5f50641bf0852c53971f8346c0c7220bdfc0b3d4870f809f5cf09b"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/05.jpg",
+      "bytes": 202931,
+      "sha256": "6c79f04dcf795aad231ec44fb95436d0380be13c620e31072ec30535411d1b63"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/06.jpg",
+      "bytes": 199611,
+      "sha256": "5a255cb9d1c45a59995b623bd6f4f4ecce57a9b16a8f638ae8aa84c20bdc6ca5"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/07.jpg",
+      "bytes": 280132,
+      "sha256": "0240e9f60e4e8956e4b770f6f49e0ecad37fb1dbd331d9ef29a12fc71805ce47"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/08.jpg",
+      "bytes": 184501,
+      "sha256": "61ffb44875b37a027a69ea12469bf40418cbfeb30d114a27e38e8bfd8c1deb36"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/09.jpg",
+      "bytes": 277912,
+      "sha256": "4ae1a9db870b7ddae010e28bb48ee55ad899a63128e7a17470df4fb9c14e0171"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/instagram/10.jpg",
+      "bytes": 258234,
+      "sha256": "3da7890a90923d16330f1fcd9339d39d9e71ceec751d6701a96f7e26aae4df0e"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/linkedin/zabhop-po-drodze.pdf",
+      "bytes": 2837148,
+      "sha256": "a3e52b039b7cef5dafed63b4b0c9d9dbf522e4d3dec9ac17f7599e5ca6582728"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/manifest.json",
+      "bytes": 12615,
+      "sha256": "fb36b8ececbf58df500445b455400c5ea901eadb484e92a872b0e85880c0cb1a"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/01.jpg",
+      "bytes": 34719,
+      "sha256": "f4c01854fdf3e96919cb71441a5445a84e8851ecbde69829a42cade5112a23fe"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/02.jpg",
+      "bytes": 29861,
+      "sha256": "f2adee8bb5bdd4db5e4ffcab37608814b9cf0ad6627821ee9579e6450a3bf1df"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/03.jpg",
+      "bytes": 26631,
+      "sha256": "28363f695296f0119b84ff1a9dc9d1a2198f7ff766ceefb5b321b6015e2481a6"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/04.jpg",
+      "bytes": 28040,
+      "sha256": "5e2dcd1f41bc427d7727445cce16adf1474c2a01b6757abc608f81c219009f90"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/05.jpg",
+      "bytes": 29428,
+      "sha256": "bd22302fd92322e4f408502ba9021f2ece9756f9dcc41e674c2bbe3b7602077b"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/06.jpg",
+      "bytes": 29756,
+      "sha256": "ed4f0bff812075f4c063f693a3f2ae1128325e183f8970248e2431d9af24c675"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/07.jpg",
+      "bytes": 38947,
+      "sha256": "75d35c6558ef47bbb3f2ea9b94414d4348a0ee7fd3cb4a4ade82f9351e43b974"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/08.jpg",
+      "bytes": 26650,
+      "sha256": "dd5d2995eab3fd2a301a4dd769b6bbf625e789cad5943d6a9c1b2bf163d19a08"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/09.jpg",
+      "bytes": 38725,
+      "sha256": "0e5d8fa33281ea5010148f3ac51c1faa4242608f04d268912efe3ff25d6b8e34"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/instagram/10.jpg",
+      "bytes": 36508,
+      "sha256": "6f53306f94218c03d56cda75554bb9ec964391b0e9a2cf129ca83fef07964610"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/01.jpg",
+      "bytes": 40238,
+      "sha256": "2b5374fcbcc6e42f6def4ef736cae7e9e12ce5fe4d6ffbfbd23903a6d517b7d5"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/02.jpg",
+      "bytes": 33731,
+      "sha256": "e1413ec6dd7187d2daf7e14e98923bf9d2ac24690b842fd8760e35abea0e0711"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/03.jpg",
+      "bytes": 30386,
+      "sha256": "29090c682a4d7548e747c1aa9e28f7c2bfab2fe3d5193dde17990622e24e065a"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/04.jpg",
+      "bytes": 34053,
+      "sha256": "a47e0aec75320ca0c2c2924cad29622cbeafd08f7c4ea400029209652993438c"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/05.jpg",
+      "bytes": 33657,
+      "sha256": "6af613e74ff7b459956be2e381b5202ec1ec00d3f020c92d6ee2626a197b92b8"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/06.jpg",
+      "bytes": 33798,
+      "sha256": "8134d06ed3bf6525f545d5ee23dbb6306c992d152e4bfc0b270a81dec3ff5136"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/07.jpg",
+      "bytes": 44699,
+      "sha256": "2a4f6a1da3e0ded2f4d9d3d2cf9c25d6d5a543bac7bf017f0e9c14b1fa409038"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/08.jpg",
+      "bytes": 32366,
+      "sha256": "36ff8a3217eebce7702c4b90b0f03209927ab0419f181681a230b4d844945e32"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/09.jpg",
+      "bytes": 44421,
+      "sha256": "46269e9f14771703fb4c8d6188e539ad851abebb97052d5169145fcc24a29c69"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/stories/10.jpg",
+      "bytes": 42168,
+      "sha256": "5eea91d7c3fd471398486747b7dfcb40515abd2d261748863b077e286987468c"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/tapety/01-w-dobra-strone-desktop.jpg",
+      "bytes": 74319,
+      "sha256": "6fe655439e3ef48ad79c9f5dcf2c48c52ad667f34e646fb979e9384b058bd33e"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/tapety/01-w-dobra-strone-phone.jpg",
+      "bytes": 75129,
+      "sha256": "748c9f6be61faa601c1a6d8fc770ea4b921e0facc423632037b28bff5810632d"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/tapety/02-maly-spacer-desktop.jpg",
+      "bytes": 87316,
+      "sha256": "db653f70143506b05b1a43aaa6fd0bbb638a70bcf0559e59e04ab90187bc4251"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/previews/tapety/02-maly-spacer-phone.jpg",
+      "bytes": 76193,
+      "sha256": "618883cc4d953e6f2f42fcdb6e25c9d9d1438c23ca79d44799260ecb70a83775"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/PUBLIKACJA.txt",
+      "bytes": 676,
+      "sha256": "482b229c458d508dc6b643fa768b45cb797c25de8d097f88573517e8d53599c2"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/01.jpg",
+      "bytes": 285409,
+      "sha256": "c94354196e42a5e323e99bc33a19ad3d5c04b029452c85194decf1346a0c0cb7"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/02.jpg",
+      "bytes": 220980,
+      "sha256": "03bb5d82a83a36129daf21ba1e29b478b443de6129a0ede18c14819631f76b02"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/03.jpg",
+      "bytes": 204987,
+      "sha256": "7ea92ed79d8e873eb6107b78b673f17197cd960f760e8b657147bebd90e58440"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/04.jpg",
+      "bytes": 235831,
+      "sha256": "f0a94369cb82eafb0647ab4e020db510988d71dfd0e9d2fc4c2ae63c0157cb17"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/05.jpg",
+      "bytes": 225261,
+      "sha256": "97f2955736377ce36a7be866c422c938a0b5b29d68b151a5ed18616df8cc773c"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/06.jpg",
+      "bytes": 221307,
+      "sha256": "d39a7b7485224eedb98d7eefd8bb2bbcb8b27b0da87e7c29050a13cba4ee8fd4"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/07.jpg",
+      "bytes": 316258,
+      "sha256": "dbefd62aa0a70760d87546465be61acbae26fc1e1e9e7df610ef65fd3ce6c1f9"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/08.jpg",
+      "bytes": 224387,
+      "sha256": "dfa4e2930867f275686ce9899dfcec5748632f6bb2ddd260f1b7c4335dc31e0e"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/09.jpg",
+      "bytes": 314545,
+      "sha256": "b609efd1ab9151098024f7eb66b716b71b20f28b60b9c2555275173d9c220d8c"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/stories/10.jpg",
+      "bytes": 293535,
+      "sha256": "a2ad37df298ea92ceb09f9218b840de85692120a41e5c0db0147fc80a5e65fe7"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/tapety/01-w-dobra-strone-desktop.png",
+      "bytes": 1970864,
+      "sha256": "70df832c03652e97a1a1362375b81cb3920ad8a3018faa0530dcb8a2f9658202"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/tapety/01-w-dobra-strone-phone.png",
+      "bytes": 1967480,
+      "sha256": "406482b7d62437c0e4535c80eb8d2a7dfc401e5e8be7cc91a4f89bc0e002d633"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/tapety/02-maly-spacer-desktop.png",
+      "bytes": 2070024,
+      "sha256": "c8ee24dcfa4691484baf8a10d01148ef9f44b494039400cb0a50326d02ff4831"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/tapety/02-maly-spacer-phone.png",
+      "bytes": 1930558,
+      "sha256": "9f1bbb4e8e0d6b5e816a725859bb9f79aec7e89259a7a6dc1417dd3c94cf4e40"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/tapety/prompts-provenance.json",
+      "bytes": 8839,
+      "sha256": "2fc95573b32b2011592a3d300fdab563df0b070e68256ca239d92fb9ba5538b0"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/bluesky.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/facebook.txt",
+      "bytes": 582,
+      "sha256": "b515bc4c6cbdcd0101c0c212728a96c65a0bb07e6e529eb23cd74cabd9601ccb"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/instagram.txt",
+      "bytes": 842,
+      "sha256": "44878590694ff25a447fb035ff46dc33b629c84c4b52c120da46021eac64d698"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/linkedin.txt",
+      "bytes": 954,
+      "sha256": "a002f1ae8e41acdd71504ce453cd1f84f0c1189ea081c24ca46dece68d09829a"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/mastodon.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/stories-linki.txt",
+      "bytes": 2701,
+      "sha256": "c1611bd87f28d7aa9aeac302d0fce2dc61ef70a9d962bf07ed62b116ea0be254"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/threads.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/teksty/x.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/uniwersalne/kwadrat.jpg",
+      "bytes": 177874,
+      "sha256": "e76261cff3071647563406d0f882feb2a24e98f43da1d275a5fd1c0a3a9a694a"
+    },
+    {
+      "file": "kampanie/zabhop-po-drodze/ZRODLA.txt",
+      "bytes": 1108,
+      "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
+    },
+    {
+      "file": "mieszko/index.html",
+      "bytes": 4092,
+      "sha256": "a7935bc79b34e08679f6fc2c28f8356d894f9a4f15161a54a5726bd14e80d256"
     },
     {
       "file": "pogodapark/index.html",
-      "bytes": 3827,
-      "sha256": "8b45c7d8bed0fcc049f70f0f49596f9c4c537c2d3ef8b597b81a1ce98fffe010"
+      "bytes": 5972,
+      "sha256": "14b45e36e2f3ac65d976c326bfa888636448d053fec5403faee069b47c26b9d9"
     },
     {
       "file": "README.md",
-      "bytes": 1073,
-      "sha256": "6a25e347714398c8074a074ec69780542ee0ec92a0f56f261cd3904a4d9afba8"
+      "bytes": 1646,
+      "sha256": "5a72d363f85bc9942bc27d00a3df1962865b51aa6083bb280bdb017f1c46d200"
+    },
+    {
+      "file": "tapety/gdzie-zaba/index.html",
+      "bytes": 3805,
+      "sha256": "f0e3ff2793e302c30375faca717c71e4be44c1f8cb21cd4f1373bd12495817bc"
+    },
+    {
+      "file": "tapety/mieszko/index.html",
+      "bytes": 5886,
+      "sha256": "99351f847aa5b33520a8b602e5f5bfba36c615a5f557928d8722de3cf637cb28"
+    },
+    {
+      "file": "tapety/pogodapark/index.html",
+      "bytes": 3972,
+      "sha256": "f9e32af7cd70b258c1e0cf3b8367860f3cc4c3e405149a6250c19ae897ec8a1c"
     },
     {
       "file": "tapety/wiciograwitacja/desktop/01-observatory-milky-way-desktop.png",
@@ -174,8 +1229,8 @@
     },
     {
       "file": "tapety/wiciograwitacja/index.html",
-      "bytes": 25456,
-      "sha256": "79e7d4c3280619c067d654bee4f6a66af7ecf4c30933b7ddea9d701b7ee6045b"
+      "bytes": 25488,
+      "sha256": "b290f70dcce40b40331ee44c82ca9c967d61eb91b7d96f14051b5a29fa22f834"
     },
     {
       "file": "tapety/wiciograwitacja/Kosmiczne-Laboratorium-tapety-komputer-2026-09-05.zip",
@@ -314,13 +1369,13 @@
     },
     {
       "file": "tools/render.mjs",
-      "bytes": 8540,
-      "sha256": "12f73c316e06fea12738c236888b9a3e1e1679b9690f49a0b420668bff25e58f"
+      "bytes": 14776,
+      "sha256": "a8a20d12fc889099b959dafc2521008f824ed178bad7205fd0942d24c08c132d"
     },
     {
       "file": "wiciograwitacja/index.html",
-      "bytes": 8305,
-      "sha256": "b8031bfac1f825f543ef791b97366e2839161ffdceda8e2c907dee0317957c21"
+      "bytes": 8333,
+      "sha256": "128f208bec466f24e2a5a28b1e8fac1760c768a4d7d68e3996e116560ff9e9ca"
     }
   ]
 }

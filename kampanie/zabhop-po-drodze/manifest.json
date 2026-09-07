@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "project": "ŻabHop",
+  "title": "Po drodze do sklepu",
+  "date": "2026-09-07",
+  "status": "pakiet do oceny autora; bez publikacji postów",
+  "copyStatus": "propozycja do oceny",
+  "factsChecked": "2026-09-07",
+  "counts": {
+    "stories": 10,
+    "instagram": 10,
+    "facebook": 1,
+    "square": 1,
+    "linkedinPages": 10,
+    "wallpaperMotifs": 2,
+    "wallpaperFiles": 4
+  },
+  "wallpapers": "Natywne pliki generatora; osobne kompozycje pionowe i poziome, bez skalowania. Rzeczywiste wymiary podano przy plikach.",
+  "files": [
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 6038,
+      "sha256": "37814556aaefdeeddb39242e4188ee3ce08836693fbf4d411fcc1db605bfeba4"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 676,
+      "sha256": "482b229c458d508dc6b643fa768b45cb797c25de8d097f88573517e8d53599c2"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 1108,
+      "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
+    },
+    {
+      "file": "facebook/okladka.jpg",
+      "bytes": 109510,
+      "sha256": "2feac19c0e74388255b47392028907cc5850692662c9b337721749f70feeda4e",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "instagram/01.jpg",
+      "bytes": 250315,
+      "sha256": "90c42940e71920f1960c1a65f705782256162227c434dba2c6e7e55ef9b6c11e",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/02.jpg",
+      "bytes": 200616,
+      "sha256": "260e71257fd4c99d79d559adedf422f822fad7136f1c468f7cfd7e3c23e28c5e",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/03.jpg",
+      "bytes": 185523,
+      "sha256": "d85864ad3b572e8bd66f8d0be1f4963e9e22f904fade04edb0a186405ff5f031",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/04.jpg",
+      "bytes": 194605,
+      "sha256": "e517ad6b8c5f50641bf0852c53971f8346c0c7220bdfc0b3d4870f809f5cf09b",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/05.jpg",
+      "bytes": 202931,
+      "sha256": "6c79f04dcf795aad231ec44fb95436d0380be13c620e31072ec30535411d1b63",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/06.jpg",
+      "bytes": 199611,
+      "sha256": "5a255cb9d1c45a59995b623bd6f4f4ecce57a9b16a8f638ae8aa84c20bdc6ca5",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/07.jpg",
+      "bytes": 280132,
+      "sha256": "0240e9f60e4e8956e4b770f6f49e0ecad37fb1dbd331d9ef29a12fc71805ce47",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/08.jpg",
+      "bytes": 184501,
+      "sha256": "61ffb44875b37a027a69ea12469bf40418cbfeb30d114a27e38e8bfd8c1deb36",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/09.jpg",
+      "bytes": 277912,
+      "sha256": "4ae1a9db870b7ddae010e28bb48ee55ad899a63128e7a17470df4fb9c14e0171",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/10.jpg",
+      "bytes": 258234,
+      "sha256": "3da7890a90923d16330f1fcd9339d39d9e71ceec751d6701a96f7e26aae4df0e",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "linkedin/zabhop-po-drodze.pdf",
+      "bytes": 2837148,
+      "sha256": "a3e52b039b7cef5dafed63b4b0c9d9dbf522e4d3dec9ac17f7599e5ca6582728"
+    },
+    {
+      "file": "previews/instagram/01.jpg",
+      "bytes": 34719,
+      "sha256": "f4c01854fdf3e96919cb71441a5445a84e8851ecbde69829a42cade5112a23fe",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/02.jpg",
+      "bytes": 29861,
+      "sha256": "f2adee8bb5bdd4db5e4ffcab37608814b9cf0ad6627821ee9579e6450a3bf1df",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/03.jpg",
+      "bytes": 26631,
+      "sha256": "28363f695296f0119b84ff1a9dc9d1a2198f7ff766ceefb5b321b6015e2481a6",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/04.jpg",
+      "bytes": 28040,
+      "sha256": "5e2dcd1f41bc427d7727445cce16adf1474c2a01b6757abc608f81c219009f90",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/05.jpg",
+      "bytes": 29428,
+      "sha256": "bd22302fd92322e4f408502ba9021f2ece9756f9dcc41e674c2bbe3b7602077b",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/06.jpg",
+      "bytes": 29756,
+      "sha256": "ed4f0bff812075f4c063f693a3f2ae1128325e183f8970248e2431d9af24c675",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/07.jpg",
+      "bytes": 38947,
+      "sha256": "75d35c6558ef47bbb3f2ea9b94414d4348a0ee7fd3cb4a4ade82f9351e43b974",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/08.jpg",
+      "bytes": 26650,
+      "sha256": "dd5d2995eab3fd2a301a4dd769b6bbf625e789cad5943d6a9c1b2bf163d19a08",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/09.jpg",
+      "bytes": 38725,
+      "sha256": "0e5d8fa33281ea5010148f3ac51c1faa4242608f04d268912efe3ff25d6b8e34",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/10.jpg",
+      "bytes": 36508,
+      "sha256": "6f53306f94218c03d56cda75554bb9ec964391b0e9a2cf129ca83fef07964610",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 40238,
+      "sha256": "2b5374fcbcc6e42f6def4ef736cae7e9e12ce5fe4d6ffbfbd23903a6d517b7d5",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 33731,
+      "sha256": "e1413ec6dd7187d2daf7e14e98923bf9d2ac24690b842fd8760e35abea0e0711",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 30386,
+      "sha256": "29090c682a4d7548e747c1aa9e28f7c2bfab2fe3d5193dde17990622e24e065a",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/04.jpg",
+      "bytes": 34053,
+      "sha256": "a47e0aec75320ca0c2c2924cad29622cbeafd08f7c4ea400029209652993438c",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/05.jpg",
+      "bytes": 33657,
+      "sha256": "6af613e74ff7b459956be2e381b5202ec1ec00d3f020c92d6ee2626a197b92b8",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/06.jpg",
+      "bytes": 33798,
+      "sha256": "8134d06ed3bf6525f545d5ee23dbb6306c992d152e4bfc0b270a81dec3ff5136",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/07.jpg",
+      "bytes": 44699,
+      "sha256": "2a4f6a1da3e0ded2f4d9d3d2cf9c25d6d5a543bac7bf017f0e9c14b1fa409038",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/08.jpg",
+      "bytes": 32366,
+      "sha256": "36ff8a3217eebce7702c4b90b0f03209927ab0419f181681a230b4d844945e32",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/09.jpg",
+      "bytes": 44421,
+      "sha256": "46269e9f14771703fb4c8d6188e539ad851abebb97052d5169145fcc24a29c69",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/10.jpg",
+      "bytes": 42168,
+      "sha256": "5eea91d7c3fd471398486747b7dfcb40515abd2d261748863b077e286987468c",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/tapety/01-w-dobra-strone-desktop.jpg",
+      "bytes": 74319,
+      "sha256": "6fe655439e3ef48ad79c9f5dcf2c48c52ad667f34e646fb979e9384b058bd33e",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/01-w-dobra-strone-phone.jpg",
+      "bytes": 75129,
+      "sha256": "748c9f6be61faa601c1a6d8fc770ea4b921e0facc423632037b28bff5810632d",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "previews/tapety/02-maly-spacer-desktop.jpg",
+      "bytes": 87316,
+      "sha256": "db653f70143506b05b1a43aaa6fd0bbb638a70bcf0559e59e04ab90187bc4251",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/02-maly-spacer-phone.jpg",
+      "bytes": 76193,
+      "sha256": "618883cc4d953e6f2f42fcdb6e25c9d9d1438c23ca79d44799260ecb70a83775",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "stories/01.jpg",
+      "bytes": 285409,
+      "sha256": "c94354196e42a5e323e99bc33a19ad3d5c04b029452c85194decf1346a0c0cb7",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 220980,
+      "sha256": "03bb5d82a83a36129daf21ba1e29b478b443de6129a0ede18c14819631f76b02",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 204987,
+      "sha256": "7ea92ed79d8e873eb6107b78b673f17197cd960f760e8b657147bebd90e58440",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/04.jpg",
+      "bytes": 235831,
+      "sha256": "f0a94369cb82eafb0647ab4e020db510988d71dfd0e9d2fc4c2ae63c0157cb17",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/05.jpg",
+      "bytes": 225261,
+      "sha256": "97f2955736377ce36a7be866c422c938a0b5b29d68b151a5ed18616df8cc773c",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/06.jpg",
+      "bytes": 221307,
+      "sha256": "d39a7b7485224eedb98d7eefd8bb2bbcb8b27b0da87e7c29050a13cba4ee8fd4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/07.jpg",
+      "bytes": 316258,
+      "sha256": "dbefd62aa0a70760d87546465be61acbae26fc1e1e9e7df610ef65fd3ce6c1f9",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/08.jpg",
+      "bytes": 224387,
+      "sha256": "dfa4e2930867f275686ce9899dfcec5748632f6bb2ddd260f1b7c4335dc31e0e",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/09.jpg",
+      "bytes": 314545,
+      "sha256": "b609efd1ab9151098024f7eb66b716b71b20f28b60b9c2555275173d9c220d8c",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/10.jpg",
+      "bytes": 293535,
+      "sha256": "a2ad37df298ea92ceb09f9218b840de85692120a41e5c0db0147fc80a5e65fe7",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "tapety/01-w-dobra-strone-desktop.png",
+      "bytes": 1970864,
+      "sha256": "70df832c03652e97a1a1362375b81cb3920ad8a3018faa0530dcb8a2f9658202",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/01-w-dobra-strone-phone.png",
+      "bytes": 1967480,
+      "sha256": "406482b7d62437c0e4535c80eb8d2a7dfc401e5e8be7cc91a4f89bc0e002d633",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/02-maly-spacer-desktop.png",
+      "bytes": 2070024,
+      "sha256": "c8ee24dcfa4691484baf8a10d01148ef9f44b494039400cb0a50326d02ff4831",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/02-maly-spacer-phone.png",
+      "bytes": 1930558,
+      "sha256": "9f1bbb4e8e0d6b5e816a725859bb9f79aec7e89259a7a6dc1417dd3c94cf4e40",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/prompts-provenance.json",
+      "bytes": 8839,
+      "sha256": "2fc95573b32b2011592a3d300fdab563df0b070e68256ca239d92fb9ba5538b0"
+    },
+    {
+      "file": "teksty/bluesky.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "teksty/facebook.txt",
+      "bytes": 582,
+      "sha256": "b515bc4c6cbdcd0101c0c212728a96c65a0bb07e6e529eb23cd74cabd9601ccb"
+    },
+    {
+      "file": "teksty/instagram.txt",
+      "bytes": 842,
+      "sha256": "44878590694ff25a447fb035ff46dc33b629c84c4b52c120da46021eac64d698"
+    },
+    {
+      "file": "teksty/linkedin.txt",
+      "bytes": 954,
+      "sha256": "a002f1ae8e41acdd71504ce453cd1f84f0c1189ea081c24ca46dece68d09829a"
+    },
+    {
+      "file": "teksty/mastodon.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 2701,
+      "sha256": "c1611bd87f28d7aa9aeac302d0fce2dc61ef70a9d962bf07ed62b116ea0be254"
+    },
+    {
+      "file": "teksty/threads.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "teksty/x.txt",
+      "bytes": 236,
+      "sha256": "b4d7edce814dd647b4b92c984687a3a94a509a9f8de9107883a49a4ca1cf399d"
+    },
+    {
+      "file": "uniwersalne/kwadrat.jpg",
+      "bytes": 177874,
+      "sha256": "e76261cff3071647563406d0f882feb2a24e98f43da1d275a5fd1c0a3a9a694a",
+      "width": 1080,
+      "height": 1080
+    }
+  ]
+}

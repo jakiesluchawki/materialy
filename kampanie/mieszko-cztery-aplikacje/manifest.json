@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "project": "Mieszko Mahboob",
+  "title": "Zrobiłem cztery aplikacje",
+  "date": "2026-09-07",
+  "status": "pakiet do oceny autora; bez publikacji postów",
+  "copyStatus": "propozycja do oceny",
+  "factsChecked": "2026-09-07",
+  "counts": {
+    "stories": 10,
+    "instagram": 10,
+    "facebook": 1,
+    "square": 1,
+    "linkedinPages": 10,
+    "wallpaperMotifs": 4,
+    "wallpaperFiles": 8
+  },
+  "wallpapers": "Natywne pliki generatora; osobne kompozycje pionowe i poziome, bez skalowania. Rzeczywiste wymiary podano przy plikach.",
+  "files": [
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 6040,
+      "sha256": "1c117e9210330c5f5dbdf23cac7884ae9512f01316518e68e85953e9b3c67630"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 683,
+      "sha256": "d2bb060dcbbc1438042a50a373509197c1627855323086b954cb54874f0adf42"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 1108,
+      "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
+    },
+    {
+      "file": "facebook/okladka.jpg",
+      "bytes": 167449,
+      "sha256": "83575a7fcd5c0435e1b329fbee01c2524450f010df108a425323f05c0e3860eb",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "instagram/01.jpg",
+      "bytes": 386748,
+      "sha256": "9664bd591e1b3660c2a1615f5b73a9d414d90c4c38d25bce6c4322caa0f503c0",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/02.jpg",
+      "bytes": 194758,
+      "sha256": "b64bf68273afd3d432cba5e36375f7201b7965c0c2926bcf5d3570d6d0a1546b",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/03.jpg",
+      "bytes": 256083,
+      "sha256": "a11e58c198d685785638d4467b262904c280cd3d45353d0dd13df831edcde320",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/04.jpg",
+      "bytes": 195925,
+      "sha256": "ab5352b0f0a300c211074d78ca8eb28a00ed697d613d89d94eb070c0c89a2e9c",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/05.jpg",
+      "bytes": 306948,
+      "sha256": "4d7cccfe60bf231aa4a909a7d270b585f5588ac7aea5a1144174614437c78ad4",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/06.jpg",
+      "bytes": 391550,
+      "sha256": "45b2cb4aa9f4bbbb61961d295cb610fc439ce358d04c3430cc8f0bd0f116cc73",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/07.jpg",
+      "bytes": 350549,
+      "sha256": "8ba7b763ece5c9969b7b3e8c44c0c5e39a685d20d898048ecc9ba288791b1e50",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/08.jpg",
+      "bytes": 389057,
+      "sha256": "5e16de8c6a1696d0d0aca45088967f0a644b3487229e33cd0bb564ef88aad177",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/09.jpg",
+      "bytes": 353135,
+      "sha256": "679e6d332402e38a8d8d6d31bab6496c644243e9698a0fe0d14a3a8e4d9b2260",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/10.jpg",
+      "bytes": 337015,
+      "sha256": "e5179a0ce28283a2536c035b420bf12228d82182db1760053770d67900f2f8a6",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "linkedin/mieszko-cztery-aplikacje.pdf",
+      "bytes": 3996145,
+      "sha256": "52e053a5f8ad14d9638579d89a6ddf81648e8061c3cd39e05f472795d4c38a6d"
+    },
+    {
+      "file": "previews/instagram/01.jpg",
+      "bytes": 49449,
+      "sha256": "c73d6327bbe36fe3f5a30edf5a2404a856ce13593c8c2eb12c1c98ce02c7c9b7",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/02.jpg",
+      "bytes": 30755,
+      "sha256": "abbb16c03bef1a723e72534dc1f8b9e7cabcfc87ced843299a8e761c79fd02d4",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/03.jpg",
+      "bytes": 33208,
+      "sha256": "1e67f86844af66bc5c37ac845ac5d04be73b729b931975b6124b655c859f052e",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/04.jpg",
+      "bytes": 29921,
+      "sha256": "49bbb2ddcd926ad446f7408cc1f34d4338f53567552f6e2d82b6eec406e728db",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/05.jpg",
+      "bytes": 37254,
+      "sha256": "912b069a5121566292e174f42a3959b3655bcb5525af0979b09ed8ff68617f3b",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/06.jpg",
+      "bytes": 48749,
+      "sha256": "bbb8fe68b37b0316c0abb65d80d50a55dd9f909159b85ccf39606c117221b6c2",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/07.jpg",
+      "bytes": 46471,
+      "sha256": "31041d08eb86231c2a1005eb76622cebc40a5bcc8db08b317586941481db3f1c",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/08.jpg",
+      "bytes": 49771,
+      "sha256": "548d09e27442cf234f5f57f80f3d0c2e824e47dcb24e1deb497f556330380819",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/09.jpg",
+      "bytes": 46142,
+      "sha256": "3d66f6b05f618215580b9fbdf506f3d9c11d86908e7860083fd1dcb449939e25",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/10.jpg",
+      "bytes": 44022,
+      "sha256": "a0894003e57482e02d4b4fd8914075d42ae9a96903828241c4769e1c23573064",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 56016,
+      "sha256": "5ac0977372d0baee35d6b9b9e31ea648494c88b834edfc7b4d99b3727ddcca27",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 36440,
+      "sha256": "a74e5e979b880246005cf3704ff0e1e92e9b233470926ec8647040a51e6cce43",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 38535,
+      "sha256": "3a9f5bd915b08d4cfc422c79a34fb35a5c94583e0ebe0989d35ee518e68ae0dc",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/04.jpg",
+      "bytes": 35794,
+      "sha256": "5b46721a545832c949c608ea799163a5f6d0eac59459efe6366ef9f4f3645ba1",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/05.jpg",
+      "bytes": 43457,
+      "sha256": "17383b599d322471c85f3a3625700e9d7d0a00aa4648d451fe247fbf636db92f",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/06.jpg",
+      "bytes": 54359,
+      "sha256": "c7b2bdc2bb62f90d8e38a02dfb535d6850ea626d915d52aec677e308a969df73",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/07.jpg",
+      "bytes": 52216,
+      "sha256": "493ff5d945ba268b07c0af1a32ca5191a897faf82d6fb783bc52fd8b9b02fe3b",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/08.jpg",
+      "bytes": 56114,
+      "sha256": "0a90b1ae18a21409c1d52b71af8350d18725433fb0f8c31b90c8346c6386f0af",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/09.jpg",
+      "bytes": 52742,
+      "sha256": "42c07b6798441c2d77c6d579b11bbaf3f097970e3e8be2ca7fbe6da19ac3138a",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/10.jpg",
+      "bytes": 49287,
+      "sha256": "08e9bfe9ec8c5ca64b4d2a3c4e6e171ee95da26edf8ad81710d4355ca7d0fcd4",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/tapety/01-wspolny-horyzont-desktop.jpg",
+      "bytes": 143478,
+      "sha256": "a26aea046861af1477265707f32883850aa56702d998bfc9563e18c9419bba0e",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/01-wspolny-horyzont-phone.jpg",
+      "bytes": 122869,
+      "sha256": "c213510b8ddfcd11b4e88a9c24ea3ed198ed29e6b0b9913428affbc203038225",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "previews/tapety/02-mapa-ciekawosci-desktop.jpg",
+      "bytes": 137870,
+      "sha256": "425c3d663f62397f21f19a2c571d6feb638e8b40e76cbf994c4623e33df75914",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/02-mapa-ciekawosci-phone.jpg",
+      "bytes": 122999,
+      "sha256": "c8bf5743044e81301ee1c7ccea88cf741c32ae1065a54e1e6f66d72d46e79fa2",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "previews/tapety/03-nocna-pracownia-desktop.jpg",
+      "bytes": 117250,
+      "sha256": "448f49f9f5b067537ca2dfceee76c9a308303d06dabfe18602a8606e7dcb721c",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/03-nocna-pracownia-phone.jpg",
+      "bytes": 116484,
+      "sha256": "e36911660d746e096b3b4c06f348c991b2925d87893b16cf02c2ef1637d1af7c",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "previews/tapety/04-wyspy-wyobrazni-desktop.jpg",
+      "bytes": 113939,
+      "sha256": "c5563cc51eddf0a6f97378593988777507bef450399a7df90e32d5b3f4db5c0b",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/04-wyspy-wyobrazni-phone.jpg",
+      "bytes": 102391,
+      "sha256": "458d51f7753b4df93c6c72fe5258eecdd90346c7891b8836d3d968f4e939c550",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "stories/01.jpg",
+      "bytes": 436293,
+      "sha256": "365e3d8491e59ea68c79d7fc0dc56481b52b464ede64e4f08f2356df71580f93",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 235744,
+      "sha256": "2adf71ed3b41982ba70b8a0d4f77388c150936b03a5305f5783ff78029bc316a",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 299314,
+      "sha256": "749771ef30a380cd605e8ad5433acc8c7021d00b412e4a2b4dbce4679c4ebf1e",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/04.jpg",
+      "bytes": 238303,
+      "sha256": "7356237b20ab43291f4b4a9e5dd429851e86ce2fa96f1ca289e1127ec241c330",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/05.jpg",
+      "bytes": 356638,
+      "sha256": "14fa169378f63dd174a818c9a87913ab93ffc9e68d30b89ff7b591e2c8c09ec9",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/06.jpg",
+      "bytes": 435482,
+      "sha256": "682319aa620ee5fd527f46d27c8366827f4ee8a3cfdb014a26e1475930777680",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/07.jpg",
+      "bytes": 392808,
+      "sha256": "1f4d99842cc8bbc7acef5cb5763403dda36d0cbc56782d69524539bdff7bd50f",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/08.jpg",
+      "bytes": 441398,
+      "sha256": "8e5a2cb28834ef266bdfb197870fe1706b4a15c1ad05c9c558a4a7e2972a5a11",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/09.jpg",
+      "bytes": 401432,
+      "sha256": "99358a02cb3bf6dca14ebd3f44c7ae2210f86fdd4ea4dfcc5960184834101d0a",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/10.jpg",
+      "bytes": 379220,
+      "sha256": "701fa22a89825786be151d9a52bae914fa1896f58152ec417faf1676c2a1f6e8",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "tapety/01-wspolny-horyzont-desktop.png",
+      "bytes": 2877966,
+      "sha256": "1f5fbea8982fd42c497623a48ef7f045bf369f325995a5103a88882cd69b4179",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/01-wspolny-horyzont-phone.png",
+      "bytes": 2648045,
+      "sha256": "35671dd7ddcc7927afa962411ed512466c49bd0cdb4e09467f49dc8324c0ee86",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/02-mapa-ciekawosci-desktop.png",
+      "bytes": 2888730,
+      "sha256": "758ecd45fca77c054f5fe96b35f5b0c0ddaf83a70c6e6b901be9221a4cb60e85",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/02-mapa-ciekawosci-phone.png",
+      "bytes": 2665747,
+      "sha256": "52f130a08d33585888bc717c9cbdcdc7e17ca2b1b3cd544c4a6640860e8f53cf",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/03-nocna-pracownia-desktop.png",
+      "bytes": 2343441,
+      "sha256": "5f1ce9e60ca0de51debc12be46821dee5429b5f385268debb57af49b36b27cb4",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/03-nocna-pracownia-phone.png",
+      "bytes": 2453943,
+      "sha256": "925297ae4b394872030db68dc2a096a48f89550b2f74424fd1dd4be7fb0642e8",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/04-wyspy-wyobrazni-desktop.png",
+      "bytes": 2435210,
+      "sha256": "590fbc09436e6f579567860a94c6014d553ffb8640b84dad1e7d6f1a92f73017",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/04-wyspy-wyobrazni-phone.png",
+      "bytes": 2498186,
+      "sha256": "6f4efff5350bce62248ca4096b53f808a31e9eafd996d10c5de7e7fbecab5cf0",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/PROMPTS.json",
+      "bytes": 17905,
+      "sha256": "6632b6c290d9ef76ea9e9693ecf3d503e0d8b5571b9f5433f69a94a9225880ae"
+    },
+    {
+      "file": "tapety/README.txt",
+      "bytes": 514,
+      "sha256": "42ab66e8fc7b305948d59e94f0ad36c2ae8fe9acc4474997bd687b7ce33cc27f"
+    },
+    {
+      "file": "tapety/ZRODLA.txt",
+      "bytes": 785,
+      "sha256": "3572ac1a438c8716d8a608d216094235b59950ace5ef5d626feef69ff70d0efe"
+    },
+    {
+      "file": "teksty/bluesky.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "teksty/facebook.txt",
+      "bytes": 608,
+      "sha256": "d8f35c53a801b340a830a4af4979eb1f13af51127c3696d0c69988ca87bf21a8"
+    },
+    {
+      "file": "teksty/instagram.txt",
+      "bytes": 897,
+      "sha256": "cf893063f4479b73a31f991c6311d627bc2178513e985af8db8a6a2268c81f82"
+    },
+    {
+      "file": "teksty/linkedin.txt",
+      "bytes": 1175,
+      "sha256": "3fc59af0a43df451216b8166e1b6854e6df432e632b3e74b739885098127d045"
+    },
+    {
+      "file": "teksty/mastodon.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 2819,
+      "sha256": "d71aaed454b12d49ef3544e126e97105f6ae99ec6d6988cc00bf3e5bd1b5e62a"
+    },
+    {
+      "file": "teksty/threads.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "teksty/x.txt",
+      "bytes": 228,
+      "sha256": "75f384b49cff4b01815dd5d1a3fe56e46cd7420ddcad05f4cdd4fbb79cc1671b"
+    },
+    {
+      "file": "uniwersalne/kwadrat.jpg",
+      "bytes": 283301,
+      "sha256": "c69c7183e321620b1a925aec60bc04c3934123b5c419b4f635000bece9ccef77",
+      "width": 1080,
+      "height": 1080
+    }
+  ]
+}

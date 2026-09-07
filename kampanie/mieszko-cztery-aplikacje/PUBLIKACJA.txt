@@ -1,0 +1,12 @@
+PAKIET DO RĘCZNEJ PUBLIKACJI
+
+Zrobiłem cztery aplikacje
+
+1. Stories: 10 JPG, 1080 × 1920; kolejność i linki w teksty/stories-linki.txt.
+2. Instagram: 10 JPG, 1080 × 1350; opis w teksty/instagram.txt.
+3. Facebook: grafika 1200 × 630 oraz teksty/facebook.txt.
+4. LinkedIn: 10-stronicowy PDF oraz teksty/linkedin.txt.
+5. Krótki post: grafika 1080 × 1080 oraz wersje Threads, Bluesky, Mastodon i X w teksty/.
+6. Tapety: oryginalne obrazy generatora w dwóch osobnych orientacjach. Rzeczywiste rozmiary są w manifeście.
+
+Copy pozostaje propozycją do oceny autora. Publikacja paczki w katalogu nie publikuje postów. Na ekranach dane są przykładami z materiałów App Store.

@@ -1,0 +1,20 @@
+Autor aplikacji i materiałów: Mieszko Mahboob.
+
+Funkcje i dostępność sprawdzono 07.09.2026 w oficjalnych kartach Apple:
+https://apps.apple.com/pl/app/%C5%BCabhop/id6789961777
+https://apps.apple.com/pl/app/pogodapark/id6808553115
+https://apps.apple.com/pl/app/chmurnik/id6782159027
+https://apps.apple.com/pl/app/kosmiczne-laboratorium/id6808138806
+
+Publiczne strony:
+https://jakiesluchawki.github.io/zabhop/
+https://jakiesluchawki.github.io/zabhop/planer-energylandia/
+https://linktr.ee/mieszkomahboob
+https://chmurnik.cloud/
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/
+
+Obrazy: oryginalne ilustracje projektów oraz nowe tapety wygenerowane narzędziem OpenAI Imagegen. Generowane ilustracje nie są ekranami aplikacji. Zrzuty pokazują rzeczywisty interfejs z opublikowanych materiałów App Store.
+
+Typografia: Manrope i Fraunces, SIL Open Font License. Dokładna treść i skład zostały przygotowane deterministycznie. W PDF-ie użyto gotowych plansz w tej samej kolejności.
+
+Głosy Kosmicznego Laboratorium: Iza Szela i Piotr Makowski. W tym pakiecie nie ma nagrań audio ani wideo.

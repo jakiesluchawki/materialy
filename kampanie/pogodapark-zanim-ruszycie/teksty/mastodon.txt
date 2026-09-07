@@ -1,0 +1,2 @@
+Zrobiłem PogodaPark: wybierz dzień, dodaj grupę i zobacz plan wizyty w Energylandii. Pogoda, atrakcje, przerwy i eksport PDF. Niezależna aplikacja w WWW oraz na iPhone’a i iPada.
+https://jakiesluchawki.github.io/zabhop/planer-energylandia/

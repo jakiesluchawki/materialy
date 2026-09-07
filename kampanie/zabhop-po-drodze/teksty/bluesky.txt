@@ -1,0 +1,2 @@
+Zrobiłem ŻabHopa: wybierasz sklep w okolicy, a strzałka pokazuje kierunek. Do tego odległość, dostępne godziny i trasa piesza w Apple Maps. Bezpłatnie na iPhone’a. Niezależny projekt.
+https://jakiesluchawki.github.io/zabhop/

@@ -1,0 +1,13 @@
+Zanim ruszycie do parku, można poukładać dzień.
+
+Zrobiłem PogodaPark — niezależny planer wizyty w Energylandii. Wybierasz dzień i uczestników, uwzględniasz wiek, wzrost, tempo oraz ulubione rodzaje atrakcji. Możesz sprawdzić prognozy, obejrzeć plan i zachować go jako PDF albo udostępnić krótkim linkiem.
+
+W parku plan da się zmieniać: oznaczyć odwiedzone miejsce lub wymienić atrakcję na inną odpowiednią dla grupy.
+
+PogodaPark jest dostępny w WWW oraz bezpłatnie na iPhone’a i iPada. Linki zebrałem na profilu.
+
+Jeśli użyjesz go przed wyjazdem, chętnie usłyszę, co ułatwił, a czego zabrakło.
+
+To niezależna aplikacja, niepowiązana z operatorem Energylandii. Prognozy i czasy są orientacyjne; bieżące komunikaty, zasady atrakcji i decyzje obsługi mają pierwszeństwo.
+
+#PogodaPark #AutorskieAplikacje #PlanDnia

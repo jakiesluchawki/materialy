@@ -1,0 +1,463 @@
+[
+  {
+    "id": "zabhop-po-drodze",
+    "project": "ŻabHop",
+    "hub": "gdzie-zaba",
+    "title": "Po drodze do sklepu",
+    "subtitle": "Kierunek, wybór i mała aplikacja pod ręką.",
+    "web": "https://jakiesluchawki.github.io/zabhop/",
+    "store": "https://apps.apple.com/pl/app/%C5%BCabhop/id6789961777",
+    "captions": {
+      "instagram": "Zrobiłem ŻabHopa — małą aplikację na iPhone’a, która pomaga wybrać sklep w okolicy i znaleźć jego kierunek.\n\nDuża strzałka, odległość, dostępne godziny otwarcia i porównanie do pięciu sklepów. Gdy potrzebujesz przebiegu trasy pieszej, możesz otworzyć ją w Apple Maps.\n\nBaza sklepów, kierunek i odległość działają również bez internetu. Aktualizacje oraz Apple Maps potrzebują połączenia.\n\nŻabHop jest bezpłatny, bez konta, reklam i analityki. W App Store szukaj: ŻabHop. Link do aplikacji znajdziesz na moim profilu.\n\nJeśli sprawdzisz ją przy najbliższym spacerze, chętnie usłyszę, co było pomocne.\n\nNiezależny projekt, bez powiązania z prezentowanymi sieciami. Strzałka wskazuje kierunek w linii prostej. Godziny oraz czas dojścia mogą się zmieniać.\n\n#ŻabHop #AutorskieAplikacje #iPhone",
+      "linkedin": "ŻabHop: mały produkt z konkretnym zadaniem.\n\nZrobiłem aplikację na iPhone’a, która pomaga wybrać sklep w okolicy i zobaczyć jego kierunek. W tym projekcie najważniejsze są duża strzałka, odległość i prosty wybór celu.\n\nMożna porównać do pięciu sklepów, sprawdzić dostępne godziny oraz otworzyć trasę pieszą w Apple Maps. Kierunek w linii prostej i przebieg trasy to dwa różne odczyty — aplikacja ich nie utożsamia.\n\nKatalog sklepów jest zapisany lokalnie. Kierunek i odległość działają także bez internetu, a aktualizacje oraz Apple Maps korzystają z sieci.\n\nŻabHop jest bezpłatny, bez konta, reklam i analityki. Dołączam krótką opowieść o jego użyciu. Chętnie poznam uwagi z rzeczywistego spaceru.\n\nhttps://jakiesluchawki.github.io/zabhop/\nhttps://apps.apple.com/pl/app/%C5%BCabhop/id6789961777\n\nTo niezależny projekt, bez powiązania z sieciami sklepów. Godziny i czas dojścia mogą się zmieniać.",
+      "facebook": "Po drodze do sklepu można sprawdzić ŻabHopa.\n\nTo moja mała aplikacja na iPhone’a: wybierasz sklep, a strzałka pokazuje jego kierunek. Obok są odległość, dostępne godziny i orientacyjny czas dojścia. Trasę pieszą otworzysz w Apple Maps.\n\nBezpłatnie, bez konta i reklam. Jeśli skorzystasz przy najbliższych zakupach, napisz, jak się sprawdził.\n\nhttps://jakiesluchawki.github.io/zabhop/\nhttps://apps.apple.com/pl/app/%C5%BCabhop/id6789961777\n\nNiezależny projekt, bez powiązania z sieciami. Strzałka wskazuje linię prostą; godziny i czasy mogą się zmieniać.",
+      "short": "Zrobiłem ŻabHopa: wybierasz sklep w okolicy, a strzałka pokazuje kierunek. Do tego odległość, dostępne godziny i trasa piesza w Apple Maps. Bezpłatnie na iPhone’a. Niezależny projekt.\nhttps://jakiesluchawki.github.io/zabhop/"
+    },
+    "cards": [
+      {
+        "title": "Po drodze\ndo sklepu.",
+        "body": "Zrobiłem ŻabHopa: małą aplikację na iPhone’a, która pomaga znaleźć sklep w okolicy. Wybierasz cel, a duża strzałka pokazuje, w którą stronę jest.",
+        "number": 1,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "Najpierw\nwybierz cel.",
+        "body": "Żabka albo sklep innej popularnej sieci. Możesz obejrzeć kilka miejsc w okolicy i zdecydować, do którego chcesz pójść. Wybór zostaje po Twojej stronie.",
+        "number": 2,
+        "note": "Przykładowy ekran; widoczne dane są historyczne.",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "W tę stronę.",
+        "body": "Kierunek i odległość zmieniają się, gdy idziesz. Strzałka wskazuje cel w linii prostej. To przydatny punkt odniesienia, a przebieg drogi sprawdzisz osobno.",
+        "number": 3,
+        "note": "Kierunek w linii prostej, nie przebieg trasy.",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "A którędy\nna piechotę?",
+        "body": "Trasę pieszą otworzysz w Apple Maps. Możesz tam sprawdzić ulice i przejścia, którymi dojdziesz do wybranego sklepu. Usługi map wymagają połączenia z internetem.",
+        "number": 4,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "Teraz czy\nna później?",
+        "body": "Sprawdź dostępne godziny otwarcia. Tryb „Otwarte teraz” pomaga przy bieżących zakupach, a „Na później” pozwala obejrzeć także sklepy zamknięte w tej chwili.",
+        "number": 5,
+        "note": "Godziny mogą się zmieniać. Sprawdź oznaczenia w aplikacji.",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "Porównaj\nkilka miejsc.",
+        "body": "ŻabHop pozwala porównać do pięciu sklepów. Odległość, dostępne godziny i orientacyjny czas dojścia pomagają wybrać cel odpowiedni na ten spacer.",
+        "number": 6,
+        "note": "Czas dojścia jest orientacyjny.",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "Pod ręką,\ntakże offline.",
+        "body": "Baza sklepów jest zapisana w aplikacji. Kierunek i odległość działają również bez internetu. Odświeżenie katalogu oraz Apple Maps potrzebują połączenia.",
+        "number": 7,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "Bez konta.\nPo prostu hop.",
+        "body": "Aplikacja jest bezpłatna, bez reklam i analityki. Dostęp do lokalizacji służy do wskazywania sklepów w Twoim otoczeniu. Nie trzeba zakładać konta.",
+        "number": 8,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "Mała żaba.\nNowe tapety.",
+        "body": "Do aplikacji dołożyłem dwa nowe, filcowe krajobrazy. Każdy ma osobną kompozycję na telefon i komputer. Możesz zachować sam obraz, bez napisów.",
+        "number": 9,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/materialy/tapety/gdzie-zaba/"
+      },
+      {
+        "title": "Sprawdź\nprzy spacerze.",
+        "body": "W App Store szukaj ŻabHop. Jeśli użyjesz go przy najbliższych zakupach, chętnie usłyszę, co było pomocne i co warto poprawić. Link prowadzi do aplikacji.",
+        "number": 10,
+        "note": "",
+        "link": "https://apps.apple.com/pl/app/%C5%BCabhop/id6789961777"
+      }
+    ],
+    "links": [
+      [
+        "Cała kampania",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-CALOSC.zip",
+        "Sociale, teksty i tapety"
+      ],
+      [
+        "Instagram",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-INSTAGRAM.zip",
+        "10 JPG + opis"
+      ],
+      [
+        "Stories",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-STORIES.zip",
+        "10 JPG + linki"
+      ],
+      [
+        "Facebook",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-FACEBOOK.zip",
+        "Grafika + post"
+      ],
+      [
+        "LinkedIn",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-LINKEDIN.zip",
+        "10-stronicowy PDF + post"
+      ],
+      [
+        "Krótkie posty",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-KROTKIE-POSTY.zip",
+        "Kwadrat + Threads, Bluesky, Mastodon, X"
+      ],
+      [
+        "Teksty i linki",
+        "kampanie/zabhop-po-drodze/teksty/stories-linki.txt",
+        "Kolejność i treść Stories"
+      ]
+    ],
+    "wallpaperCount": 2,
+    "wallpapers": [
+      {
+        "file": "01-w-dobra-strone-desktop.png",
+        "title": "W dobrą stronę",
+        "orientation": "desktop"
+      },
+      {
+        "file": "01-w-dobra-strone-phone.png",
+        "title": "W dobrą stronę",
+        "orientation": "phone"
+      },
+      {
+        "file": "02-maly-spacer-desktop.png",
+        "title": "Mały spacer",
+        "orientation": "desktop"
+      },
+      {
+        "file": "02-maly-spacer-phone.png",
+        "title": "Mały spacer",
+        "orientation": "phone"
+      }
+    ]
+  },
+  {
+    "id": "pogodapark-zanim-ruszycie",
+    "project": "PogodaPark",
+    "hub": "pogodapark",
+    "title": "Zanim ruszycie do parku",
+    "subtitle": "Dzień, grupa, pogoda i plan wizyty.",
+    "web": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/",
+    "store": "https://apps.apple.com/pl/app/pogodapark/id6808553115",
+    "captions": {
+      "instagram": "Zanim ruszycie do parku, można poukładać dzień.\n\nZrobiłem PogodaPark — niezależny planer wizyty w Energylandii. Wybierasz dzień i uczestników, uwzględniasz wiek, wzrost, tempo oraz ulubione rodzaje atrakcji. Możesz sprawdzić prognozy, obejrzeć plan i zachować go jako PDF albo udostępnić krótkim linkiem.\n\nW parku plan da się zmieniać: oznaczyć odwiedzone miejsce lub wymienić atrakcję na inną odpowiednią dla grupy.\n\nPogodaPark jest dostępny w WWW oraz bezpłatnie na iPhone’a i iPada. Linki zebrałem na profilu.\n\nJeśli użyjesz go przed wyjazdem, chętnie usłyszę, co ułatwił, a czego zabrakło.\n\nTo niezależna aplikacja, niepowiązana z operatorem Energylandii. Prognozy i czasy są orientacyjne; bieżące komunikaty, zasady atrakcji i decyzje obsługi mają pierwszeństwo.\n\n#PogodaPark #AutorskieAplikacje #PlanDnia",
+      "linkedin": "PogodaPark: od informacji o pogodzie do planu dla grupy.\n\nZrobiłem niezależną aplikację pomagającą przygotować wizytę w Energylandii. Łączy wybór dnia, uczestników i atrakcji z prognozami oraz dostępnymi danymi o parku.\n\nPrzy układaniu planu znaczenie mają wiek i wzrost uczestników, tempo, przerwa na posiłek i czas dojścia. Gotową trasę można obejrzeć na mapie, zmieniać, wyeksportować do PDF-a lub udostępnić krótkim linkiem.\n\nIstotne było dla mnie także pokazanie granic danych: źródła i czas aktualizacji są widoczne, a brakujące lub nieaktualne informacje są oznaczane. To pomoc w przygotowaniu dnia; ostateczne zasady i decyzje należą do operatora parku.\n\nPogodaPark działa w WWW i jest dostępny bezpłatnie na iPhone’a oraz iPada. Planowanie odbywa się bez konta.\n\nhttps://jakiesluchawki.github.io/zabhop/planer-energylandia/\nhttps://apps.apple.com/pl/app/pogodapark/id6808553115\n\nChętnie usłyszę uwagi od osób planujących wizytę. Aplikacja jest niezależna, niepowiązana z operatorem Energylandii. Prognozy i czasy oczekiwania lub dojścia są orientacyjne.",
+      "facebook": "PogodaPark jest gotowy do sprawdzenia przed wyjazdem.\n\nTo mój niezależny planer wizyty w Energylandii. Wybierasz dzień, dodajesz grupę, sprawdzasz pogodę i oglądasz plan atrakcji z przerwami. Możesz zachować go w PDF-ie albo udostępnić krótkim linkiem.\n\nW WWW oraz bezpłatnie na iPhone’a i iPada:\nhttps://jakiesluchawki.github.io/zabhop/planer-energylandia/\nhttps://apps.apple.com/pl/app/pogodapark/id6808553115\n\nJeśli przygotowujesz wyjazd, sprawdź plan dla swojej grupy i napisz, co warto dopracować.\n\nNiezależna aplikacja, bez powiązania z operatorem Energylandii. Prognozy i czasy są orientacyjne; bieżące komunikaty oraz zasady parku mają pierwszeństwo.",
+      "short": "Zrobiłem PogodaPark: wybierz dzień, dodaj grupę i zobacz plan wizyty w Energylandii. Pogoda, atrakcje, przerwy i eksport PDF. Niezależna aplikacja w WWW oraz na iPhone’a i iPada.\nhttps://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+    },
+    "cards": [
+      {
+        "title": "Zanim ruszycie\ndo parku.",
+        "body": "Zrobiłem PogodaPark, żeby można było przygotować wizytę w Energylandii w jednym miejscu: wybrać dzień, uwzględnić grupę, sprawdzić pogodę i obejrzeć plan.",
+        "number": 1,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Pogoda\nalbo plan.",
+        "body": "Na początku masz dwie ścieżki. Możesz przyjrzeć się prognozom na najbliższe dni albo od razu zacząć układać wizytę. Wybierz to, od czego chcesz dziś zacząć.",
+        "number": 2,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Kto jedzie\nz Tobą?",
+        "body": "Dodaj dorosłych i dzieci. Wybierz przedziały wieku i wzrostu, tempo oraz ulubione rodzaje atrakcji. Plan uwzględnia te informacje podczas dobierania przystanków.",
+        "number": 3,
+        "note": "O dopuszczeniu do atrakcji decydują jej zasady i obsługa.",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Spójrz\nna prognozę.",
+        "body": "PogodaPark zbiera prognozy i pokazuje źródła oraz czas aktualizacji. Możesz uwzględnić pogodę w przygotowaniach, pamiętając, że warunki w ciągu dnia mogą się zmienić.",
+        "number": 4,
+        "note": "Prognoza nie jest gwarancją warunków w parku.",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Jeden plan\ndla grupy.",
+        "body": "Zobacz kolejność atrakcji, czas dojścia i przerwę na posiłek. Plan pomaga poukładać dzień, a Ty możesz ocenić, czy takie tempo odpowiada osobom, z którymi jedziesz.",
+        "number": 5,
+        "note": "Przykładowy plan i orientacyjne czasy.",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Coś się zmienia?\nZmień plan.",
+        "body": "W parku możesz oznaczać odwiedzone miejsca i wymienić atrakcję na inną odpowiednią dla grupy. Mapa i szczegóły przystanków pomagają odnaleźć się w kolejnych krokach.",
+        "number": 6,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Dane mają\nswoją godzinę.",
+        "body": "Kolejki, pokazy i godziny działania pomagają planować, kiedy są dostępne. Aplikacja oznacza informacje nieaktualne lub brakujące. Bieżące komunikaty parku mają pierwszeństwo.",
+        "number": 7,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Zachowaj\nna później.",
+        "body": "Gotowy plan możesz wyeksportować do graficznego PDF-a albo udostępnić krótkim linkiem. Zapisany plan zostaje na urządzeniu; część danych i udostępnianie potrzebują internetu.",
+        "number": 8,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Park może\nzostać na ekranie.",
+        "body": "Przygotowałem też dwa nowe motywy tapet: dzień w parku i pogodę po drodze. Filc, papier i spokojne ścieżki — w osobnych kompozycjach na telefon oraz komputer.",
+        "number": 9,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/materialy/tapety/pogodapark/"
+      },
+      {
+        "title": "Ułóż\nswój dzień.",
+        "body": "PogodaPark działa w WWW i jest dostępny bezpłatnie na iPhone’a oraz iPada. Otwórz aplikację i sprawdź plan dla swojej grupy. Chętnie usłyszę, co warto w nim dopracować.",
+        "number": 10,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      }
+    ],
+    "links": [
+      [
+        "Cała kampania",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-CALOSC.zip",
+        "Sociale, teksty i tapety"
+      ],
+      [
+        "Instagram",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-INSTAGRAM.zip",
+        "10 JPG + opis"
+      ],
+      [
+        "Stories",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-STORIES.zip",
+        "10 JPG + linki"
+      ],
+      [
+        "Facebook",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-FACEBOOK.zip",
+        "Grafika + post"
+      ],
+      [
+        "LinkedIn",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-LINKEDIN.zip",
+        "10-stronicowy PDF + post"
+      ],
+      [
+        "Krótkie posty",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-KROTKIE-POSTY.zip",
+        "Kwadrat + Threads, Bluesky, Mastodon, X"
+      ],
+      [
+        "Teksty i linki",
+        "kampanie/pogodapark-zanim-ruszycie/teksty/stories-linki.txt",
+        "Kolejność i treść Stories"
+      ]
+    ],
+    "wallpaperCount": 2,
+    "wallpapers": [
+      {
+        "file": "01-dzien-w-parku-desktop.png",
+        "title": "Dzień w parku",
+        "orientation": "desktop"
+      },
+      {
+        "file": "01-dzien-w-parku-phone.png",
+        "title": "Dzień w parku",
+        "orientation": "phone"
+      },
+      {
+        "file": "02-pogoda-po-drodze-desktop.png",
+        "title": "Pogoda po drodze",
+        "orientation": "desktop"
+      },
+      {
+        "file": "02-pogoda-po-drodze-phone.png",
+        "title": "Pogoda po drodze",
+        "orientation": "phone"
+      }
+    ]
+  },
+  {
+    "id": "mieszko-cztery-aplikacje",
+    "project": "Mieszko Mahboob",
+    "hub": "mieszko",
+    "title": "Zrobiłem cztery aplikacje",
+    "subtitle": "Dźwięk, AI i autorskie aplikacje",
+    "web": "https://linktr.ee/mieszkomahboob",
+    "store": null,
+    "captions": {
+      "instagram": "Zrobiłem cztery aplikacje i chcę pokazać je razem.\n\nCHMURNIK — do przyglądania się niebu, poznawania chmur i zapisywania własnych obserwacji.\n\nKosmiczne Laboratorium — malarska pracownia fizyki dla dzieci. Najpierw pomysł, potem eksperyment i porównanie wyniku.\n\nŻabHop — mała aplikacja pokazująca kierunek do sklepu w okolicy.\n\nPogodaPark — niezależny planer wizyty w Energylandii, od wyboru dnia i grupy po pogodę oraz plan atrakcji.\n\nKażda ma inny temat i własny wygląd. Łączy je to, że są częścią mojej pracy: dźwięk, AI i autorskie aplikacje.\n\nW linkach na profilu znajdziesz WWW i App Store każdego projektu. Do tej serii przygotowałem też cztery wspólne tapety na telefon i komputer.\n\nJeśli zajrzysz do którejś aplikacji, napisz, co zwróciło Twoją uwagę.\n\n#MieszkoMahboob #AutorskieAplikacje #CHMURNIK #KosmiczneLaboratorium #ŻabHop #PogodaPark",
+      "linkedin": "Zrobiłem cztery aplikacje. Każda odpowiada na inne pytanie.\n\nCo widzę na niebie? CHMURNIK łączy atlas prawdziwych fotografii chmur z własną kolekcją obserwacji i ćwiczeniami.\n\nCo się stanie, gdy zmienię warunki eksperymentu? Kosmiczne Laboratorium to malarska pracownia fizyki dla dzieci: przewidywanie, próba i porównanie wyniku. Narrację tworzą głosy Izy Szeli i Piotra Makowskiego.\n\nW którą stronę jest sklep? ŻabHop pokazuje kierunek, odległość i dostępne godziny. Trasę pieszą można otworzyć w Apple Maps.\n\nJak przygotować dzień w parku? PogodaPark pomaga ułożyć wizytę w Energylandii z uwzględnieniem grupy, prognoz, atrakcji i przerw. To projekt niezależny od operatora parku.\n\nPokazuję je razem jako część swojej pracy z dźwiękiem, AI i autorskimi aplikacjami. Każdy projekt zachowuje własny język — od prawdziwych fotografii i filcu po malarskie obserwatorium.\n\nDołączam krótką opowieść w dokumencie. WWW oraz App Store wszystkich aplikacji zebrałem tutaj:\nhttps://linktr.ee/mieszkomahboob\n\nJeśli sprawdzisz któryś projekt, chętnie poznam konkretną uwagę: co było czytelne, przydatne albo wymaga poprawy.",
+      "facebook": "Zebrałem w jedną opowieść cztery aplikacje, które zrobiłem.\n\nCHMURNIK pomaga przyglądać się niebu. Kosmiczne Laboratorium pozwala sprawdzać pomysły w eksperymentach z fizyki. ŻabHop wskazuje kierunek do sklepu, a PogodaPark pomaga przygotować wizytę w Energylandii.\n\nKażda ma swój temat, obraz i sposób użycia. Wszystkie możesz otworzyć z jednego miejsca — tam są WWW i App Store:\nhttps://linktr.ee/mieszkomahboob\n\nDołożyłem też cztery tapety łączące chmury, obserwatorium, żabę z kompasem i park.\n\nJeśli zajrzysz do któregoś projektu, napisz, co zwróciło Twoją uwagę.",
+      "short": "Zrobiłem cztery aplikacje: CHMURNIK, Kosmiczne Laboratorium, ŻabHop i PogodaPark. Niebo, fizyka, droga do sklepu i dzień w parku — cztery różne tematy. Wszystkie projekty zebrałem tutaj:\nhttps://linktr.ee/mieszkomahboob"
+    },
+    "cards": [
+      {
+        "title": "Zrobiłem\ncztery aplikacje.",
+        "body": "Każda zajmuje się czymś innym: niebem, fizyką, drogą do sklepu albo dniem w parku. Chcę je dziś pokazać razem — i krótko opowiedzieć, co można w nich zrobić.",
+        "number": 1,
+        "note": "",
+        "link": "https://linktr.ee/mieszkomahboob"
+      },
+      {
+        "title": "Najpierw\nspójrz w górę.",
+        "body": "CHMURNIK pomaga przyglądać się niebu. Jest w nim atlas prawdziwych fotografii chmur i miejsce na własne obserwacje, rozpoznania oraz notatki. Możesz wracać do swoich kadrów.",
+        "number": 2,
+        "note": "",
+        "link": "https://chmurnik.cloud/"
+      },
+      {
+        "title": "Potem sprawdź\nswój pomysł.",
+        "body": "Kosmiczne Laboratorium to malarska pracownia fizyki dla dzieci. Najpierw przewidujesz, potem uruchamiasz eksperyment i porównujesz wynik: od przyciągania po fazy Księżyca.",
+        "number": 3,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+      },
+      {
+        "title": "A teraz\npo zakupy.",
+        "body": "ŻabHop pokazuje kierunek do sklepu w okolicy. Wybierasz cel, sprawdzasz odległość i dostępne godziny. Strzałka wskazuje linię prostą; trasę pieszą otworzysz w Apple Maps.",
+        "number": 4,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/zabhop/"
+      },
+      {
+        "title": "I na dzień\nw parku.",
+        "body": "PogodaPark pomaga przygotować wizytę w Energylandii. Dzień, uczestnicy, prognoza, atrakcje i przerwy układają się w plan, który można zachować albo udostępnić swojej grupie.",
+        "number": 5,
+        "note": "Niezależna aplikacja, niepowiązana z operatorem parku.",
+        "link": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/"
+      },
+      {
+        "title": "Każda ma\nwłasny świat.",
+        "body": "W CHMURNIKU są fotografie i filc. W Kosmicznym Laboratorium — malarska noc i ciepłe okno. ŻabHop ma żabę i kompas, a PogodaPark papierową mapę oraz ścieżki.",
+        "number": 6,
+        "note": "",
+        "link": "https://linktr.ee/mieszkomahboob"
+      },
+      {
+        "title": "Jeden autor.\nRóżne zadania.",
+        "body": "To cztery moje aplikacje. Każda ma własny temat i własny sposób użycia. Tutaj pokazuję je razem jako część mojej pracy z dźwiękiem, AI i autorskimi projektami.",
+        "number": 7,
+        "note": "",
+        "link": "https://linktr.ee/mieszkomahboob"
+      },
+      {
+        "title": "Możesz\npo prostu zajrzeć.",
+        "body": "Wszystkie projekty zebrałem w linkach na swoim profilu. Przy każdej aplikacji znajdziesz WWW i App Store. Otwórz tę, która jest Ci dziś najbliższa, i zobacz, jak działa.",
+        "number": 8,
+        "note": "",
+        "link": "https://linktr.ee/mieszkomahboob"
+      },
+      {
+        "title": "Cztery światy\nna jednym ekranie.",
+        "body": "Do tej opowieści przygotowałem cztery wspólne tapety. Chmury, obserwatorium, żaba z kompasem i park spotykają się w jednym krajobrazie. Są wersje na telefon i komputer.",
+        "number": 9,
+        "note": "",
+        "link": "https://jakiesluchawki.github.io/materialy/tapety/mieszko/"
+      },
+      {
+        "title": "Mieszko\nMahboob.",
+        "body": "Dźwięk, AI i autorskie aplikacje. Jeśli wypróbujesz któryś projekt, napisz, co zwróciło Twoją uwagę. Wszystkie linki i kontakt zebrałem w jednym miejscu.",
+        "number": 10,
+        "note": "",
+        "link": "https://linktr.ee/mieszkomahboob"
+      }
+    ],
+    "links": [
+      [
+        "Cała kampania",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-CALOSC.zip",
+        "Sociale, teksty i tapety"
+      ],
+      [
+        "Instagram",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-INSTAGRAM.zip",
+        "10 JPG + opis"
+      ],
+      [
+        "Stories",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-STORIES.zip",
+        "10 JPG + linki"
+      ],
+      [
+        "Facebook",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-FACEBOOK.zip",
+        "Grafika + post"
+      ],
+      [
+        "LinkedIn",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-LINKEDIN.zip",
+        "10-stronicowy PDF + post"
+      ],
+      [
+        "Krótkie posty",
+        "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-KROTKIE-POSTY.zip",
+        "Kwadrat + Threads, Bluesky, Mastodon, X"
+      ],
+      [
+        "Teksty i linki",
+        "kampanie/mieszko-cztery-aplikacje/teksty/stories-linki.txt",
+        "Kolejność i treść Stories"
+      ]
+    ],
+    "wallpaperCount": 4,
+    "wallpapers": [
+      {
+        "file": "01-wspolny-horyzont-desktop.png",
+        "title": "Wspólny horyzont",
+        "orientation": "desktop"
+      },
+      {
+        "file": "01-wspolny-horyzont-phone.png",
+        "title": "Wspólny horyzont",
+        "orientation": "phone"
+      },
+      {
+        "file": "02-mapa-ciekawosci-desktop.png",
+        "title": "Mapa ciekawości",
+        "orientation": "desktop"
+      },
+      {
+        "file": "02-mapa-ciekawosci-phone.png",
+        "title": "Mapa ciekawości",
+        "orientation": "phone"
+      },
+      {
+        "file": "03-nocna-pracownia-desktop.png",
+        "title": "Nocna pracownia",
+        "orientation": "desktop"
+      },
+      {
+        "file": "03-nocna-pracownia-phone.png",
+        "title": "Nocna pracownia",
+        "orientation": "phone"
+      },
+      {
+        "file": "04-wyspy-wyobrazni-desktop.png",
+        "title": "Wyspy wyobraźni",
+        "orientation": "desktop"
+      },
+      {
+        "file": "04-wyspy-wyobrazni-phone.png",
+        "title": "Wyspy wyobraźni",
+        "orientation": "phone"
+      }
+    ]
+  }
+]

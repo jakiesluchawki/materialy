@@ -1,0 +1,11 @@
+PogodaPark jest gotowy do sprawdzenia przed wyjazdem.
+
+To mój niezależny planer wizyty w Energylandii. Wybierasz dzień, dodajesz grupę, sprawdzasz pogodę i oglądasz plan atrakcji z przerwami. Możesz zachować go w PDF-ie albo udostępnić krótkim linkiem.
+
+W WWW oraz bezpłatnie na iPhone’a i iPada:
+https://jakiesluchawki.github.io/zabhop/planer-energylandia/
+https://apps.apple.com/pl/app/pogodapark/id6808553115
+
+Jeśli przygotowujesz wyjazd, sprawdź plan dla swojej grupy i napisz, co warto dopracować.
+
+Niezależna aplikacja, bez powiązania z operatorem Energylandii. Prognozy i czasy są orientacyjne; bieżące komunikaty oraz zasady parku mają pierwszeństwo.

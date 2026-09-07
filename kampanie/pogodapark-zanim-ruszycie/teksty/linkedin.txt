@@ -1,0 +1,14 @@
+PogodaPark: od informacji o pogodzie do planu dla grupy.
+
+Zrobiłem niezależną aplikację pomagającą przygotować wizytę w Energylandii. Łączy wybór dnia, uczestników i atrakcji z prognozami oraz dostępnymi danymi o parku.
+
+Przy układaniu planu znaczenie mają wiek i wzrost uczestników, tempo, przerwa na posiłek i czas dojścia. Gotową trasę można obejrzeć na mapie, zmieniać, wyeksportować do PDF-a lub udostępnić krótkim linkiem.
+
+Istotne było dla mnie także pokazanie granic danych: źródła i czas aktualizacji są widoczne, a brakujące lub nieaktualne informacje są oznaczane. To pomoc w przygotowaniu dnia; ostateczne zasady i decyzje należą do operatora parku.
+
+PogodaPark działa w WWW i jest dostępny bezpłatnie na iPhone’a oraz iPada. Planowanie odbywa się bez konta.
+
+https://jakiesluchawki.github.io/zabhop/planer-energylandia/
+https://apps.apple.com/pl/app/pogodapark/id6808553115
+
+Chętnie usłyszę uwagi od osób planujących wizytę. Aplikacja jest niezależna, niepowiązana z operatorem Energylandii. Prognozy i czasy oczekiwania lub dojścia są orientacyjne.

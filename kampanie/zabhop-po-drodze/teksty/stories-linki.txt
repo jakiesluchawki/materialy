@@ -1,0 +1,45 @@
+STORIES — KOLEJNOŚĆ I LINKI
+
+Statyczne JPG 01–10, 1080 × 1920. Możesz opublikować całą historię lub wybrane plansze.
+Dodaj prawdziwą naklejkę Link na Instagramie, w pustym polu x=240, y=1510, szerokość=600, wysokość=120. Na eksportowanym JPG nie ma klikalnego elementu.
+
+01. Po drodze do sklepu.
+Zrobiłem ŻabHopa: małą aplikację na iPhone’a, która pomaga znaleźć sklep w okolicy. Wybierasz cel, a duża strzałka pokazuje, w którą stronę jest.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+02. Najpierw wybierz cel.
+Żabka albo sklep innej popularnej sieci. Możesz obejrzeć kilka miejsc w okolicy i zdecydować, do którego chcesz pójść. Wybór zostaje po Twojej stronie.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+03. W tę stronę.
+Kierunek i odległość zmieniają się, gdy idziesz. Strzałka wskazuje cel w linii prostej. To przydatny punkt odniesienia, a przebieg drogi sprawdzisz osobno.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+04. A którędy na piechotę?
+Trasę pieszą otworzysz w Apple Maps. Możesz tam sprawdzić ulice i przejścia, którymi dojdziesz do wybranego sklepu. Usługi map wymagają połączenia z internetem.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+05. Teraz czy na później?
+Sprawdź dostępne godziny otwarcia. Tryb „Otwarte teraz” pomaga przy bieżących zakupach, a „Na później” pozwala obejrzeć także sklepy zamknięte w tej chwili.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+06. Porównaj kilka miejsc.
+ŻabHop pozwala porównać do pięciu sklepów. Odległość, dostępne godziny i orientacyjny czas dojścia pomagają wybrać cel odpowiedni na ten spacer.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+07. Pod ręką, także offline.
+Baza sklepów jest zapisana w aplikacji. Kierunek i odległość działają również bez internetu. Odświeżenie katalogu oraz Apple Maps potrzebują połączenia.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+08. Bez konta. Po prostu hop.
+Aplikacja jest bezpłatna, bez reklam i analityki. Dostęp do lokalizacji służy do wskazywania sklepów w Twoim otoczeniu. Nie trzeba zakładać konta.
+Link: https://jakiesluchawki.github.io/zabhop/
+
+09. Mała żaba. Nowe tapety.
+Do aplikacji dołożyłem dwa nowe, filcowe krajobrazy. Każdy ma osobną kompozycję na telefon i komputer. Możesz zachować sam obraz, bez napisów.
+Link: https://jakiesluchawki.github.io/materialy/tapety/gdzie-zaba/
+
+10. Sprawdź przy spacerze.
+W App Store szukaj ŻabHop. Jeśli użyjesz go przy najbliższych zakupach, chętnie usłyszę, co było pomocne i co warto poprawić. Link prowadzi do aplikacji.
+Link: https://apps.apple.com/pl/app/%C5%BCabhop/id6789961777
+

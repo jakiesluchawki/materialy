@@ -1,0 +1,10 @@
+Po drodze do sklepu można sprawdzić ŻabHopa.
+
+To moja mała aplikacja na iPhone’a: wybierasz sklep, a strzałka pokazuje jego kierunek. Obok są odległość, dostępne godziny i orientacyjny czas dojścia. Trasę pieszą otworzysz w Apple Maps.
+
+Bezpłatnie, bez konta i reklam. Jeśli skorzystasz przy najbliższych zakupach, napisz, jak się sprawdził.
+
+https://jakiesluchawki.github.io/zabhop/
+https://apps.apple.com/pl/app/%C5%BCabhop/id6789961777
+
+Niezależny projekt, bez powiązania z sieciami. Strzałka wskazuje linię prostą; godziny i czasy mogą się zmieniać.

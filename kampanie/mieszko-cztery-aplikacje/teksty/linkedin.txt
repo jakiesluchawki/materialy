@@ -1,0 +1,16 @@
+Zrobiłem cztery aplikacje. Każda odpowiada na inne pytanie.
+
+Co widzę na niebie? CHMURNIK łączy atlas prawdziwych fotografii chmur z własną kolekcją obserwacji i ćwiczeniami.
+
+Co się stanie, gdy zmienię warunki eksperymentu? Kosmiczne Laboratorium to malarska pracownia fizyki dla dzieci: przewidywanie, próba i porównanie wyniku. Narrację tworzą głosy Izy Szeli i Piotra Makowskiego.
+
+W którą stronę jest sklep? ŻabHop pokazuje kierunek, odległość i dostępne godziny. Trasę pieszą można otworzyć w Apple Maps.
+
+Jak przygotować dzień w parku? PogodaPark pomaga ułożyć wizytę w Energylandii z uwzględnieniem grupy, prognoz, atrakcji i przerw. To projekt niezależny od operatora parku.
+
+Pokazuję je razem jako część swojej pracy z dźwiękiem, AI i autorskimi aplikacjami. Każdy projekt zachowuje własny język — od prawdziwych fotografii i filcu po malarskie obserwatorium.
+
+Dołączam krótką opowieść w dokumencie. WWW oraz App Store wszystkich aplikacji zebrałem tutaj:
+https://linktr.ee/mieszkomahboob
+
+Jeśli sprawdzisz któryś projekt, chętnie poznam konkretną uwagę: co było czytelne, przydatne albo wymaga poprawy.

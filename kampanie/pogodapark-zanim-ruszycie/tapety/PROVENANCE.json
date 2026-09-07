@@ -1,0 +1,72 @@
+{
+  "project": "PogodaPark",
+  "date": "2026-09-07",
+  "method": "Built-in Codex ImageGen, one independent generation per output; no crop or enlargement.",
+  "styleReference": "Existing PogodaPark felt, paper and thread illustration system; locally inspected reference images.",
+  "outputs": [
+    {
+      "file": "01-dzien-w-parku-desktop.png",
+      "prompt": "Use case: stylized-concept. Create one finished landscape desktop wallpaper, 16:9, beautifully composed across the full wide frame. PogodaPark visual world: tactile handmade felt, layered softly textured paper and cotton thread, restrained craft illustration, refined and elegant. Title of concept, NOT image text: Dzień w parku. A peaceful miniature imaginary amusement park on rounded felt hills: one small roller coaster, one small observation wheel, cord paths gently dividing and rejoining, one calm stitched sun and one soft blue cloud. A wide layered landscape with cream sky occupying roughly upper third, small interesting crafted scenery distributed across lower two thirds and never crowded. Soft morning side light reveals wool fibres and paper grain, stitch details subtly imperfect and human. Palette dusty blush #f2d4d2, pale peach #f8e8e3, warm ivory #fff8f0, olive #5c5935, moss green #477b56, restrained purple #7442d9 accents and honey #efcf6a. No typography, no letters, no numbers, no logos, no watermark, no UI, no borders, no collage. Do not depict or copy any real amusement park layout. Keep every object whole and inside safe frame, gently atmospheric but crisp craft detail, no generic clipart, no plastic toy gloss. Native new wide composition, not crop or enlargement.",
+      "attempts": 1,
+      "qa": {
+        "visuallyInspected": true,
+        "noText": true,
+        "noLogos": true,
+        "originalImaginedLandscape": true,
+        "phoneClockSafeArea": null
+      },
+      "width": 1672,
+      "height": 941,
+      "bytes": 2741046,
+      "sha256": "8586ea3ed83f6e29f5a5a567f836d24cd4d2c2ec6da942ca51108ab8a9244efe"
+    },
+    {
+      "file": "01-dzien-w-parku-phone.png",
+      "prompt": "Use case: stylized-concept. Create one finished tall PHONE LOCKSCREEN WALLPAPER, portrait 9:16. A newly composed vertical scene, not a crop of a horizontal picture. PogodaPark visual world: tactile handmade felt, layered softly textured paper and cotton thread, restrained refined craft illustration. Concept title, NOT image text: Dzień w parku. One peaceful miniature imaginary amusement park on rounded felt hills: a small roller coaster with tiny honey-coloured car, a small observation wheel with purple and honey cabins, cream cotton cord paths gently dividing and rejoining. Visual focus is the charming hand-built park in lower 65 percent of this vertical portrait, a small calm stitched sun and single pale blue felt cloud around upper-middle. TOP 25 PERCENT stays quiet warm ivory paper, clear and uncluttered for phone clock. Soft morning side light reveals wool fibres, paper grain and small subtle hand stitches. Palette dusty blush #f2d4d2, pale peach #f8e8e3, warm ivory #fff8f0, olive #5c5935, moss green #477b56, restrained purple #7442d9 accents and honey #efcf6a. All main objects fully visible inside frame with comfortable margins, bottom tiny layered garden and cord pathway leads inward. No typography, no letters, no numbers, no logos, no watermark, no UI, no borders, no collage. Do not copy a real amusement park layout. Elegant detailed tactile craft, no clipart, no plastic toy gloss, no dark harsh mood. Generate one portrait image only.",
+      "attempts": 1,
+      "qa": {
+        "visuallyInspected": true,
+        "noText": true,
+        "noLogos": true,
+        "originalImaginedLandscape": true,
+        "phoneClockSafeArea": "Upper quarter remains calm ivory paper"
+      },
+      "width": 941,
+      "height": 1672,
+      "bytes": 2763081,
+      "sha256": "69b2cd3a71a7b1701b899c25c09a7ddfccd3f3f8297f01d7ee7123ed20383022"
+    },
+    {
+      "file": "02-pogoda-po-drodze-desktop.png",
+      "prompt": "Use case: stylized-concept. Generate ONE finished landscape DESKTOP WALLPAPER 16:9, separate panoramic artistic composition. Concept title, NOT text: Pogoda po drodze. PogodaPark identity: refined handmade relief collage from layered wool felt, matte cream cotton paper and purple cotton cord. A beautiful vast imagined folded-landscape MAP made from softly curving moss felt hills and peach felt valleys, all filling the entire wide scene rather than sitting in a frame. A single purple cord pathway meanders from lower left, forks gently at center and leads to a tiny purple-and-honey roller coaster far in the right distance. A quiet soft low rainbow made of thin dusty rose, warm honey, muted lavender and moss felt arcs sits over the hills, with TWO airy pale blue stitched wool clouds. Generous warm ivory upper sky, delicate paper grain, beautiful depth from tactile layers, soft daylight from upper left. This must be materially different from a close-up amusement park: the MAP, route, expansive hills and weather are the visual subject; coaster is a very small distant secondary detail. Palette #f2d4d2 #f8e8e3 #fff8f0 #5c5935 #477b56 #7442d9 #efcf6a. Restrained elegant handcrafted mood, no glossy plastic, no clipart, no UI, no markers or buttons. No text, no letters, no numbers, no logos, no watermark, no borders. No real venue replication, no real attraction silhouettes. Every important object fully within the safe canvas. Native wide composition, not crop or upscaled output.",
+      "attempts": 1,
+      "qa": {
+        "visuallyInspected": true,
+        "noText": true,
+        "noLogos": true,
+        "originalImaginedLandscape": true,
+        "phoneClockSafeArea": null
+      },
+      "width": 1672,
+      "height": 941,
+      "bytes": 2620517,
+      "sha256": "85e93548d12ae8e2a7f6adbfb7150c976e2c4e97565bb36761bf0face79a5b33"
+    },
+    {
+      "file": "02-pogoda-po-drodze-phone.png",
+      "prompt": "Use case: stylized-concept. Create ONE finished PHONE LOCKSCREEN WALLPAPER portrait 9:16. This is a newly designed vertical composition, not a crop of a wide landscape. Concept title, NOT text: Pogoda po drodze. Elegant PogodaPark world: tactile handmade layered wool felt, cotton paper, and purple braided cord. Imagine a beautiful expansive felt landscape seen across gently curving olive and moss hills and blush-peach valleys. A purple cord route enters at lower center, winds gracefully uphill, gently forks, and leads to a tiny purple-and-honey roller coaster far away in the upper-middle right hills. A delicate pastel felt rainbow is nestled just above the distant hills; two very small pale blue stitched clouds around the rainbow. Arrange the LANDSCAPE mainly in the LOWER 65 PERCENT. Keep TOP 25 PERCENT a quiet warm ivory textured paper sky, empty and calm for the phone clock. Tiny river in pale blue, minute felt trees, very subtle relief depth, soft side lighting revealing fibres and paper grain. Visual subject is weather and journey through the map-like landscape, NOT a busy theme park. Palette #f2d4d2 #f8e8e3 #fff8f0 #5c5935 #477b56 #7442d9 #efcf6a. Refined natural craft finish. No text, letters, numbers, logos, watermark, borders, interface elements, icons or buttons. No replica of a real venue. All significant objects entirely within the canvas, generous safe margin. No glossy plastic, no vector clipart. One portrait image, native vertical composition.",
+      "attempts": 1,
+      "qa": {
+        "visuallyInspected": true,
+        "noText": true,
+        "noLogos": true,
+        "originalImaginedLandscape": true,
+        "phoneClockSafeArea": "Upper quarter remains calm ivory paper"
+      },
+      "width": 941,
+      "height": 1672,
+      "bytes": 2558132,
+      "sha256": "aee56235e165b0bea746b21bc995b0f658ab90a02555410e468f6aaf7e78114e"
+    }
+  ]
+}

@@ -15,6 +15,48 @@
       "library": "https://jakiesluchawki.github.io/zabhop/premiera/",
       "packs": [
         {
+          "title": "Po drodze do sklepu",
+          "note": "7 września 2026. Pełna opowieść: 10 Stories, 10 plansz karuzeli, Facebook, LinkedIn, krótkie posty i 2 nowe motywy tapet. Copy do oceny autora.",
+          "gallery": "kampanie/zabhop-po-drodze/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-CALOSC.zip",
+              "Sociale, teksty i tapety"
+            ],
+            [
+              "Instagram",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-INSTAGRAM.zip",
+              "10 JPG + opis"
+            ],
+            [
+              "Stories",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-STORIES.zip",
+              "10 JPG + linki"
+            ],
+            [
+              "Facebook",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-FACEBOOK.zip",
+              "Grafika + post"
+            ],
+            [
+              "LinkedIn",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-LINKEDIN.zip",
+              "10-stronicowy PDF + post"
+            ],
+            [
+              "Krótkie posty",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-KROTKIE-POSTY.zip",
+              "Kwadrat + Threads, Bluesky, Mastodon, X"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/zabhop-po-drodze/teksty/stories-linki.txt",
+              "Kolejność i treść Stories"
+            ]
+          ]
+        },
+        {
           "title": "Hop, w świat",
           "note": "Pakiet premierowy ŻabHop: grafiki i teksty do ręcznej publikacji.",
           "gallery": "https://jakiesluchawki.github.io/zabhop/premiera/",
@@ -51,7 +93,21 @@
             ]
           ]
         }
-      ]
+      ],
+      "wallpaperLinks": [
+        [
+          "Galeria nowych tapet",
+          "tapety/gdzie-zaba/",
+          "2 motywy · 4 oryginalnych PNG"
+        ],
+        [
+          "Pobierz wszystkie nowe tapety",
+          "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/GDZIE-ZABA-TAPETY.zip",
+          "ZIP · telefon i komputer"
+        ]
+      ],
+      "wallpaperTitle": "Nowe tapety.",
+      "wallpaperNote": "2 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania."
     },
     {
       "id": "wiciograwitacja",
@@ -405,14 +461,55 @@
       "name": "PogodaPark",
       "short": "Pogoda, plan dnia i materiały projektu.",
       "color": "park",
-      "note": "Ilustracje z aplikacji i linki pod ręką. Tutaj będziemy dodawać kolejne paczki na sociale.",
+      "note": "Opowieść o przygotowaniu dnia w parku: Stories, karuzela, posty, teksty i nowe tapety. Niżej pozostają ilustracje źródłowe aplikacji.",
       "cover": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/entry-choice-v1.jpg",
       "alt": "Filcowa mapa PogodaParku: wybór pogody lub planu dnia.",
       "web": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/",
       "store": "https://apps.apple.com/pl/app/pogodapark/id6808553115",
-      "sectionTitle": "Ilustracje i linki.",
-      "sectionNote": "Materiały źródłowe do kolejnych publikacji. Gotowe Stories, posty i tapety będą pojawiać się tu jako osobne paczki.",
+      "sectionTitle": "Wybierz materiały.",
       "packs": [
+        {
+          "title": "Zanim ruszycie do parku",
+          "note": "7 września 2026. Pełna opowieść: 10 Stories, 10 plansz karuzeli, Facebook, LinkedIn, krótkie posty i 2 nowe motywy tapet. Copy do oceny autora.",
+          "gallery": "kampanie/pogodapark-zanim-ruszycie/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-CALOSC.zip",
+              "Sociale, teksty i tapety"
+            ],
+            [
+              "Instagram",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-INSTAGRAM.zip",
+              "10 JPG + opis"
+            ],
+            [
+              "Stories",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-STORIES.zip",
+              "10 JPG + linki"
+            ],
+            [
+              "Facebook",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-FACEBOOK.zip",
+              "Grafika + post"
+            ],
+            [
+              "LinkedIn",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-LINKEDIN.zip",
+              "10-stronicowy PDF + post"
+            ],
+            [
+              "Krótkie posty",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-KROTKIE-POSTY.zip",
+              "Kwadrat + Threads, Bluesky, Mastodon, X"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/pogodapark-zanim-ruszycie/teksty/stories-linki.txt",
+              "Kolejność i treść Stories"
+            ]
+          ]
+        },
         {
           "title": "Ilustracje PogodaParku",
           "note": "Oryginalne grafiki z obecnej aplikacji. Otwórz wybrany plik, aby go zapisać.",
@@ -459,7 +556,90 @@
           "url": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/weather-dial-v3.jpg",
           "alt": "Filcowa tarcza pogody"
         }
-      ]
+      ],
+      "wallpaperLinks": [
+        [
+          "Galeria nowych tapet",
+          "tapety/pogodapark/",
+          "2 motywy · 4 oryginalnych PNG"
+        ],
+        [
+          "Pobierz wszystkie nowe tapety",
+          "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/POGODAPARK-TAPETY.zip",
+          "ZIP · telefon i komputer"
+        ]
+      ],
+      "wallpaperTitle": "Nowe tapety.",
+      "wallpaperNote": "2 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania."
+    },
+    {
+      "id": "mieszko",
+      "name": "Mieszko",
+      "short": "Dźwięk, AI i autorskie aplikacje.",
+      "color": "author",
+      "note": "Opowieść o czterech aplikacjach, materiały autora i wspólne tapety. Główne miejsce na kolejne serie przygotowane w tym zadaniu.",
+      "cover": "kampanie/mieszko-cztery-aplikacje/previews/tapety/01-wspolny-horyzont-desktop.jpg",
+      "alt": "Cztery projekty w jednym krajobrazie: chmury, żaba z kompasem, park i nocne obserwatorium.",
+      "web": "https://linktr.ee/mieszkomahboob",
+      "packs": [
+        {
+          "title": "Zrobiłem cztery aplikacje",
+          "note": "7 września 2026. Pełna opowieść: 10 Stories, 10 plansz karuzeli, Facebook, LinkedIn, krótkie posty i 4 nowe motywy tapet. Copy do oceny autora.",
+          "gallery": "kampanie/mieszko-cztery-aplikacje/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-CALOSC.zip",
+              "Sociale, teksty i tapety"
+            ],
+            [
+              "Instagram",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-INSTAGRAM.zip",
+              "10 JPG + opis"
+            ],
+            [
+              "Stories",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-STORIES.zip",
+              "10 JPG + linki"
+            ],
+            [
+              "Facebook",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-FACEBOOK.zip",
+              "Grafika + post"
+            ],
+            [
+              "LinkedIn",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-LINKEDIN.zip",
+              "10-stronicowy PDF + post"
+            ],
+            [
+              "Krótkie posty",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-KROTKIE-POSTY.zip",
+              "Kwadrat + Threads, Bluesky, Mastodon, X"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/mieszko-cztery-aplikacje/teksty/stories-linki.txt",
+              "Kolejność i treść Stories"
+            ]
+          ]
+        }
+      ],
+      "sectionTitle": "Opowieści autora.",
+      "wallpaperLinks": [
+        [
+          "Galeria nowych tapet",
+          "tapety/mieszko/",
+          "4 motywy · 8 oryginalnych PNG"
+        ],
+        [
+          "Pobierz wszystkie nowe tapety",
+          "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-TAPETY.zip",
+          "ZIP · telefon i komputer"
+        ]
+      ],
+      "wallpaperTitle": "Wspólne tapety czterech projektów.",
+      "wallpaperNote": "4 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania."
     }
   ],
   "shared": {
@@ -472,5 +652,37 @@
         "Szkic do oceny · PNG 1600 × 1200"
       ]
     ]
-  }
+  },
+  "wallpaperCollections": [
+    [
+      "Mieszko — cztery projekty razem",
+      "tapety/mieszko/",
+      "4 nowe motywy · telefon i komputer"
+    ],
+    [
+      "ŻabHop — filcowe spacery",
+      "tapety/gdzie-zaba/",
+      "2 nowe motywy · telefon i komputer"
+    ],
+    [
+      "PogodaPark — dzień i pogoda",
+      "tapety/pogodapark/",
+      "2 nowe motywy · telefon i komputer"
+    ],
+    [
+      "WICIOGRAWITACJA",
+      "tapety/wiciograwitacja/",
+      "22 motywy · 44 oryginalne PNG"
+    ],
+    [
+      "CHMURNIK — Niebo",
+      "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/#tapety",
+      "20 motywów · oryginały i powiększone 4K"
+    ],
+    [
+      "CHMURNIK — Astra",
+      "https://jakiesluchawki.github.io/chmurnik/premiera/astra/#tapety",
+      "Wcześniejsza kolekcja tapet"
+    ]
+  ]
 }

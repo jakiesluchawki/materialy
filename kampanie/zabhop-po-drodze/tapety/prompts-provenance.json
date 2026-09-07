@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "project": "GDZIE ŻABA / ŻabHop",
+  "collection": "Po drodze",
+  "created": "2026-09-07",
+  "generation": {
+    "tool": "built-in image_gen.imagegen",
+    "mode": "generate",
+    "composition": "Każda orientacja wygenerowana oddzielnie; bez kadrowania i powiększania.",
+    "referenceUse": "Obejrzane ilustracje źródłowe felt-frog.png i felt-compass.png posłużyły jako opisowe odniesienie stylistyczne."
+  },
+  "assets": [
+    {
+      "file": "01-w-dobra-strone-desktop.png",
+      "title": "W dobrą stronę",
+      "orientation": "desktop",
+      "prompt": "Use case: stylized-concept. Asset type: finished desktop wallpaper for the ŻabHop / GDZIE ŻABA world. Create one brand-new artwork, high resolution, landscape 16:9. Theme: W dobrą stronę. Handcrafted felt-and-paper diorama photographed like an exquisite physical set, mature craft quality, tactile wool fibers, precise cut and stacked forms, restrained details, lovely soft shadows, no flat clipart. A friendly olive-green felt frog with a wide rounded cream muzzle and belly, round protruding cream eyes with purple pupils, small pale pink cheek circles, four complete legs and gently splayed toes; consistent with the supplied visual references. The frog sits just right of center beside a large circular pale pink and cream felt compass with a violet two-point pointer angled along a gently curving path. The compass has only simple wool tick marks, NO letters or numbers. Layered cream and pink rolling hills, sparse olive paper plants and a path receding to a small warm opening between hills. The scene must feel spacious and calm: foreground tactile details, a wide quiet cream-pink sky, large negative space on the left for desktop icons. Every important object fully visible, no cropping. Palette #ffe1eb pink, #fff7f1 cream, #625e32 olive and #7040cf violet. Sophisticated soft daylight, delightful but not childish. No text, no typography, no logos, no real navigation instructions, no map labels, no UI, no watermarks, no shop branding.",
+      "attempts": 1,
+      "qa": {
+        "inspected": true,
+        "result": "accepted",
+        "notes": "Przestronna kompozycja pozioma; główne elementy w całości, bez tekstów i znaków marek."
+      },
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1970864,
+      "sha256": "70df832c03652e97a1a1362375b81cb3920ad8a3018faa0530dcb8a2f9658202"
+    },
+    {
+      "file": "01-w-dobra-strone-phone.png",
+      "title": "W dobrą stronę",
+      "orientation": "phone",
+      "prompt": "Use case: stylized-concept. Asset type: finished phone lock-screen wallpaper for ŻabHop / GDZIE ŻABA. Generate a new independently composed vertical 9:16 high-resolution artwork, not a crop. Theme W dobrą stronę. Premium handcrafted felt-and-paper diorama with tactile wool fibers, stacked precise cut forms, natural soft shadows, photographed as a beautiful physical set. Palette pale pink #ffe1eb, cream #fff7f1, olive #625e32, violet #7040cf. A friendly olive-green felt frog with rounded cream muzzle and belly, prominent cream round eyes and violet pupils, pale pink cheek circles, complete four-limbed body and splayed toes sits at the lower center-left. Next to it at lower center-right is a large round pale pink felt compass, cream face, violet two-point pointer and simple tick marks but absolutely NO letters or numbers. Behind them a cream path curves gently into layered pink and cream hills, with sparse delicate olive plants. Important frog and compass entirely within middle 70% of width and below mid-height. Top quarter consists of smooth, quiet cream-pink sky for clock readability; just a faint small distant cloud outside the central clock area. Foreground extends to bottom naturally. Fresh balanced vertical composition, restrained, calm and delightful but mature craft aesthetics. No text, no UI, no logos, no watermarks, no real navigation map, no shop branding. Frog and compass fully visible, no edge crops.",
+      "attempts": 1,
+      "qa": {
+        "inspected": true,
+        "result": "accepted",
+        "notes": "Spokojna górna część pod zegar; główne elementy w całości, bez tekstów i znaków marek."
+      },
+      "width": 941,
+      "height": 1672,
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1967480,
+      "sha256": "406482b7d62437c0e4535c80eb8d2a7dfc401e5e8be7cc91a4f89bc0e002d633"
+    },
+    {
+      "file": "02-maly-spacer-desktop.png",
+      "title": "Mały spacer",
+      "orientation": "desktop",
+      "prompt": "Use case: stylized-concept. Asset type: finished desktop wallpaper for ŻabHop / GDZIE ŻABA. Create a NEW landscape 16:9 high-resolution artwork. Theme: Mały spacer. A sophisticated physical miniature world made of cut wool felt and warm paper, photographed with beautiful macro texture, soft evening light and delicate shadows. A friendly olive felt frog shown in three-quarter side view taking a quiet step to the right on a cream winding path; rounded cream muzzle and belly, expressive prominent cream eyes with violet pupils and little pink cheeks, anatomically coherent four frog limbs, whole frog visible. A small circular pink felt compass with a purple needle sits naturally beside the path, a minor accent. Ahead in the right middle distance, a tiny anonymous cream paper-and-felt shop with a single warm amber glowing window and simple door, utterly without names, signs, logos, awnings with branding or legible marks. The small shop is an inviting destination, not dominant. Layered paper-and-felt hills in dusty pink and cream, sparse olive cut-leaf plants, tranquil broad sky. Scene across lower 60%; frog in center-right, shop farther right, generous quiet open sky and soft low hills at upper-left for desktop icons. Mature restrained craft aesthetics, tactile beauty, gentle charm without generic cartoon or clipart. Dominant palette #ffe1eb pink, #fff7f1 cream, #625e32 olive, tiny #7040cf violet accent, subtle amber from the window. NO text, lettering, numbers, watermarks, logos, recognisable Żabka shop branding, navigation UI or maps. Important elements fully visible.",
+      "attempts": 1,
+      "qa": {
+        "inspected": true,
+        "result": "accepted",
+        "notes": "Przestronna kompozycja pozioma; główne elementy w całości, bez tekstów i znaków marek."
+      },
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 2070024,
+      "sha256": "c8ee24dcfa4691484baf8a10d01148ef9f44b494039400cb0a50326d02ff4831"
+    },
+    {
+      "file": "02-maly-spacer-phone.png",
+      "title": "Mały spacer",
+      "orientation": "phone",
+      "prompt": "Use case: stylized-concept. Asset type: finished vertical phone lock-screen wallpaper for ŻabHop / GDZIE ŻABA. NEW artwork composed specifically for portrait 9:16, high resolution, not a crop. Theme: Mały spacer. Photograph of a beautifully handcrafted miniature landscape made of precise cut felt, soft wool fibers and cream paper, mature meticulous craftsmanship, subtle photographic depth and warm evening light. Layered pink and cream rolling hills and a winding cream path which enters at the bottom and leads towards a small anonymous felt shop farther uphill at center-right. A friendly olive felt frog with cream muzzle and belly, prominent cream round eyes with violet pupils and pink cheek circles is taking a gentle step along this path in the lower-middle of the picture, whole four-limbed frog visible; a tiny pink circular felt compass with purple needle lies beside the path as a subtle accent, not a hero object. The tiny shop has one warm amber lit window and a plain door, no writing or branding, minimal and charming. Keep main frog, shop and compass within central 70% width and below center. Top quarter is a calm uninterrupted softly pink and cream sky, simple low-detail color and texture for phone clock; the hills begin below the top third. Sparse olive plants, beautiful felt fiber textures and softly rounded small stones nearer bottom. Refined calm composition with room to breathe, no clutter. Main palette #ffe1eb, #fff7f1, #625e32, #7040cf; amber window glows gently. No text, no letters or numbers, no logos or watermarks, no recognisable commercial brand, no UI, no real navigation instructions. All key elements completely visible with comfortable margins.",
+      "attempts": 1,
+      "qa": {
+        "inspected": true,
+        "result": "accepted",
+        "notes": "Spokojna górna część pod zegar; główne elementy w całości, bez tekstów i znaków marek."
+      },
+      "width": 941,
+      "height": 1672,
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1930558,
+      "sha256": "9f1bbb4e8e0d6b5e816a725859bb9f79aec7e89259a7a6dc1417dd3c94cf4e40"
+    }
+  ]
+}

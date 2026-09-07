@@ -12,3 +12,9 @@ Kampanie, teksty, ilustracje i tapety projektów w jednym miejscu. Zachowujemy i
 Nie trzeba kopiować całych bibliotek z repozytoriów aplikacji. Nowe materiały mogą prowadzić do istniejących galerii, plików i wydań. Nie umieszczaj tutaj prywatnych notatek, lokalnych indeksów źródeł ani ścieżek z komputera.
 
 Dodanie materiału do katalogu nie jest publikacją posta w social mediach. Plansza autora w sekcji wspólnej pozostaje szkicem do oceny.
+
+## Kampanie i tapety
+
+Pięć podstron: GDZIE ŻABA, WICIOGRAWITACJA, CHMURNIK, PogodaPark i Mieszko. Podstrona Mieszko zbiera opowieści autora i kompozycje obejmujące kilka projektów.
+
+`campaigns.json` przechowuje kolejność plansz, copy i dane galerii. Gotowe pliki są w `kampanie/`, a osobne galerie tapet w `tapety/`. `node tools/render.mjs` odświeża cały katalog, galerie i manifest; nie renderuje grafik social ani nie generuje nowych ilustracji. ZIP-y kampanii są w GitHub Releases, a pojedyncze obrazy oraz PDF-y dostępne także bezpośrednio na stronie.

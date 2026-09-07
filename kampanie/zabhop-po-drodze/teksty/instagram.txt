@@ -1,0 +1,13 @@
+Zrobiłem ŻabHopa — małą aplikację na iPhone’a, która pomaga wybrać sklep w okolicy i znaleźć jego kierunek.
+
+Duża strzałka, odległość, dostępne godziny otwarcia i porównanie do pięciu sklepów. Gdy potrzebujesz przebiegu trasy pieszej, możesz otworzyć ją w Apple Maps.
+
+Baza sklepów, kierunek i odległość działają również bez internetu. Aktualizacje oraz Apple Maps potrzebują połączenia.
+
+ŻabHop jest bezpłatny, bez konta, reklam i analityki. W App Store szukaj: ŻabHop. Link do aplikacji znajdziesz na moim profilu.
+
+Jeśli sprawdzisz ją przy najbliższym spacerze, chętnie usłyszę, co było pomocne.
+
+Niezależny projekt, bez powiązania z prezentowanymi sieciami. Strzałka wskazuje kierunek w linii prostej. Godziny oraz czas dojścia mogą się zmieniać.
+
+#ŻabHop #AutorskieAplikacje #iPhone

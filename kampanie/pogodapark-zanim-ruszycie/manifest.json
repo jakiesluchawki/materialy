@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "project": "PogodaPark",
+  "title": "Zanim ruszycie do parku",
+  "date": "2026-09-07",
+  "status": "pakiet do oceny autora; bez publikacji postów",
+  "copyStatus": "propozycja do oceny",
+  "factsChecked": "2026-09-07",
+  "counts": {
+    "stories": 10,
+    "instagram": 10,
+    "facebook": 1,
+    "square": 1,
+    "linkedinPages": 10,
+    "wallpaperMotifs": 2,
+    "wallpaperFiles": 4
+  },
+  "wallpapers": "Natywne pliki generatora; osobne kompozycje pionowe i poziome, bez skalowania. Rzeczywiste wymiary podano przy plikach.",
+  "files": [
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 6410,
+      "sha256": "5dcf5bf248d63d97e11f5a158d896c5527cec9649999cd585df091757293a584"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 680,
+      "sha256": "003b60c46bdd972a9e14df83577183ac451be25fed6c2f601e506a09fd0eafbc"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 1108,
+      "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
+    },
+    {
+      "file": "facebook/okladka.jpg",
+      "bytes": 146661,
+      "sha256": "d876cc94b934416004b89ec24e034f8faec7ee547132497b8fa080081307e85f",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "instagram/01.jpg",
+      "bytes": 348675,
+      "sha256": "1518b7e0f5f4533da59413ee200ffec1b2290a193557af24ca8213822758b77a",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/02.jpg",
+      "bytes": 285251,
+      "sha256": "91c00adf2f5c5052d563306f414ebc24a7eebab19c2cc27bc9815802007591c2",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/03.jpg",
+      "bytes": 201196,
+      "sha256": "2e8e3624b77560d72dfbf7c39231c5da9c02e15305449fb695469a26fe675ccb",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/04.jpg",
+      "bytes": 216345,
+      "sha256": "67b22708d3b83a7e6a23cc1f4981c0da1af97052d7c91351f72d504051d43dee",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/05.jpg",
+      "bytes": 216515,
+      "sha256": "830d0b5f969007bd434cd3645ea5186e08bb39d3557870a5cbaa612e3e039f44",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/06.jpg",
+      "bytes": 300360,
+      "sha256": "a2f66a2f58d0708695a97937ec0027badd41e81215b8b028958d545d29f00e36",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/07.jpg",
+      "bytes": 206239,
+      "sha256": "156d1afca3a74ea91740f60e5d2d02aa5beeb6830f89580c3e6067fbba1f84dd",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/08.jpg",
+      "bytes": 295022,
+      "sha256": "4871462d3515e272726d0f853254df89bd9b24d1ae64cd2789b082a58a642f4c",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/09.jpg",
+      "bytes": 333643,
+      "sha256": "dd0dc2b5db5286506accf221f5898c7037b4d410b4fc7706f53aa13dd8fd5cc8",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "instagram/10.jpg",
+      "bytes": 344135,
+      "sha256": "b59e91fc861357f8503ba0df88b88868cf684d59bee95c24c77da987f327a6f6",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "linkedin/pogodapark-zanim-ruszycie.pdf",
+      "bytes": 3478215,
+      "sha256": "abc48805d9ccdddf70478f381ca83b33d65312c5af9e473d9762b17cda32fcb4"
+    },
+    {
+      "file": "previews/instagram/01.jpg",
+      "bytes": 43405,
+      "sha256": "9db8413f38993dd068b5bb3f0a43b69638d123d85facbe57c3678cda1c44adfa",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/02.jpg",
+      "bytes": 33181,
+      "sha256": "a1c3e3eb00c5d2a13d0a6313e7ad5f37ea9dee93b4b8260726d2397237d784bf",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/03.jpg",
+      "bytes": 29989,
+      "sha256": "a74a0694014c70ea77639ec9df9d6a91f33ca361994b8ea88fc299e5f25b585d",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/04.jpg",
+      "bytes": 32197,
+      "sha256": "28a24f7974ad73114ba1662bd17edf4270fc32fbe2c89cdec3ddc3faa25a3e41",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/05.jpg",
+      "bytes": 31256,
+      "sha256": "bb31dd19e704f556afcb5341da8d65cea80da6ed0cf21e4ea3eec0d809ffb7d4",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/06.jpg",
+      "bytes": 39462,
+      "sha256": "4ec46491090fc399dab77beaed876bb42d0da2da8e60b412c0c3beb7ee2e9e10",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/07.jpg",
+      "bytes": 30237,
+      "sha256": "0bfc8ea09420da35930d0b7951011f8bb1930ef194543a3a7a0c27cdae207e9f",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/08.jpg",
+      "bytes": 38289,
+      "sha256": "28b13d133ea1d846e90b7941931091b23f2476cece83ed4c75918d1d57bcd2ae",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/09.jpg",
+      "bytes": 42351,
+      "sha256": "67e964cf5d46ba895380eff65a64729f45808fa438a50bb758c6cb0bd8ef5b8d",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/instagram/10.jpg",
+      "bytes": 43432,
+      "sha256": "7f9c5073a235d063238b35a7a1d595da0087b5d75c551508307e576180d4aa83",
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 49382,
+      "sha256": "5855f170e73e7a5248b66854ba53fcab97a61b1b7a2d17b67f3a6c5197f24340",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 39019,
+      "sha256": "520b0709032544db7e6c8e1b53f2b8c62a68e1154b39f605f409bcad7cf540e1",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 33618,
+      "sha256": "dae48dc85065a1fc471956c63a4d49abe77d70b848ac6e79dfa3ac94c479b5f6",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/04.jpg",
+      "bytes": 36645,
+      "sha256": "4967a66aff82c3bd771d3dff0b940fe844c91a2298c48cd0fadaf4a435162b9d",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/05.jpg",
+      "bytes": 34872,
+      "sha256": "d610c9f49bd7cb329b8acff2e720d9bc61f29c9b7c9fae06abe813a41523d4b8",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/06.jpg",
+      "bytes": 45190,
+      "sha256": "4937e61fd456cc1d88f8a56f5d1db525f70fdc0f6e2855804c82aab1092c904d",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/07.jpg",
+      "bytes": 36045,
+      "sha256": "58589401512406fe27ed07b77043507c52514f21517893afb578efa79911212a",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/08.jpg",
+      "bytes": 43732,
+      "sha256": "99f97f9b3e29d6d76311fe9d77ad8039c80f5f46b063cfbd8104f1b60b462a85",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/09.jpg",
+      "bytes": 47899,
+      "sha256": "4beb586096d56a9e1ebb1780b833472a3923678da03ffa8bbc19739798263fb8",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/stories/10.jpg",
+      "bytes": 49468,
+      "sha256": "47647c5fdb2d1bbbdce3f2c750a0ed28626bff4a67071ce671c4b8b783b29bc8",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "previews/tapety/01-dzien-w-parku-desktop.jpg",
+      "bytes": 124262,
+      "sha256": "c71977cdd0a2fb19645c2ae2436159bbc0c81ff11a05c5dcdffe3f889990fc4d",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/01-dzien-w-parku-phone.jpg",
+      "bytes": 130189,
+      "sha256": "a1a925d42bd33fe0e4642cd547db4937829eb1f770a2166ed7e08cbe72e88926",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "previews/tapety/02-pogoda-po-drodze-desktop.jpg",
+      "bytes": 112926,
+      "sha256": "fde574fc0bbbefbaef429c926e559d5c916e9502013917b54f52b0363fcf1897",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "file": "previews/tapety/02-pogoda-po-drodze-phone.jpg",
+      "bytes": 110353,
+      "sha256": "f7b331bbe90a472fa7d9b63063d1163d4c1da81335a7668d2c448605af57ec84",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "file": "stories/01.jpg",
+      "bytes": 392706,
+      "sha256": "56e4c2624f8136d8939870c43c27941ddb0c4dbfba751de0d8d3e514d844e3e2",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 332889,
+      "sha256": "39c0345e13f3d4f27b1248c45f2278bf1b53b7c08e84474a820f9b04b619f5be",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 221181,
+      "sha256": "48f6e4fc433a80ad0db0e6265d07a575604c2da16bac7c20597870d979005c97",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/04.jpg",
+      "bytes": 239221,
+      "sha256": "7957ac6f0f1e15752efcda38750f21cccc3572d641b6a833095a8f9713857080",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/05.jpg",
+      "bytes": 238895,
+      "sha256": "dc5c7c6a24e2753def47ac106cd8c6d5ef8df492587e8cb5da3b801a414f2084",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/06.jpg",
+      "bytes": 340324,
+      "sha256": "32a3d5d49396acb5dc8f60585123eeb581914accabcb5e572a5ccf2971390d47",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/07.jpg",
+      "bytes": 246794,
+      "sha256": "a6d42ad90fdc0e09a4dfd6c7079bc9eb1e5fac0dbe965153ce7c77a3de387b19",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/08.jpg",
+      "bytes": 334531,
+      "sha256": "e261b177f27ba0016b4d0bf31e5bc4bbbe5c9fd8f545d7b72761fe07938b7468",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/09.jpg",
+      "bytes": 377733,
+      "sha256": "d45523b08f6c95c352ffcb60e6dbc4c9e52d3b715f333eac9cde0c63648d5c28",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "stories/10.jpg",
+      "bytes": 387819,
+      "sha256": "8da201364d3af2650ddb64f883386eb007ab1e92bf8f8be0d4b190dfb5a7dc42",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "tapety/01-dzien-w-parku-desktop.png",
+      "bytes": 2741046,
+      "sha256": "8586ea3ed83f6e29f5a5a567f836d24cd4d2c2ec6da942ca51108ab8a9244efe",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/01-dzien-w-parku-phone.png",
+      "bytes": 2763081,
+      "sha256": "69b2cd3a71a7b1701b899c25c09a7ddfccd3f3f8297f01d7ee7123ed20383022",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/02-pogoda-po-drodze-desktop.png",
+      "bytes": 2620517,
+      "sha256": "85e93548d12ae8e2a7f6adbfb7150c976e2c4e97565bb36761bf0face79a5b33",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "tapety/02-pogoda-po-drodze-phone.png",
+      "bytes": 2558132,
+      "sha256": "aee56235e165b0bea746b21bc995b0f658ab90a02555410e468f6aaf7e78114e",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "file": "tapety/PROVENANCE.json",
+      "bytes": 7849,
+      "sha256": "4bc83d989c3a9cd66df17befd12ec61204a1bcc19cb153a0d5d2bdb9d60ece67"
+    },
+    {
+      "file": "teksty/bluesky.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "teksty/facebook.txt",
+      "bytes": 683,
+      "sha256": "32b505ce0957949b779006838be60c824027b29410c81202746f8090fae430bd"
+    },
+    {
+      "file": "teksty/instagram.txt",
+      "bytes": 857,
+      "sha256": "32907b7286d7a8103ee1e93c42836df7cb241cf55f83e1a75ed5f71544dbf7b7"
+    },
+    {
+      "file": "teksty/linkedin.txt",
+      "bytes": 1116,
+      "sha256": "51f579936164cdca9ea5c1eeb6b8ec3e1a5e782787e33f6a8972ab2faf89dd6b"
+    },
+    {
+      "file": "teksty/mastodon.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 3015,
+      "sha256": "537abddf0962973fc31552d236d774ec2b4a84817709a8671b447a6230495f07"
+    },
+    {
+      "file": "teksty/threads.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "teksty/x.txt",
+      "bytes": 246,
+      "sha256": "4f3476c22fd050c554d81b47e7a353ac0c73209d7825159d0f59b035e34c5ab6"
+    },
+    {
+      "file": "uniwersalne/kwadrat.jpg",
+      "bytes": 254012,
+      "sha256": "2b4f25f017bb924fbdfedf0c513274d526f835247831726d722ed3208f7aa207",
+      "width": 1080,
+      "height": 1080
+    }
+  ]
+}

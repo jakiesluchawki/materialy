@@ -1,0 +1,11 @@
+Cztery aplikacje — tapety autora
+07.09.2026
+
+Osiem nowych ilustracji AI powstało w natywnym narzędziu image_gen. Prompty: PROMPTS.json. Cztery motywy, każdy w osobnej kompozycji poziomej i pionowej. Bez skalowania w górę. Ilustracje nie przedstawiają prawdziwych ekranów aplikacji ani rzeczywistych parków.
+
+Język wizualny: istniejące materiały autora i czterech aplikacji: chmury oraz oko CHMURNIKA; malarskie obserwatorium Kosmicznego Laboratorium; żaba i różowy filcowy kompas ŻabHop; filcowa mapa, park i pogoda PogodaParku.
+
+CHMURNIK: https://chmurnik.cloud/
+Kosmiczne Laboratorium: https://jakiesluchawki.github.io/kosmiczne-laboratorium/
+ŻabHop: https://jakiesluchawki.github.io/zabhop/
+PogodaPark: https://jakiesluchawki.github.io/zabhop/planer-energylandia/
