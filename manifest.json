@@ -19,28 +19,43 @@
     },
     {
       "file": "assets/style.css",
-      "bytes": 7347,
-      "sha256": "2cf8fcd799d84d3498c5b8fad8cad15724f83eab91d21020b199169b835160f7"
+      "bytes": 7793,
+      "sha256": "561698d5419b6c778df7f38d11b52ce9622e730ab739014a709fc057d7bc6d3d"
+    },
+    {
+      "file": "autor/mieszko-kierunek.png",
+      "bytes": 775576,
+      "sha256": "d5b36da8682e292c7b1af4a349883a2f763e26c6373afcd480817d2fad52b752"
     },
     {
       "file": "catalog.json",
-      "bytes": 13294,
-      "sha256": "2d282dc47e42ef08c3dedaf198513dbc27b339e8ebf46aec8ced26697f95ef4f"
+      "bytes": 19435,
+      "sha256": "01f9362bf542984cc880b22cb69c3427d0fd67430796bd899194c99d55977737"
     },
     {
       "file": "chmurnik/index.html",
-      "bytes": 5296,
-      "sha256": "87068146432acbcd459352bac160fabeafc3866dc8478e7d625beb95848d5096"
+      "bytes": 7372,
+      "sha256": "9c8ff69684b07b619b93d5a5e51795960b8e17fed0192ebff63d48bcac452e1f"
     },
     {
       "file": "gdzie-zaba/index.html",
-      "bytes": 3200,
-      "sha256": "cb6502a01e9eda1c04bb8afd23260079610cbcd50ca3a7ce8c49cfafca4761f5"
+      "bytes": 3140,
+      "sha256": "41586d0647e8626222ab32231ca7a2979259f061d8ad3f1f1a55c8c4cceeb7d5"
     },
     {
       "file": "index.html",
-      "bytes": 3255,
-      "sha256": "1812f453d5637bd94e5e5b52234c6bf9685d058ee231292315c620f5d4f5e9d5"
+      "bytes": 4497,
+      "sha256": "e515f16b60ec7e7cc37f8945ad59f13209d542eeae7c0d54334eeb2a78e4442b"
+    },
+    {
+      "file": "pogodapark/index.html",
+      "bytes": 3827,
+      "sha256": "8b45c7d8bed0fcc049f70f0f49596f9c4c537c2d3ef8b597b81a1ce98fffe010"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1073,
+      "sha256": "6a25e347714398c8074a074ec69780542ee0ec92a0f56f261cd3904a4d9afba8"
     },
     {
       "file": "tapety/wiciograwitacja/desktop/01-observatory-milky-way-desktop.png",
@@ -159,8 +174,8 @@
     },
     {
       "file": "tapety/wiciograwitacja/index.html",
-      "bytes": 25511,
-      "sha256": "df79f162c0057228d766982c1733b45d7b4d047575bb928c07e0357c4051f3e8"
+      "bytes": 25456,
+      "sha256": "79e7d4c3280619c067d654bee4f6a66af7ecf4c30933b7ddea9d701b7ee6045b"
     },
     {
       "file": "tapety/wiciograwitacja/Kosmiczne-Laboratorium-tapety-komputer-2026-09-05.zip",
@@ -298,9 +313,14 @@
       "sha256": "4214147905c5f1240e54d9b9a35cd046b99de94273181462a9a36f96f51fcdc6"
     },
     {
+      "file": "tools/render.mjs",
+      "bytes": 8540,
+      "sha256": "12f73c316e06fea12738c236888b9a3e1e1679b9690f49a0b420668bff25e58f"
+    },
+    {
       "file": "wiciograwitacja/index.html",
-      "bytes": 7904,
-      "sha256": "708047d4d0cc99a690b33dcbcede81234141b7608db3c79da5f426f008680a69"
+      "bytes": 8305,
+      "sha256": "b8031bfac1f825f543ef791b97366e2839161ffdceda8e2c907dee0317957c21"
     }
   ]
 }

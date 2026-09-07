@@ -1,6 +1,6 @@
 {
   "url": "https://jakiesluchawki.github.io/materialy/",
-  "date": "2026-09-06",
+  "date": "2026-09-07",
   "apps": [
     {
       "id": "gdzie-zaba",
@@ -214,27 +214,91 @@
             ]
           ]
         }
+      ],
+      "extraLinks": [
+        [
+          "Starsza biblioteka social i materiały dodatkowe",
+          "https://jakiesluchawki.github.io/kosmiczne-laboratorium-media/",
+          "Stories, posty, media kit i pakiety"
+        ],
+        [
+          "Wszystkie starsze sociale JPG",
+          "https://github.com/jakiesluchawki/kosmiczne-laboratorium-media/releases/download/media-latest/kosmiczne-laboratorium-social-wszystko-jpg.zip",
+          "ZIP"
+        ]
       ]
     },
     {
       "id": "chmurnik",
       "name": "CHMURNIK",
-      "short": "W tym niebie jest trochę Astry.",
+      "short": "Żeby niebo stawało się znajome.",
       "color": "cloud",
       "note": "Historie powstawania aplikacji, premierowe pakiety i kolekcja tapet. Wszystkie wcześniejsze materiały pozostają w bibliotece CHMURNIKA.",
-      "cover": "https://jakiesluchawki.github.io/chmurnik/premiera/astra/previews/tapety/01-astra-desktop.jpg",
-      "alt": "Pastelowa chmura na fioletowej gwieździe z kolekcji CHMURNIK Astra.",
+      "cover": "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/previews/tapety/11-zagle-desktop.jpg",
+      "alt": "Filcowa żaglówka pod chmurą z kolekcji CHMURNIK Niebo.",
       "web": "https://chmurnik.cloud/",
       "store": "https://apps.apple.com/pl/app/chmurnik/id6782159027",
       "library": "https://jakiesluchawki.github.io/chmurnik/assetySM/",
       "wallpaperLinks": [
         [
-          "Tapety CHMURNIKA",
+          "Galeria tapet Niebo",
+          "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/#tapety",
+          "Podglądy i pojedyncze pliki"
+        ],
+        [
+          "Niebo — oryginały",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-20-TAPET-ORYGINALY.zip",
+          "20 motywów · 40 PNG"
+        ],
+        [
+          "Niebo — powiększone 4K",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-20-TAPET-4K.zip",
+          "20 motywów · 40 PNG"
+        ],
+        [
+          "Astra — wcześniejszy pakiet tapet",
           "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-TAPETY-4K.zip",
           "Istniejący ZIP · 20 PNG"
         ]
       ],
       "packs": [
+        {
+          "title": "Żeby niebo stawało się znajome",
+          "note": "7 września 2026. 13 Stories, 13 plansz karuzeli, Facebook, LinkedIn i 20 motywów tapet.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/",
+          "links": [
+            [
+              "Całość: sociale i tapety",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-CALOSC.zip",
+              "ZIP · wszystkie formaty"
+            ],
+            [
+              "Instagram",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-INSTAGRAM.zip",
+              "13 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-STORIES.zip",
+              "13 PNG"
+            ],
+            [
+              "Facebook",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-FACEBOOK.zip",
+              "Grafika i post"
+            ],
+            [
+              "LinkedIn",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-LINKEDIN.zip",
+              "PDF i post"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ]
+        },
         {
           "title": "W tym niebie jest trochę Astry",
           "note": "Kampania z 4 września 2026.",
@@ -326,7 +390,87 @@
             ]
           ]
         }
+      ],
+      "wallpaperNote": "Kolekcja Niebo: 20 motywów na telefon i komputer, w oryginale i powiększonym eksporcie 4K. Kolekcja Astra pozostaje pod swoim adresem.",
+      "extraLinks": [
+        [
+          "Wcześniejsze Stories z 3 września",
+          "https://jakiesluchawki.github.io/chmurnik/premiera/2026-09-03/",
+          "Galeria historycznego pakietu"
+        ]
+      ]
+    },
+    {
+      "id": "pogodapark",
+      "name": "PogodaPark",
+      "short": "Pogoda, plan dnia i materiały projektu.",
+      "color": "park",
+      "note": "Ilustracje z aplikacji i linki pod ręką. Tutaj będziemy dodawać kolejne paczki na sociale.",
+      "cover": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/entry-choice-v1.jpg",
+      "alt": "Filcowa mapa PogodaParku: wybór pogody lub planu dnia.",
+      "web": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/",
+      "store": "https://apps.apple.com/pl/app/pogodapark/id6808553115",
+      "sectionTitle": "Ilustracje i linki.",
+      "sectionNote": "Materiały źródłowe do kolejnych publikacji. Gotowe Stories, posty i tapety będą pojawiać się tu jako osobne paczki.",
+      "packs": [
+        {
+          "title": "Ilustracje PogodaParku",
+          "note": "Oryginalne grafiki z obecnej aplikacji. Otwórz wybrany plik, aby go zapisać.",
+          "links": [
+            [
+              "Wybór pogody lub planu",
+              "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/entry-choice-v1.jpg",
+              "JPG · Filcowa mapa z dwiema ścieżkami"
+            ],
+            [
+              "Plan dnia",
+              "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/welcome-plan-v1.jpg",
+              "JPG · Ilustracja powitalna planera"
+            ],
+            [
+              "Pogoda",
+              "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/weather-dial-v3.jpg",
+              "JPG · Filcowa tarcza pogody"
+            ],
+            [
+              "Ikona aplikacji",
+              "https://jakiesluchawki.github.io/zabhop/planer-energylandia/icon-192-v3.png",
+              "PNG · 192 × 192 px, do małych podglądów"
+            ]
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "title": "Wybór pogody lub planu",
+          "image": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/entry-choice-v1.jpg",
+          "url": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/entry-choice-v1.jpg",
+          "alt": "Filcowa mapa z dwiema ścieżkami"
+        },
+        {
+          "title": "Plan dnia",
+          "image": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/welcome-plan-v1.jpg",
+          "url": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/welcome-plan-v1.jpg",
+          "alt": "Ilustracja powitalna planera"
+        },
+        {
+          "title": "Pogoda",
+          "image": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/weather-dial-v3.jpg",
+          "url": "https://jakiesluchawki.github.io/zabhop/planer-energylandia/assets/weather-dial-v3.jpg",
+          "alt": "Filcowa tarcza pogody"
+        }
       ]
     }
-  ]
+  ],
+  "shared": {
+    "title": "Materiały wspólne",
+    "note": "Szkice do oceny i materiały obejmujące kilka projektów.",
+    "links": [
+      [
+        "Plansza Mieszko Social Media",
+        "autor/mieszko-kierunek.png",
+        "Szkic do oceny · PNG 1600 × 1200"
+      ]
+    ]
+  }
 }
