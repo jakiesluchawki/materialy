@@ -2,7 +2,7 @@
 
 Katalog Mieszka Mahbooba. [Stały adres](https://jakiesluchawki.github.io/materialy/) prowadzi do ostatniego wydania przekazanego do GitHub Pages. Zapis plików na komputerze nie zmienia tej wersji.
 
-Na początku są trzy serie z Pracowni harmonii, Chmurnika i Kosmicznego Laboratorium. Dział `mieszko/` łączy projekty. Starsze materiały, GDZIE ŻABA i PogodaPark oraz podstrony dawnych galerii pozostają pod swoimi adresami. Kosmiczne Laboratorium zachowuje skrót `wiciograwitacja/`.
+Na początku jest [sześć relacji Mieszka](kampanie/mieszko-piec-minut/) o Pracowni harmonii, Chmurniku i Kosmicznym Laboratorium. Pod nimi znajdziesz osobne serie o każdym projekcie. Dział `mieszko/` łączy projekty. Starsze materiały, GDZIE ŻABA i PogodaPark oraz podstrony dawnych galerii pozostają pod swoimi adresami. Kosmiczne Laboratorium zachowuje skrót `wiciograwitacja/`.
 
 ## Oglądanie i wybór
 
@@ -15,6 +15,8 @@ Na początku są trzy serie z Pracowni harmonii, Chmurnika i Kosmicznego Laborat
 Oceny są prywatne dla tej przeglądarki i adresu. Nie ma kont ani wysyłania notatek. Przed zmianą komputera, przeniesieniem pliku lub wyczyszczeniem danych zapisz kopię ocen. Pliki z uwagami przechowuj poza katalogiem publicznym. Po zmianie treści, obrazu lub linku nowy wariant planszy wymaga własnej oceny. Wybór materiałów nie uruchamia publikacji.
 
 ## Jak odświeżyć katalog
+
+Pole `lead` w `catalog.json` wybiera serię na stronie głównej i w dziale autora. Serie `storiesOnly` mają własny podgląd, pliki JPG i paczkę z adresami naklejek. Dotychczasowe posty i pozostałe formaty zachowują swoje adresy.
 
 Strona składa się ze zwykłych plików. Wystarczy Node.js w aktualnej wersji. Prace nad tą wersją sprawdzono w Node.js 24.
 

@@ -63,6 +63,22 @@ for(const c of campaigns){
     const row=manifest.files.find(f=>f.file===dir+v.file);
     assert(row&&row.bytes===v.bytes&&row.sha256===v.sha256,dir+v.file);
   }
+  if(c.storiesOnly){
+    assert.equal(m.stories,c.cards.length);
+    assert.deepEqual(m.channels,['Stories']);
+    assert.equal(m.files.filter(f=>f.file.startsWith('stories/')).length,c.cards.length);
+    for(const [,target] of c.links)assert(allPaths.has(target),target);
+    const pack=await file(byId(c.id).pack);
+    assert.equal(pack.readUInt32LE(0),0x04034b50);
+    const text=await file(dir+'teksty/stories-linki.txt','utf8');
+    for(const a of c.cards){
+      assert(text.includes(a.body));
+      if(a.link)assert(text.includes(a.label+'\n'+a.link));
+      const f=m.files.find(v=>v.file==='stories/'+String(a.number).padStart(2,'0')+'.jpg');
+      assert.equal(f.width,1080);assert.equal(f.height,1920);
+    }
+    continue;
+  }
   const formats=['instagram','facebook','linkedin','threads','bluesky','mastodon','x'];
   if(!c.captions.short)assert.equal(new Set(formats.map(k=>c.captions[k])).size,formats.length,c.id);
   for(const key of formats){

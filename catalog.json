@@ -759,6 +759,37 @@
       "web": "https://linktr.ee/mieszkomahboob",
       "packs": [
         {
+          "title": "Jeszcze tylko pięć minut…",
+          "date": "2026-12-12",
+          "note": "Dwie nuty, lotnisko i dinozaur. O tym, jak w samym środku młyna wziąłem się za trzy aplikacje naraz.",
+          "links": [
+            [
+              "Pobierz 6 relacji",
+              "kampanie/mieszko-piec-minut/paczki/mieszko-piec-minut-stories.zip",
+              "6 JPG · 1080 × 1920 · ZIP · 4,0 MB"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/mieszko-piec-minut/teksty/stories-linki.txt",
+              "Tekst każdej planszy i adresy trzech naklejek"
+            ],
+            [
+              "Opisy obrazów",
+              "kampanie/mieszko-piec-minut/ALT-TEXT.json",
+              "Ilustracje i pełna treść · JSON"
+            ],
+            [
+              "Źródła i autorstwo",
+              "kampanie/mieszko-piec-minut/ZRODLA.txt",
+              "Rysunki, kroje pisma i przykłady"
+            ]
+          ],
+          "series": [
+            "mieszko-piec-minut"
+          ],
+          "gallery": "kampanie/mieszko-piec-minut/"
+        },
+        {
           "title": "Gdzie ja mam patrzeć?",
           "date": "2026-12-12",
           "note": "Dwie kropki nad nutami, jeden domek nad jeziorem i magnes na ekranie telefonu. Trzy drobiazgi z pracy nad moimi projektami.",
@@ -873,7 +904,8 @@
         "body": "W studiu mogę w kółko słuchać tych samych dwóch sekund. A kiedy siadam do pianina, żeby samemu spróbować to zagrać, po chwili orientuję się, że omijam akurat tę jedną nutę, dla której usiadłem.\n\nDlatego zrobiłem Pracownię harmonii. Dziś mogę sobie zapętlić dwa takty, zwolnić je i sprawdzić, co właściwie gra pianista. Ostatnio w jednym miejscu wystarczyło rozdzielić dwie nuty. Na papierze miały zabrzmieć razem. Na nagraniu słychać je po kolei.\n\nCo mają z tym wspólnego atlas chmur i doświadczenia dla dzieci?\n\nW Chmurniku zostawiam to samo lotnisko, tę samą godzinę i zmieniam wysokość. Przy pasie wieje 8 węzłów, kawałek wyżej już 30. W Kosmicznym Laboratorium zostawiam lampkę w spokoju, przesuwam małego dinozaura i jego cień nagle zajmuje całą scenę.\n\nChyba najbardziej lubię tę krótką chwilę, kiedy już mi się wydaje, że wiem, jak coś działa. A potem mogę to sprawdzić.\n\nPracownia harmonii\nhttps://harmony.mahboob.pl/?lang=pl\n\nChmurnik\nhttps://chmurnik.cloud/\n\nKosmiczne Laboratorium\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/"
       },
       "active": "mieszko-trzy-projekty",
-      "featured": false
+      "featured": false,
+      "lead": "mieszko-piec-minut"
     },
     {
       "id": "gdzie-zaba",
@@ -1174,5 +1206,6 @@
       "Kosmiczne Laboratorium · Jeszcze chwilę pod gwiazdami",
       "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/"
     ]
-  ]
+  ],
+  "lead": "mieszko-piec-minut"
 }

@@ -6,6 +6,8 @@ import {createHash} from 'node:crypto';
 import {esc,url as href,icon,makeView,viewer,reviewFooter,pad,fmtDate,flatten} from './viewer.mjs';
 import {header,texts,editorial,storyContext} from './templates.mjs';
 
+import {frontPage,shortFiles,shortGallery} from './short-series.mjs';
+
 const root=fileURLToPath(new URL('../',import.meta.url));
 const readJSON=async name=>JSON.parse(await readFile(join(root,name+'.json'),'utf8'));
 const [catalog,campaigns,archives]=await Promise.all(['catalog','campaigns','archive'].map(readJSON));
@@ -29,8 +31,9 @@ function page(title,body,prefix='',current='',subset=[],initial=null){
   <title>${esc(title)} · Materiały</title>
   <link rel="stylesheet" href="${prefix}assets/style.css">
   <link rel="stylesheet" href="${prefix}assets/workshop.css">
+  ${!prefix||current==='mieszko'?`<link rel="stylesheet" href="${prefix}assets/relacje.css">`:''}
   <script defer src="${prefix}assets/review-core.js"></script>
-  <script defer src="${prefix}assets/review.js"></script>
+  <script defer src="${prefix}assets/review.js?v=6"></script>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -71,12 +74,14 @@ const others=rest.map(a=>`<a href="${esc(a.id)}/" class="other-story"><img src="
 const w=catalog.wallpaperSpotlight;
 const shared=catalog.shared?`<section class="shared"><div class="section-head"><h2>${esc(catalog.shared.title)}</h2></div><p class="section-note">${esc(catalog.shared.note)}</p>${downloads(catalog.shared.links)}</section>`:'';
 const entry=catalog.apps.find(a=>a.editorial);
-const authorStory=entry?`<a class="new-author" href="${esc(entry.id)}/"><b>Wpis i trzy relacje</b><span>${esc(entry.editorial.title)}</span>${icon('arrow')}</a>`:'';
-const collection=`<section class="home-top">
+const authorStory=entry?`<a class="new-author" href="${esc(entry.id)}/#stories/${esc(entry.active)}/1"><b>Wpis i trzy relacje</b><span>${esc(entry.editorial.title)}</span>${icon('arrow')}</a>`:'';
+const lead=campaigns.find(c=>c.id===catalog.lead);
+const opener=lead?frontPage(lead):`<section class="home-top">
    <div><span class="eyebrow">Mieszko Mahboob <span class="today">${date}</span></span><h1>Nowe opowieści</h1></div>
    <p>Obejrzyj relacje, zaznacz te, które chcesz zachować, i pobierz swój wybór.</p>
- </section>
- <section class="front-list" aria-label="Najnowsze serie">${cards}</section>
+ </section>`;
+const collection=`${opener}
+ <section class="front-list" aria-label="Osobne serie projektów">${cards}</section>
  ${authorStory}
  <section class="older"><div class="section-head"><h2>Więcej projektów</h2><a href="#tapety">Wszystkie tapety ${icon('down')}</a></div><div class="other-list">${others}</div></section>
  <section class="feature latest-wallpaper" id="tapety">
@@ -110,7 +115,9 @@ function campaignMaterials(c,base,detail=false){
 for(const app of catalog.apps){
   const prefix='../',subset=series.filter(s=>s.hub===app.id),current=campaigns.find(c=>c.id===app.active);
   if(!current||!subset.length)throw Error('Brak serii dla '+app.name);
-  const packs=app.packs.filter(p=>!p.series?.includes(app.active)).map(pack=>{
+  const featured=campaigns.find(c=>c.id===app.lead);
+  const initial=featured?.id||app.active;
+  const packs=app.packs.filter(p=>!p.series?.includes(app.active)&&!p.series?.includes(app.lead)).map(pack=>{
     const groups=(pack.series||[]).map(byId);
     const cover=groups[0]?.cards[0].preview;
     const id=groups[0]?'pakiet-'+groups[0].id:'';
@@ -130,9 +137,9 @@ for(const app of catalog.apps){
     ${app.store?`<a class="action" href="${href(app.store,prefix)}">App Store ${icon('up')}</a>`:''}${library}
   </div></section>`;
   const earlier=packs?`<section id="archiwum"><div class="section-head"><h2>Inne materiały</h2><span class="count">${esc(app.name)}</span></div>${packs}</section>`:'';
-  const screen=viewer({series:subset,initial:app.active,base:prefix});
+  const screen=viewer({series:subset,initial,base:prefix})+(featured?shortFiles(featured,prefix,false,downloads):'');
   const body=screen+editorial(app.editorial,prefix)+campaignMaterials(current,prefix)+texts(current,{base:prefix})+storyContext(current,{base:prefix})+earlier+resources+extras+wallpapers+about;
-  await save(app.id+'/index.html',page(app.name,body,prefix,app.id,subset,app.active));
+  await save(app.id+'/index.html',page(app.name,body,prefix,app.id,subset,initial));
 }
 
 for(const campaign of campaigns){
@@ -142,7 +149,13 @@ for(const campaign of campaigns){
     const alt=[card.alt,card.title,card.body,card.note].filter(Boolean).join(' ');
     return `<figure><a href="${story?'#stories/'+esc(campaign.id)+'/'+card.number:path}"><img src="previews/${path}" alt="${esc(alt)}" loading="lazy" width="405" height="${story?'720':'506'}"></a><figcaption><h3>${n}. ${esc(flatten(card.title))}</h3><a href="${path}" download>Pobierz JPG</a></figcaption></figure>`;
   }).join('');
-  const body=viewer({series:subset,initial:campaign.id,base:prefix})+campaignMaterials(campaign,prefix,true)+`
+  const screen=viewer({series:subset,initial:campaign.id,base:prefix});
+  if(campaign.storiesOnly){
+    const body=screen+shortGallery(campaign,prefix,downloads,galleryCards);
+    await save(galleryPath+'index.html',page(campaign.title,body,prefix,campaign.hub,subset,campaign.id));
+    continue;
+  }
+  const body=screen+campaignMaterials(campaign,prefix,true)+`
     <section id="siatka"><div class="section-head"><h2>Wszystkie relacje</h2><span class="count">${campaign.cards.length} JPG · 1080 × 1920</span></div>
       <p class="section-note">Wybierz planszę, żeby ją ocenić. <a href="teksty/stories-linki.txt">Teksty i adresy naklejek</a>.</p><div class="story-grid">${galleryCards('stories')}</div>
     </section>

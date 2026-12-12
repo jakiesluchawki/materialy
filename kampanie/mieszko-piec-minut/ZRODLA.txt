@@ -1,0 +1,28 @@
+Mieszko Mahboob   /   Jeszcze tylko pięć minut…
+
+Ilustracje
+
+Dwa rysunki z Pracowni harmonii i cztery ilustracje do tej opowieści, przygotowane za pomocą ImageGen.
+
+01 i 06   Domowe studio za dnia i nocą. W obu scenach występuje ten sam mały dinozaur.
+02 i 03   Magnetofon szpulowy z zeszytem i trio jazzowe. Oryginalne ilustracje z Pracowni harmonii.
+04   Lotnisko inspirowane krajobrazami Chmurnika.
+05   Teatr cieni z Kosmicznego Laboratorium.
+
+Ilustracje pokazują sceny z opowieści. Widoki aplikacji można obejrzeć pod poniższymi adresami.
+
+Instrument Serif i Instrument Sans · SIL Open Font License
+
+Przykłady z 12 grudnia 2026
+
+03   Pracownia harmonii
+Posłuchaj tych nut
+https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl
+
+04   Chmurnik
+Zobacz Chmurnik
+https://chmurnik.cloud/#/layers/decoder/wind
+
+05   Kosmiczne Laboratorium
+Otwórz Teatr cieni
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows

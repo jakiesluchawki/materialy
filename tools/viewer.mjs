@@ -36,7 +36,7 @@ export async function makeView(root,campaigns,archives){
      if(a.signature && signature!==a.signature)throw Error('Plik kampanii nie zgadza się z wersją tekstu. '+full);
      return {...a,signature,full,preview,width:1080,height:1920};
    }));
-   return {id:c.id,project:c.project,hub:c.hub,title:c.title,subtitle:c.subtitle,status:c.status,date:c.date||'2026-09-07',archive:!c.status,compare:!!c.comparison,related:c.related,gallery:base,cards};
+   return {id:c.id,project:c.project,hub:c.hub,title:c.title,subtitle:c.subtitle,status:c.status,date:c.date||'2026-09-07',archive:!c.status,compare:!!c.comparison,related:c.related,pack:c.storiesOnly?c.links[0][1]:undefined,gallery:base,cards};
  }));
  const series=[...local,...archives].map(c=>({...c,cards:c.cards.map(a=>{
     const stamp=hash(JSON.stringify([a.signature,a.title,a.body,a.link,a.label,a.note,a.alt])).slice(0,20);
@@ -92,9 +92,10 @@ export function viewer({series,initial,base='',single=false}){
        <textarea id="uwaga" placeholder="Co chcesz tu zmienić?" rows="2" maxlength="4000" data-note></textarea>
      </div>
      <div class="film" role="group" aria-label="Przejdź do wybranej planszy" data-thumbs></div>
-     <div class="take-row">
+     <div class="take-row${!single&&series.some(s=>s.pack)?' with-whole':''}">
        <button type="button" class="batch" data-zip disabled>${icon('zip')} <span>Pobierz wybór (0)</span></button>
        <a class="get-one" data-save href="${single?'#stories':url(first.full,base)}" download>${icon('save')}<span>Pobierz JPG</span></a>
+       ${!single&&series.some(s=>s.pack)?`<a class="get-one whole-series" data-whole ${c.pack?'href="'+url(c.pack,base)+'"':'hidden'} download>${icon('zip')}<span>Pobierz całość</span></a>`:''}
      </div>
      <div class="privacy"><p data-privacy>Akceptacja dodaje planszę do paczki. Oceny i uwagi zostają w tej przeglądarce.</p>
        <label class="label-demo" title="Naklejka jest widoczna wyłącznie w podglądzie. Na Instagramie dodaj ją po wczytaniu JPG." data-label-demo><input type="checkbox" data-show-label> Pokaż naklejkę Link</label></div>

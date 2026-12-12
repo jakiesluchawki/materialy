@@ -50,6 +50,10 @@ function postContents(c,key,title,{single=false,base=''}){
 }
 
 export function texts(c,opts={}){
+ if(c.storiesOnly)return `<section class="texts" id="posty-${esc(c.id)}">
+   <div class="section-head"><h2>Teksty i linki</h2></div>
+   ${c.cards.map(card=>`<details class="copy-panel"><summary>${card.number}. ${esc(card.title)}${icon('more')}</summary>${copyBlock(c.id+'-'+card.number,[card.title,card.body,card.link].filter(Boolean).join('\n\n'))}</details>`).join('')}
+ </section>`;
  const labels={instagram:'Instagram',facebook:'Facebook',linkedin:'LinkedIn',...(c.captions.short?
    {short:'Threads, Bluesky, Mastodon i X'}:{threads:'Threads',bluesky:'Bluesky',mastodon:'Mastodon',x:'X'})};
  return `<section class="texts" id="${opts.single?'posty-'+esc(c.id):'teksty'}">

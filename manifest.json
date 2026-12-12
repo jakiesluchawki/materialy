@@ -13,6 +13,16 @@
       "sha256": "279f32c911b0402ed0d2ba9a47fa3c801185946b81dbb04c913fa0f6690e2bbd"
     },
     {
+      "file": "assets/instrumentserif-OFL.txt",
+      "bytes": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "file": "assets/InstrumentSerif-Regular.ttf",
+      "bytes": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
       "file": "assets/nunito-latin-ext-variable.woff2",
       "bytes": 35464,
       "sha256": "511ce967375fd2d924483d798f1086a533259fc675181f62944ec1176fe8786d"
@@ -26,6 +36,16 @@
       "file": "assets/okladki/chmurnik.webp",
       "bytes": 289468,
       "sha256": "f9cc56bd9211fa8cc90d6b443944ffa7e71caba4e6a065ff4c55103a6e917fdd"
+    },
+    {
+      "file": "assets/okladki/mieszko-piec-minut-noc.webp",
+      "bytes": 155448,
+      "sha256": "49acef5f5b7a7b0519dfddff7ad26df1f2dd513147f35ccf9990aed93980b983"
+    },
+    {
+      "file": "assets/okladki/mieszko-piec-minut.webp",
+      "bytes": 290324,
+      "sha256": "be0881d77d001dbfa176800e7c2272e7c63009672516f63acdadfac0868531da"
     },
     {
       "file": "assets/okladki/miniatury.webp",
@@ -738,14 +758,19 @@
       "sha256": "096cd153732e4a4ce905c19f9ecf81fa0e2b2a112da4fef158fc48d01602f1e8"
     },
     {
+      "file": "assets/relacje.css",
+      "bytes": 6110,
+      "sha256": "7b3dc5a284cdb9bf4a947e61db2e7cf14ecf52930f2c1f3fa563a645f2cc3aa2"
+    },
+    {
       "file": "assets/review-core.js",
       "bytes": 7567,
       "sha256": "053649e741ecedd09d6ea41f63358059b79c6b4a6eafc8cba3234795de21cdf3"
     },
     {
       "file": "assets/review.js",
-      "bytes": 27559,
-      "sha256": "9f03287e29c1a180d9c177e0f84f1867e897df38c6530cd3c036c20a2c660be6"
+      "bytes": 28198,
+      "sha256": "9c5bb844dff1cea4628c9701a1b4f63d6c0631ee0c5d833bb11c18d321a1220a"
     },
     {
       "file": "assets/style.css",
@@ -769,23 +794,23 @@
     },
     {
       "file": "campaigns.json",
-      "bytes": 90361,
-      "sha256": "2740e2a6a797327a0866b1e437ddc30d3ac8942e90f78cd3848b6e878f753803"
+      "bytes": 96130,
+      "sha256": "e7e1b278b5765dd04726646352db77a0b0b83fd5480d38077b7569393f564433"
     },
     {
       "file": "catalog.json",
-      "bytes": 47878,
-      "sha256": "488dddf80a47f473570322dafdbecb53cd42f64ab5341a512d4a47ff0784770c"
+      "bytes": 49073,
+      "sha256": "113f758039644095b6a27394172bb908973f0a306be940ef7b1df726a7ea24a8"
     },
     {
       "file": "chmurnik/index.html",
-      "bytes": 316160,
-      "sha256": "fba14669ac0986b8ce3c9b96aba2f85a9c3e71335b0cc65a64accba295663b52"
+      "bytes": 320248,
+      "sha256": "ac05a710842ad2a5128fbb7ace974515c53b17d6a271739ba4472191398de5f7"
     },
     {
       "file": "gdzie-zaba/index.html",
-      "bytes": 191741,
-      "sha256": "180b7afcc6c927c0a2f7fa518be4c211fb16cbeae117ca8346c143a591e8fb90"
+      "bytes": 195829,
+      "sha256": "e5ca0a3dcae70698f4cecc28258e160323ca7c94c13e0ddf09c532cd128154b1"
     },
     {
       "file": "ilustracje/jazz/01-fortepian.jpg",
@@ -844,8 +869,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 167256,
-      "sha256": "d38ba5a50fc8df3c33b88bd39badd04b81f2a1d179d50e6b35102f6718b67c92"
+      "bytes": 172944,
+      "sha256": "4de671d6d662c040c29bb95de77179a2b0b8cc5ad8d71e8a44ff370c1a23070a"
     },
     {
       "file": "kampanie/chmurnik-nad-pasem/ALT-TEXT.json",
@@ -859,8 +884,8 @@
     },
     {
       "file": "kampanie/chmurnik-nad-pasem/index.html",
-      "bytes": 221651,
-      "sha256": "23417fcafafbd1081392f1c05c168f3a65b74255281aa11f83972dc5dbc05b42"
+      "bytes": 225739,
+      "sha256": "7ba4013c3d4fc222d8ba601e2c71b622175349d0f757b538c18fa80e206909bf"
     },
     {
       "file": "kampanie/chmurnik-nad-pasem/instagram/01.jpg",
@@ -1234,8 +1259,8 @@
     },
     {
       "file": "kampanie/harmonia-dwie-nuty/index.html",
-      "bytes": 224502,
-      "sha256": "9692ebeaf01417fec53429bbb1405bd7e55368b76de8ea568a774f5eb4f4d909"
+      "bytes": 228590,
+      "sha256": "30ba3851adb6a463025d9d7cf00ddb80eebf833a25c45bb895264e02a6e0ed62"
     },
     {
       "file": "kampanie/harmonia-dwie-nuty/instagram/01.jpg",
@@ -1609,8 +1634,8 @@
     },
     {
       "file": "kampanie/kosmiczne-teatr-cieni/index.html",
-      "bytes": 224594,
-      "sha256": "4fd51c66911cb8d649f974ca93823774f28bdad8c9e1e0956bb8be1f2aaaa36f"
+      "bytes": 228682,
+      "sha256": "3b1cb01c7e08afa1a71b0c1dd77a22410cd8b878d7042a6231fe7b7d17703ab9"
     },
     {
       "file": "kampanie/kosmiczne-teatr-cieni/instagram/01.jpg",
@@ -1984,8 +2009,8 @@
     },
     {
       "file": "kampanie/mieszko-cztery-aplikacje/index.html",
-      "bytes": 194704,
-      "sha256": "af3f84d692e3c6bf844882474a36ebf4bf6c9e633921a1e28d26f960145f54dd"
+      "bytes": 198849,
+      "sha256": "cad631da23362c360ea1453e05fadd8b91571fa9d86dd5b94dcbabecf22e2b5d"
     },
     {
       "file": "kampanie/mieszko-cztery-aplikacje/instagram/01.jpg",
@@ -2353,6 +2378,101 @@
       "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
     },
     {
+      "file": "kampanie/mieszko-piec-minut/ALT-TEXT.json",
+      "bytes": 2552,
+      "sha256": "fa27240162ed0cbc741627b793379804d3e0b5af5a698acf4101ccec5203368d"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/index.html",
+      "bytes": 186131,
+      "sha256": "e3d0f06cbcfea468f39e3775b6819fdb76239946ff8fdc3ab298cfcca9c92b3a"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/manifest.json",
+      "bytes": 3798,
+      "sha256": "edf9b06fa13ffb8e0e8f17031bed52c6c8e7cca5e0e013e39a60c274466ed37e"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/paczki/mieszko-piec-minut-stories.zip",
+      "bytes": 3999747,
+      "sha256": "d041335b5fef9f297817d5cc71f01233c8337bcb3cc97b951d4ada2317305b80"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/previews/stories/01.jpg",
+      "bytes": 121529,
+      "sha256": "418ed6ff67098cff3628bffe89370c93db631db0ebad0ee50682580d1ee6ec60"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/previews/stories/02.jpg",
+      "bytes": 103882,
+      "sha256": "f4997ea9f30fec084fe4fc9b309ce1c527e57fe29b51db50cb3cb9358df7f424"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/previews/stories/03.jpg",
+      "bytes": 99853,
+      "sha256": "8847f56b94e594a3c7e00bf428b1e25a1353615c1a9cbe3d363a27c44cd21a93"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/previews/stories/04.jpg",
+      "bytes": 124935,
+      "sha256": "1c03ac2a9a6ef63d67db023705b48b1736c9474310631fd9cdb6c559a9e22e75"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/previews/stories/05.jpg",
+      "bytes": 110632,
+      "sha256": "59068643b6ba3f915f656138922a5a9e74e2aaa26119e1a09fa9cd0579a4c654"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/previews/stories/06.jpg",
+      "bytes": 103209,
+      "sha256": "19614fd925b59d6d45ea1b17cdba8e8d5df60098186950d0ef4b20e4dc935b89"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/PUBLIKACJA.txt",
+      "bytes": 691,
+      "sha256": "4b8340418ce468c619328e6e5a235237dae22bded297768e01f2cf5ac2785162"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/stories/01.jpg",
+      "bytes": 731918,
+      "sha256": "02ae70468b605b66f0a06b6a3a4c455c768351f2e84c98db18d9547c619f75c9"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/stories/02.jpg",
+      "bytes": 584644,
+      "sha256": "69383808a4d6c7701435f0db5535b206d383190d8ebc9049fc0d7567e2131887"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/stories/03.jpg",
+      "bytes": 629190,
+      "sha256": "a97383c362931e3f995649596e3ddb2208dccf95aec910bb2b92281dabbc7523"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/stories/04.jpg",
+      "bytes": 773828,
+      "sha256": "17ea81153253a39df0403c0806c9c9e3d1d254c00343bbb6909360a0713c97f6"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/stories/05.jpg",
+      "bytes": 680846,
+      "sha256": "cf9711df8025669fd1222f0191155a17a77ed2d06f4e9e001cba10e69a36b08a"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/stories/06.jpg",
+      "bytes": 596489,
+      "sha256": "0513996a1703d71d5583e84f712dee42035ba4fbaf1628688c530ff21f6567e6"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/teksty/stories-linki.txt",
+      "bytes": 2170,
+      "sha256": "5d1deddb091c5125f8645c9aa8d8e82018d9fa2870d66b9b74cff3df3d73d7bc"
+    },
+    {
+      "file": "kampanie/mieszko-piec-minut/ZRODLA.txt",
+      "bytes": 1005,
+      "sha256": "7a2a81421f029bf8680d4320b47d831ff6f9a612a7fd71453b1ef7e275829d69"
+    },
+    {
       "file": "kampanie/mieszko-trzy-projekty/ALT-TEXT.json",
       "bytes": 2910,
       "sha256": "5d7709b5ded8c611cfe1729c6133451121a0beff0da2026a4bf35e468c5d9434"
@@ -2364,8 +2484,8 @@
     },
     {
       "file": "kampanie/mieszko-trzy-projekty/index.html",
-      "bytes": 201876,
-      "sha256": "d76c8c9ea7455c8fa29fdbb7627195e41b470b9ef5b49ff919906f391b4a5682"
+      "bytes": 206021,
+      "sha256": "eec8623707a2ab1c783f298982de7328eca7cdf673eae2b20b63b346dd517438"
     },
     {
       "file": "kampanie/mieszko-trzy-projekty/instagram/01.jpg",
@@ -2569,8 +2689,8 @@
     },
     {
       "file": "kampanie/pogodapark-zanim-ruszycie/index.html",
-      "bytes": 195158,
-      "sha256": "71fac5a23a5c296b7dce11eaf75e3a826e243e1445e8a421ba84a042d666ad21"
+      "bytes": 199246,
+      "sha256": "adb65246181a7a895e7df92715845e030acb048e397b15c2a91ab71f17a5ab99"
     },
     {
       "file": "kampanie/pogodapark-zanim-ruszycie/instagram/01.jpg",
@@ -2894,8 +3014,8 @@
     },
     {
       "file": "kampanie/zabhop-po-drodze/index.html",
-      "bytes": 193940,
-      "sha256": "31a51dce6cd30d5fb893c84da2089277df73da0daec52ce6a431e951ac9c8787"
+      "bytes": 198028,
+      "sha256": "009a765532f7441b6ab0fc454381d0df6218e39357c378e06ff708c4982d02fa"
     },
     {
       "file": "kampanie/zabhop-po-drodze/instagram/01.jpg",
@@ -3209,38 +3329,38 @@
     },
     {
       "file": "mieszko/index.html",
-      "bytes": 208123,
-      "sha256": "d091a0f2fa1c3c4adfa06fc8fe565919a0e043b459228ee234bbe26df93527c4"
+      "bytes": 222633,
+      "sha256": "f892de87f6fdfd421a29d7c59555fd79f4dd18ed3fa2394b5c1944f8f0216b12"
     },
     {
       "file": "pogodapark/index.html",
-      "bytes": 187934,
-      "sha256": "ab69f632df3e2404974794dd17cc7a37a71a3f860db5551030fc35d9386f8713"
+      "bytes": 192022,
+      "sha256": "0387174364bef00ec42d336de13a910ef2c65c770fec2c6d48a10f9dbae9a470"
     },
     {
       "file": "pracownia-harmonii/index.html",
-      "bytes": 217373,
-      "sha256": "33f62328ab1d08b930204a7793ee2bd21c7de517928dac1936a2e76a2ce55c52"
+      "bytes": 221461,
+      "sha256": "eb0d4aca6da46ae180a6fac2c6dade990a1f6bccb4d852be7a90748df4bf50fb"
     },
     {
       "file": "README.md",
-      "bytes": 4007,
-      "sha256": "30f34420c029c5ea2c0439ef1dffcb149f409c14c02a0983237cec6e91bfae7d"
+      "bytes": 4342,
+      "sha256": "1c0d60ce86fa8518eae1fb2cab9e19dd3b9f05b60ff81b8dac2d098412efdc31"
     },
     {
       "file": "tapety/gdzie-zaba/index.html",
-      "bytes": 159719,
-      "sha256": "415cbea36f5264dd51e84991b7c685278f8477ee9dbef3a19d03c5e386c9b33e"
+      "bytes": 163806,
+      "sha256": "018432147319f8e3c529102858f8e2b43aafceeb019009bd6064402f623f05a0"
     },
     {
       "file": "tapety/mieszko/index.html",
-      "bytes": 161800,
-      "sha256": "3159473bca06792acc108b12dae836d8a1ef417fe6b1aded9a5bf3e96df896be"
+      "bytes": 165944,
+      "sha256": "f8b88e2355d8c359ec95a0aefa6b169efac39f95363620bcf736623ba0062f31"
     },
     {
       "file": "tapety/pogodapark/index.html",
-      "bytes": 159886,
-      "sha256": "8cfd03696d414215adcbe683415d3dbcf7df656a2e0ebf2de52144381375385d"
+      "bytes": 163973,
+      "sha256": "542e772799a72c0dea5bddcf0e7842a5a3dab41c2ee8f379c72353e708198d84"
     },
     {
       "file": "tapety/wiciograwitacja/desktop/01-observatory-milky-way-desktop.png",
@@ -3359,8 +3479,8 @@
     },
     {
       "file": "tapety/wiciograwitacja/index.html",
-      "bytes": 180937,
-      "sha256": "2c4dcf15678cd893021b3b2810dd9725c3cf09bbbf48e3e517eda1fd6e2167dd"
+      "bytes": 185024,
+      "sha256": "9a9c563d2d19cd6136eeae3226b6e6a714ccdc9f885be308306d48f6b75d753f"
     },
     {
       "file": "tapety/wiciograwitacja/Kosmiczne-Laboratorium-tapety-komputer-2026-09-05.zip",
@@ -3499,33 +3619,38 @@
     },
     {
       "file": "tools/check.mjs",
-      "bytes": 6840,
-      "sha256": "4f99783dfa42904fbd0c4f2ced207053ac2f5e8fe93d9a58ccca2e3d26cddf9f"
+      "bytes": 7578,
+      "sha256": "af826b7794714f112debb83d64c8442e3537f81e0c60836e4bf17f4174a3f617"
     },
     {
       "file": "tools/portable.mjs",
-      "bytes": 4221,
-      "sha256": "ebc25d48c2ab679969f83cdaad46cdd432eced5c40bff679982c8e293177f51b"
+      "bytes": 4279,
+      "sha256": "77911dbed0404c6215f8bf22ba35e30e767e94a83f7846d984534c039c50fd37"
     },
     {
       "file": "tools/render.mjs",
-      "bytes": 16641,
-      "sha256": "31ea7686ab72a3579b61a32b751df809cfc826606391afbcaca7dcbc09fa46c3"
+      "bytes": 17373,
+      "sha256": "fa9b6f222450efb64d104c7c612f6b0077bdbff2991f8217fbef7a4de595a00b"
+    },
+    {
+      "file": "tools/short-series.mjs",
+      "bytes": 2694,
+      "sha256": "ca7cc5bc38519addabca0e956c44ca1e2a2cfba71109442a83848d87f462c2d0"
     },
     {
       "file": "tools/templates.mjs",
-      "bytes": 6361,
-      "sha256": "8689df2831a6d6639b3efa1f08bb6b047da0075cd94f85f0afa221b58795c996"
+      "bytes": 6747,
+      "sha256": "f5804854f3bc7dd82fb5654a51d1c9e0d6c7be9250b9a2ed14301e72739af075"
     },
     {
       "file": "tools/viewer.mjs",
-      "bytes": 12074,
-      "sha256": "91889ec6dade1db79c66fa3361f23f779a0edef1c0de4cbc942a3aa1a30e107e"
+      "bytes": 12365,
+      "sha256": "570a410c7598d5c8516658d2a87c8c778d8bbb0374f9637b54b86364b1b312d0"
     },
     {
       "file": "wiciograwitacja/index.html",
-      "bytes": 273095,
-      "sha256": "6395e38f9a4ee31e10e7fd79ebdd9249e4a3dad86ec9d51d05b1e6ca5231555e"
+      "bytes": 277183,
+      "sha256": "80afd1c6e43bb446a59979371fe36704135f4f946b85d24c2eca4a9e9706f115"
     }
   ]
 }

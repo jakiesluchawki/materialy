@@ -329,14 +329,29 @@
    showPair.href=target&&!standalone?page(target.hub+'/#porownanie-'+target.id):'#porownanie-'+(target?.id||active.id);
    if(target&&standalone)showPair.dataset.pairJump=target.id;
    else delete showPair.dataset.pairJump;
-   jump.href=standalone?'#posty-'+active.id:related?'#'+related.id:'#materialy';
+   const own=document.getElementById('materialy-'+active.id);
+   jump.href=standalone?'#posty-'+active.id:own?'#'+own.id:related?'#'+related.id:'#materialy';
+   const whole=one('[data-whole]');
+   if(whole){
+     whole.hidden=!active.pack;
+     if(active.pack){
+       whole.href=rootPath(active.pack);
+       one('span',whole).textContent='Pobierz '+active.cards.length+' relacji';
+     }else whole.removeAttribute('href');
+   }
    jump.onclick=()=>{if(related)one('details',related).open=true};
    one('[data-project]').textContent=active.project;
    one('[data-kind]').textContent=active.artwork?'Ilustracje':active.archive?'Z archiwum':'Relacje';
    const order='Plansza '+pad(c.number)+' / '+pad(active.cards.length);
    one('[data-pos]').textContent=order;
    one('[data-title]').textContent=c.title;
-   one('[data-body]').textContent=c.body||'';
+   const body=one('[data-body]');
+   const short=!!active.pack&&!standalone;
+   body.classList.toggle('story-prose',short);
+   if(short){
+     const paragraphs=c.body.split('\n\n');
+     body.replaceChildren(...paragraphs.map((value,i)=>text('span',value,i===paragraphs.length-1?'last-line':'')));
+   }else body.textContent=c.body||'';
    one('[data-extra]').textContent=c.note||'';one('[data-extra]').hidden=!c.note;
    one('[data-target]').hidden=one('[data-copy-link]').hidden=!c.link;
    if(c.link){

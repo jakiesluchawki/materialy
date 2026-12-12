@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 2,
+  "id": "mieszko-piec-minut",
+  "status": "Do oceny autora",
+  "revision": 1,
+  "project": "Mieszko",
+  "topic": "Jeszcze tylko pięć minut…",
+  "asOf": "2026-12-12",
+  "channels": [
+    "Stories"
+  ],
+  "stories": 6,
+  "sources": [
+    [
+      "Pracownia harmonii",
+      "https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl"
+    ],
+    [
+      "Chmurnik",
+      "https://chmurnik.cloud/#/layers/decoder/wind"
+    ],
+    [
+      "Kosmiczne Laboratorium",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows"
+    ]
+  ],
+  "files": [
+    {
+      "file": "stories/01.jpg",
+      "bytes": 731918,
+      "sha256": "02ae70468b605b66f0a06b6a3a4c455c768351f2e84c98db18d9547c619f75c9",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 121529,
+      "sha256": "418ed6ff67098cff3628bffe89370c93db631db0ebad0ee50682580d1ee6ec60",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 584644,
+      "sha256": "69383808a4d6c7701435f0db5535b206d383190d8ebc9049fc0d7567e2131887",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 103882,
+      "sha256": "f4997ea9f30fec084fe4fc9b309ce1c527e57fe29b51db50cb3cb9358df7f424",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 629190,
+      "sha256": "a97383c362931e3f995649596e3ddb2208dccf95aec910bb2b92281dabbc7523",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 99853,
+      "sha256": "8847f56b94e594a3c7e00bf428b1e25a1353615c1a9cbe3d363a27c44cd21a93",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "stories/04.jpg",
+      "bytes": 773828,
+      "sha256": "17ea81153253a39df0403c0806c9c9e3d1d254c00343bbb6909360a0713c97f6",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/04.jpg",
+      "bytes": 124935,
+      "sha256": "1c03ac2a9a6ef63d67db023705b48b1736c9474310631fd9cdb6c559a9e22e75",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "stories/05.jpg",
+      "bytes": 680846,
+      "sha256": "cf9711df8025669fd1222f0191155a17a77ed2d06f4e9e001cba10e69a36b08a",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/05.jpg",
+      "bytes": 110632,
+      "sha256": "59068643b6ba3f915f656138922a5a9e74e2aaa26119e1a09fa9cd0579a4c654",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "stories/06.jpg",
+      "bytes": 596489,
+      "sha256": "0513996a1703d71d5583e84f712dee42035ba4fbaf1628688c530ff21f6567e6",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/06.jpg",
+      "bytes": 103209,
+      "sha256": "19614fd925b59d6d45ea1b17cdba8e8d5df60098186950d0ef4b20e4dc935b89",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "paczki/mieszko-piec-minut-stories.zip",
+      "bytes": 3999747,
+      "sha256": "d041335b5fef9f297817d5cc71f01233c8337bcb3cc97b951d4ada2317305b80"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 2170,
+      "sha256": "5d1deddb091c5125f8645c9aa8d8e82018d9fa2870d66b9b74cff3df3d73d7bc"
+    },
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 2552,
+      "sha256": "fa27240162ed0cbc741627b793379804d3e0b5af5a698acf4101ccec5203368d"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 691,
+      "sha256": "4b8340418ce468c619328e6e5a235237dae22bded297768e01f2cf5ac2785162"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 1005,
+      "sha256": "7a2a81421f029bf8680d4320b47d831ff6f9a612a7fd71453b1ef7e275829d69"
+    }
+  ]
+}

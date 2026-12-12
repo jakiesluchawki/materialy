@@ -13,7 +13,7 @@ const embed=async(f,mime)=>'data:'+mime+';base64,'+(await readFile(join(root,f))
 const catalog=JSON.parse(await read('catalog.json'));
 const all=JSON.parse(await read('campaigns.json'));
 const apps=catalog.apps.filter(a=>a.featured||a.editorial);
-const campaigns=apps.map(a=>all.find(c=>c.id===a.active));
+const campaigns=[...all.filter(c=>c.id===catalog.lead),...apps.map(a=>all.find(c=>c.id===a.active))];
 const {series,index}=await makeView(root,campaigns,[]);
 const initial=series[0].id;
 const assets={},images={},proofs={};
@@ -26,7 +26,7 @@ let css=await read('assets/style.css')+'\n'+await read('assets/workshop.css');
 for(const f of ['nunito-latin-variable.woff2','nunito-latin-ext-variable.woff2'])css=css.replace(f,await embed('assets/'+f,'font/woff2'));
 const js=await read('assets/review-core.js')+'\n'+await read('assets/review.js');
 if(/<\/script/i.test(js)||/<\/style/i.test(css))throw Error('Sprawdź dane do osadzenia.');
-const shortcuts=apps.map(a=>`<a href="#stories/${esc(a.active)}/1" data-shortcut="${esc(a.active)}">${esc(a.name)}</a>`).join('');
+const shortcuts=apps.map(a=>`<a href="#stories/${esc(a.lead||a.active)}/1" data-shortcut="${esc(a.lead||a.active)}">${esc(a.name)}</a>`).join('');
 const extras=campaigns.map(c=>`<article class="portable-post" data-posts="${esc(c.id)}">${texts(c,{single:true})}${editorial(c.editorial,null)}${storyContext(c,{images,single:true})}<a class="to-view" href="#stories/${esc(c.id)}/1">Wróć do relacji</a></article>`).join('');
 const html=`<!doctype html>
 <html lang="pl">
@@ -65,4 +65,4 @@ const html=`<!doctype html>
 `;
 await mkdir(dirname(target),{recursive:true});
 await writeFile(target,html);
-console.log('Podgląd offline. '+series.length+' serie · '+Object.keys(assets).length/2+' plansze · '+(Buffer.byteLength(html)/1e6).toFixed(1)+' MB');
+console.log('Podgląd offline. '+series.length+' serii · '+Object.keys(assets).length/2+' plansz · '+(Buffer.byteLength(html)/1e6).toFixed(1)+' MB');
