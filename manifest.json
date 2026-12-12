@@ -794,8 +794,8 @@
     },
     {
       "file": "campaigns.json",
-      "bytes": 96130,
-      "sha256": "e7e1b278b5765dd04726646352db77a0b0b83fd5480d38077b7569393f564433"
+      "bytes": 96271,
+      "sha256": "361b11631eb2fe0ac8e83577d338a090010e7866ad7c2de8f005b7c7a7e0363f"
     },
     {
       "file": "catalog.json",
@@ -2378,14 +2378,19 @@
       "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
     },
     {
+      "file": "kampanie/mieszko-piec-minut/adresy/adresy.jpg",
+      "bytes": 624929,
+      "sha256": "7737656c292dc49a24603dbf0c661940bc1141b340e7c469472c6f6c0cbb61c9"
+    },
+    {
       "file": "kampanie/mieszko-piec-minut/ALT-TEXT.json",
       "bytes": 2552,
       "sha256": "fa27240162ed0cbc741627b793379804d3e0b5af5a698acf4101ccec5203368d"
     },
     {
       "file": "kampanie/mieszko-piec-minut/index.html",
-      "bytes": 186131,
-      "sha256": "e3d0f06cbcfea468f39e3775b6819fdb76239946ff8fdc3ab298cfcca9c92b3a"
+      "bytes": 186500,
+      "sha256": "d84d179c9c54ccca3c38fe415462f2b642bcf45acaa3f84a5f09114b07c5ccdb"
     },
     {
       "file": "kampanie/mieszko-piec-minut/manifest.json",
@@ -3329,8 +3334,8 @@
     },
     {
       "file": "mieszko/index.html",
-      "bytes": 222633,
-      "sha256": "f892de87f6fdfd421a29d7c59555fd79f4dd18ed3fa2394b5c1944f8f0216b12"
+      "bytes": 222999,
+      "sha256": "992c74ce5a544c65401d6352089db5d83f7fefc555cd0142e53811057110f7f6"
     },
     {
       "file": "pogodapark/index.html",
