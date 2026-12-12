@@ -1,0 +1,10 @@
+W Chmurniku mam teraz lotnisko, nad którym mogę zatrzymać czas.
+
+Przy ziemi odczytuję 8 węzłów. Po zmianie poziomu na 850 hPa widzę 30. Przy pasie wciąż wieje tak samo. Druga liczba w tym ćwiczeniu opisuje wiatr ponad kilometr wyżej.
+
+Zależało mi, żeby osoba ucząca się czytać mapę mogła ruszyć jedną rzecz i od razu zobaczyć, co się zmieniło. Tak powstała filcowa dolina. Jest w niej miejsce na lotnisko, rzekę i grań, która wystaje ponad niektóre poziomy na mapie.
+
+Najbardziej lubię pytanie o puste pole. Czy skoro w górach zniknęła liczba, mogę wpisać zero?
+
+W „Jak czytać Windy” jest osiem warstw i po trzy zadania do każdej. To przygotowane przykłady do nauki. Na początek proponuję wiatr.
+https://chmurnik.cloud/#/layers/decoder/wind

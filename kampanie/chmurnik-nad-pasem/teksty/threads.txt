@@ -1,0 +1,7 @@
+Na mapie przy lotnisku mam 8 węzłów. Klikam raz i mam 30. Miejsce się zgadza, godzina też.
+
+Gdyby ktoś zapytał, ile wieje przy pasie, którą liczbę byście podali? I gdzie spojrzelibyście najpierw?
+
+W Chmurniku można to sprawdzić na ćwiczebnej mapie.
+
+https://chmurnik.cloud/#/layers/decoder/wind

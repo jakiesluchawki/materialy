@@ -1,0 +1,18 @@
+Mieszko   /   Gdzie ja mam patrzeć?
+Do oceny autora · wersja robocza 1 · 2026-12-12
+
+Wybierz kanał
+
+Stories   /   3 pliki JPG w pionie, 1080 × 1920
+Dodaj naklejkę Link na Instagramie, na środku pod tekstem. Przeznaczone miejsce ma szerokość 600 i wysokość 112 pikseli, od x = 240 i y = 1570. Adresy i krótkie podpisy do kolejnych plansz są w pliku teksty/stories-linki.txt. Sam obraz jest statyczny.
+
+Instagram   /   3 plansze 1080 × 1350 w kolejności 01–03. Opis jest w pliku teksty/instagram.txt.
+Facebook   /   okładka 1200 × 630 i osobny wpis.
+LinkedIn   /   3 strony PDF i tekst posta. Klikalność odsyłaczy w PDF zależy od sposobu wyświetlania.
+Threads, X, Mastodon i Bluesky   /   cztery krótkie teksty oraz wspólny kwadrat 1080 × 1080.
+
+Do plansz dołączono opisy dostępności. Archiwum kanału obejmuje wyłącznie jego część materiału.
+Te trzy plansze można pokazać razem albo osobno. Na każdej są dwa ujęcia, które warto porównać. Większe porównania znajdziesz na stronach trzech projektów w części „Co się zmieniło”.
+
+Decyzje i uwagi z podglądu nie trafiają do materiałów na sociale.
+Osobny, dłuższy wpis autora jest w pliku teksty/trzy-projekty.txt.

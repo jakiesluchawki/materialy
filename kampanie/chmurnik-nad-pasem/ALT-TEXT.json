@@ -1,0 +1,100 @@
+[
+  {
+    "file": "stories/01.jpg",
+    "alt": "Filcowa dolina z lotniskiem nad rzeką i wysokimi górami. 8 czy 30 węzłów? Na mapie przy lotnisku mam 8 węzłów. Zmieniam jedno ustawienie. W tym samym miejscu pojawia się 30. Godzina się zgadza. Ile w takim razie wieje przy pasie?",
+    "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind"
+  },
+  {
+    "file": "instagram/01.jpg",
+    "alt": "Filcowa dolina z lotniskiem nad rzeką i wysokimi górami. 8 czy 30 węzłów? Na mapie przy lotnisku mam 8 węzłów. Zmieniam jedno ustawienie. W tym samym miejscu pojawia się 30. Godzina się zgadza. Ile w takim razie wieje przy pasie?"
+  },
+  {
+    "file": "stories/02.jpg",
+    "alt": "Filcowy przyrząd na różowym tle. Wstęgi na różnych wysokościach obrazują przepływ powietrza. Gdzie teraz patrzę? To jedna z zagadek, które dodałem do Chmurnika. Na ćwiczebnej mapie wybieram lotnisko. Pierwszą liczbę odczytuję 10 metrów nad ziemią. Potem przełączam na 850 hPa.",
+    "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind"
+  },
+  {
+    "file": "instagram/02.jpg",
+    "alt": "Filcowy przyrząd na różowym tle. Wstęgi na różnych wysokościach obrazują przepływ powietrza. Gdzie teraz patrzę? To jedna z zagadek, które dodałem do Chmurnika. Na ćwiczebnej mapie wybieram lotnisko. Pierwszą liczbę odczytuję 10 metrów nad ziemią. Potem przełączam na 850 hPa."
+  },
+  {
+    "file": "stories/03.jpg",
+    "alt": "Przekrój filcowej doliny od nisko położonego pasa po ośnieżony szczyt. Przy pasie dalej 8. Te 30 węzłów też się zgadza. Tyle wieje wyżej. W tym przykładzie ciśnienie 850 hPa wypada mniej więcej 1160 metrów nad lotniskiem. Właśnie tam przeniosłem się jednym kliknięciem.",
+    "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind"
+  },
+  {
+    "file": "instagram/03.jpg",
+    "alt": "Przekrój filcowej doliny od nisko położonego pasa po ośnieżony szczyt. Przy pasie dalej 8. Te 30 węzłów też się zgadza. Tyle wieje wyżej. W tym przykładzie ciśnienie 850 hPa wypada mniej więcej 1160 metrów nad lotniskiem. Właśnie tam przeniosłem się jednym kliknięciem."
+  },
+  {
+    "file": "stories/04.jpg",
+    "alt": "Na filcowej ilustracji szczyty gór wyrastają ponad warstwę chmur. A tu wiatr ustał? W kolejnym zadaniu na grani w ogóle znika liczba. Kusi, żeby wpisać zero. Tyle że góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Tu mapa nie ma czego pokazać.",
+    "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind"
+  },
+  {
+    "file": "instagram/04.jpg",
+    "alt": "Na filcowej ilustracji szczyty gór wyrastają ponad warstwę chmur. A tu wiatr ustał? W kolejnym zadaniu na grani w ogóle znika liczba. Kusi, żeby wpisać zero. Tyle że góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Tu mapa nie ma czego pokazać."
+  },
+  {
+    "file": "stories/05.jpg",
+    "alt": "Wycinek ekranu z ćwiczeniem o zachmurzeniu. Mapa podaje różne wartości dla lotniska, przełęczy oraz grani. Po co mi ta dolina? Kiedy zmieniam naraz godzinę, miejsce i wysokość, sam mogę się pogubić. Dlatego dodałem „Własną mapę”. Tu w filcowej dolinie zmieniam tylko piętro chmur. Spójrz na liczby.",
+    "storyLink": "https://chmurnik.cloud/#/layers/decoder/cloud-bands"
+  },
+  {
+    "file": "instagram/05.jpg",
+    "alt": "Wycinek ekranu z ćwiczeniem o zachmurzeniu. Mapa podaje różne wartości dla lotniska, przełęczy oraz grani. Po co mi ta dolina? Kiedy zmieniam naraz godzinę, miejsce i wysokość, sam mogę się pogubić. Dlatego dodałem „Własną mapę”. Tu w filcowej dolinie zmieniam tylko piętro chmur. Spójrz na liczby."
+  },
+  {
+    "file": "stories/06.jpg",
+    "alt": "Ilustracja Cumulus congestus. Na szczycie wysokiej wieży nad jeziorem odcinają się osobne kłęby. Zapamiętaj czubek. Z chmurami miałem podobny pomysł. Na dwóch zdjęciach zwykle różni się wszystko, od światła po krajobraz. Dlatego na rysunkach zostawiłem to samo jezioro. Popatrz na drobne wypukłości u góry.",
+    "storyLink": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus"
+  },
+  {
+    "file": "instagram/06.jpg",
+    "alt": "Ilustracja Cumulus congestus. Na szczycie wysokiej wieży nad jeziorem odcinają się osobne kłęby. Zapamiętaj czubek. Z chmurami miałem podobny pomysł. Na dwóch zdjęciach zwykle różni się wszystko, od światła po krajobraz. Dlatego na rysunkach zostawiłem to samo jezioro. Popatrz na drobne wypukłości u góry."
+  },
+  {
+    "file": "stories/07.jpg",
+    "alt": "Ilustracja Cumulonimbus calvus nad tym samym jeziorem. U góry wieży widać gładszy zarys. A teraz? Jezioro jest na miejscu. Domek też. Za to u góry zacierają się kontury. Właśnie tego szczegółu szukam, kiedy porównuję Cumulus congestus z Cumulonimbus calvus. Cofnij o jedną planszę.",
+    "storyLink": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus/zdjecia"
+  },
+  {
+    "file": "instagram/07.jpg",
+    "alt": "Ilustracja Cumulonimbus calvus nad tym samym jeziorem. U góry wieży widać gładszy zarys. A teraz? Jezioro jest na miejscu. Domek też. Za to u góry zacierają się kontury. Właśnie tego szczegółu szukam, kiedy porównuję Cumulus congestus z Cumulonimbus calvus. Cofnij o jedną planszę."
+  },
+  {
+    "file": "stories/08.jpg",
+    "alt": "Jasna chmura o kształcie spłaszczonej soczewki nad jeziorem. Teraz Twoja kolej. W ćwiczeniu „Narysuj chmurę” możesz zacząć od samego kształtu. Zbuduj chmurę z dostępnych elementów, spróbuj ją nazwać i dopiero wtedy sprawdź, które cechy podpowiadają odpowiedź.",
+    "storyLink": "https://chmurnik.cloud/#/atlas/rysuj"
+  },
+  {
+    "file": "instagram/08.jpg",
+    "alt": "Jasna chmura o kształcie spłaszczonej soczewki nad jeziorem. Teraz Twoja kolej. W ćwiczeniu „Narysuj chmurę” możesz zacząć od samego kształtu. Zbuduj chmurę z dostępnych elementów, spróbuj ją nazwać i dopiero wtedy sprawdź, które cechy podpowiadają odpowiedź."
+  },
+  {
+    "file": "stories/09.jpg",
+    "alt": "Zielone pasma zorzy nad jeziorem. W białym domku na wzgórzu pali się światło. A po zmroku? Na tym samym wzgórzu zapala się światło w oknie. W części „Po zmroku” można przyjrzeć się zorzy. A potem przejść do obłoków srebrzystych i zobaczyć, jak inaczej wyglądają na nocnym niebie.",
+    "storyLink": "https://chmurnik.cloud/#/atlas/noc/aurora"
+  },
+  {
+    "file": "instagram/09.jpg",
+    "alt": "Zielone pasma zorzy nad jeziorem. W białym domku na wzgórzu pali się światło. A po zmroku? Na tym samym wzgórzu zapala się światło w oknie. W części „Po zmroku” można przyjrzeć się zorzy. A potem przejść do obłoków srebrzystych i zobaczyć, jak inaczej wyglądają na nocnym niebie."
+  },
+  {
+    "file": "stories/10.jpg",
+    "alt": "Detal ilustrowanej makiety z pasem startowym, hangarem i rękawem do obserwacji wiatru. Zacznij od jednej zmiany. Wróć na lotnisko i wybierz „Własną mapę”. Tym razem zostaw wysokość w spokoju i zmień tylko godzinę. Jak myślisz, wiatr przy pasie osłabnie czy się wzmocni?",
+    "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind"
+  },
+  {
+    "file": "instagram/10.jpg",
+    "alt": "Detal ilustrowanej makiety z pasem startowym, hangarem i rękawem do obserwacji wiatru. Zacznij od jednej zmiany. Wróć na lotnisko i wybierz „Własną mapę”. Tym razem zostaw wysokość w spokoju i zmień tylko godzinę. Jak myślisz, wiatr przy pasie osłabnie czy się wzmocni?"
+  },
+  {
+    "file": "facebook/okladka.jpg",
+    "alt": "8 czy 30 węzłów? Filcowa dolina z lotniskiem nad rzeką i wysokimi górami."
+  },
+  {
+    "file": "uniwersalne/kwadrat.jpg",
+    "alt": "8 czy 30 węzłów? Filcowa dolina z lotniskiem nad rzeką i wysokimi górami."
+  }
+]

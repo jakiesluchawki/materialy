@@ -8,6 +8,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "file": "archive.json",
+      "bytes": 131871,
+      "sha256": "279f32c911b0402ed0d2ba9a47fa3c801185946b81dbb04c913fa0f6690e2bbd"
+    },
+    {
       "file": "assets/nunito-latin-ext-variable.woff2",
       "bytes": 35464,
       "sha256": "511ce967375fd2d924483d798f1086a533259fc675181f62944ec1176fe8786d"
@@ -18,9 +23,739 @@
       "sha256": "20fc9b6fc618e7c3c68d3ac750a2a5dfbceb8521675458d2cea580b5693e4798"
     },
     {
+      "file": "assets/okladki/chmurnik.webp",
+      "bytes": 289468,
+      "sha256": "f9cc56bd9211fa8cc90d6b443944ffa7e71caba4e6a065ff4c55103a6e917fdd"
+    },
+    {
+      "file": "assets/okladki/miniatury.webp",
+      "bytes": 35948,
+      "sha256": "0251ba9076636b5ca6f85008bc89d2c51d6955381a7b85d2c11a96ccfd15d3c0"
+    },
+    {
+      "file": "assets/okladki/pracownia-harmonii.webp",
+      "bytes": 178230,
+      "sha256": "a5ff09510ca8f2f69c8a847aa0e1e28fa3e1080504cff392e8530bdffd0ce3fe"
+    },
+    {
+      "file": "assets/okladki/wiciograwitacja.webp",
+      "bytes": 128188,
+      "sha256": "fb0e01479eaef79b036ba95a23815a673bfcdde506b88363bc5e4c2d4c1e909c"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/01.webp",
+      "bytes": 37608,
+      "sha256": "68707eb1562e46501b779097e16722559297f47ece231dd49b2a121a22513af6"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/02.webp",
+      "bytes": 42724,
+      "sha256": "21d7f897c4c64571de6a13c099552687e91f8fcf97eccdf987daf7d4da04a995"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/03.webp",
+      "bytes": 51350,
+      "sha256": "798320f10e538734ae8f37e48b95fc87afe768856b21aca20fd6fa36eb37acbd"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/04.webp",
+      "bytes": 55182,
+      "sha256": "66ac315161245a39355e0525736801a7136bae7b1f061216d16445c3c8a485a8"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/05.webp",
+      "bytes": 43998,
+      "sha256": "6f2320324b176854bf97c00a51b30fea492f852a7da55e2ad8843d7463a8c22f"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/06.webp",
+      "bytes": 57374,
+      "sha256": "3f0d370321c7fed46af9d0b7633da1fbe23911b5f574ba6b48d7b7d284730244"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/07.webp",
+      "bytes": 49838,
+      "sha256": "b5a746ba299ebf4daeaed41efa12cb29a17e5d1727ba2bfe915b50384eb287a0"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/08.webp",
+      "bytes": 49662,
+      "sha256": "e5e4e245c926362538a4dc6de0e541fd6cd94c9d96b8ea36734148179ee51543"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/09.webp",
+      "bytes": 52438,
+      "sha256": "db8c624243fcaa41c641d2bee761ee50f1c821b70707d881b6a1b012f122d156"
+    },
+    {
+      "file": "assets/podglady/chmurnik-astra/10.webp",
+      "bytes": 40566,
+      "sha256": "32909463cd3ba696ad4e074d7559037a561d40d38e312317e44575cef8e13d59"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/01.webp",
+      "bytes": 33836,
+      "sha256": "84d0d6f456cbcdd96ba97f7e8f410c7160046a69fcad3b8de4fd2c73c90c2313"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/02.webp",
+      "bytes": 49812,
+      "sha256": "d999286660876211d6d361bb139f2e9f12917a9e629a54c24386349110e7ca7f"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/03.webp",
+      "bytes": 36566,
+      "sha256": "e4639fe63aaa54099c14144c0e5f080d27992b0612ebe20f07329175cce082d8"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/04.webp",
+      "bytes": 36536,
+      "sha256": "26d189ba817fa456d2b3f16e485d9da8bae94618beef9e199bfb92a5929ba4cc"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/05.webp",
+      "bytes": 29624,
+      "sha256": "481290bca3e9f5c9399c9321c0e831a992c7fb158ece0bc98f290f42310c0890"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/06.webp",
+      "bytes": 38298,
+      "sha256": "36eea545c1c823abfab1d6ddb907ebb7dd40c4456ce1ea421ad840a064d3f69e"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/07.webp",
+      "bytes": 40838,
+      "sha256": "1545130d3bc33052cb533fe1c8d53dd1ceaa5a7929f2c0bdb40ea331e50ecd67"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/08.webp",
+      "bytes": 31932,
+      "sha256": "b2b5e97dd3c4f6de7a6ffcb5f7ed0fa24418afc585cc343cb74f8b1c37b751d4"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/09.webp",
+      "bytes": 37068,
+      "sha256": "0314c1b65c7adc4ea7ca5e14dde0eb818935cb1b5a13061ed88b3f520cbf559e"
+    },
+    {
+      "file": "assets/podglady/chmurnik-historia/10.webp",
+      "bytes": 36060,
+      "sha256": "3e81ec7274c7f103d3e45a4e1516b561b559d2a5c2981479e1fa4b8618bc4227"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/01.webp",
+      "bytes": 62086,
+      "sha256": "781f41317600ec811a3e22c4f3ced68348ed293e7f7b3d525373327ed30d806a"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/02.webp",
+      "bytes": 77096,
+      "sha256": "70da5fb450d17aebc3260116b6ba73ddb8954b9aea2a646bbe2736e97e3f3079"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/03.webp",
+      "bytes": 59358,
+      "sha256": "b8f35caa85d77476287ce42ac07c9551daac1f0be54d4eebfc87f0948f254349"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/04.webp",
+      "bytes": 66040,
+      "sha256": "3984d5d9107a01d096775eab67f21bf5bc1bbbc366ce6c7f8461d036d27b2d72"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/05.webp",
+      "bytes": 53650,
+      "sha256": "4358dbdcad7e35e6c7dc140d51b0c6f9b0e08ea80e063794dcb3765a00d5f111"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/06.webp",
+      "bytes": 41442,
+      "sha256": "112dd8911a91c24aea23f896573561940572993a7a64a9df566825a93bdd4c21"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/07.webp",
+      "bytes": 49634,
+      "sha256": "7f874ad253ef73d9aa90420364987590c3b48208daa60d589ac18c58f51324d5"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/08.webp",
+      "bytes": 56272,
+      "sha256": "ca54cb4ca5314b825d4505a01598a005154accf39dc990054c3d0a92e6e65d36"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/09.webp",
+      "bytes": 56476,
+      "sha256": "6b6dbda29248fa2bda0f66d5747f7e2cb68623609d01599b5400e0bc422334d8"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-chmury/10.webp",
+      "bytes": 54434,
+      "sha256": "a1f78b7f66e2b4ffeebb929ff24204dc6e0a91515805213ddebb08335da51192"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/01.webp",
+      "bytes": 64762,
+      "sha256": "068017136625cf49d61112c10ea6b379f54d0cb54099d539bf4cbe7a9f8f10c8"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/02.webp",
+      "bytes": 68292,
+      "sha256": "e8856d855d659104c1a96e12bc8945ad42be9a5e804f51503312eeff9a0731f9"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/03.webp",
+      "bytes": 74528,
+      "sha256": "0c95aef219080580efd6f5d360765226ceddc0474832f8233fca6db67290e9af"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/04.webp",
+      "bytes": 71454,
+      "sha256": "c525ec07829c65713b0254dcd06b2b1df8c5173bfa2c74caf974bc8dd834e846"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/05.webp",
+      "bytes": 75290,
+      "sha256": "772edc250a8bf86f7b5e211f4163ef884b5ae2061d01f5b9904d129c4b2acf00"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/06.webp",
+      "bytes": 60446,
+      "sha256": "63d05ca87ac86a74fa921093f001f498c0abdb5c94e38e1d542ee40fb5618ac0"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/07.webp",
+      "bytes": 76214,
+      "sha256": "0c97f6c26feb09d851474d6cb2dc1925bfce9fd896581722e4612fd4c6c2ba22"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/08.webp",
+      "bytes": 76512,
+      "sha256": "7fa2ed59d303acb02af37db127afc82e968f93c9a96aab2b2bac00c9fc4c4242"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/09.webp",
+      "bytes": 83310,
+      "sha256": "739a5d37a6f1fe9d3617a60818d49d3cbdbb37e5036cf5ca29d2f25891392c3e"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo-i-woda-woda/10.webp",
+      "bytes": 84978,
+      "sha256": "b3b017164cf2f9bf00b20ad498bcd14709222010a0acf38ba0d5b91d4b76ac75"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/01.webp",
+      "bytes": 32936,
+      "sha256": "b71935b6ffad6be21d05cf647b0959f55917a205af1c92de24ee0b169fd709e2"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/02.webp",
+      "bytes": 44414,
+      "sha256": "2634c6fa6d72af148bf6496af16cbcac94d38de95812b299cf7aedb50f3e6d9e"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/03.webp",
+      "bytes": 34820,
+      "sha256": "8c55a5616bae1f073472a2be93a37a7a95940b493cb67ba83f1256cda535c45f"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/04.webp",
+      "bytes": 32242,
+      "sha256": "ec9b744fbc4690cfa91d7eca698a9a9fe6ca859c3e66404e416e38d718017551"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/05.webp",
+      "bytes": 25774,
+      "sha256": "8920ebfcef32ac903307ff98bf97e8fec46b4e7e54a3fbbb3d758b8a142b9baf"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/06.webp",
+      "bytes": 34628,
+      "sha256": "19d5ad006ba9ad4f321ba34fac43f37db46cd6660cec9c7dc160a4aea75de200"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/07.webp",
+      "bytes": 36030,
+      "sha256": "a5ba6f672b90415b1b4a0fbceaf9f4995e01c221f67dd907d5bdfddc17cd9598"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/08.webp",
+      "bytes": 31326,
+      "sha256": "cde4bd0912cfe950d304f2417dde80eff7df2d16714498a199f386caf2b7f9f4"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/09.webp",
+      "bytes": 35570,
+      "sha256": "e60ae39646648f289df4e56565b596cab3fb6a457287ed9a9312f67810259d24"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/10.webp",
+      "bytes": 36988,
+      "sha256": "3ab1115430645f8621f8bf5ab4d65066d6027f504d3f76cf5fec6c086113ecad"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/11.webp",
+      "bytes": 40252,
+      "sha256": "d9bb56d4b72b9edccbe39a0508d3423cafbd15f0131c0452c093f8838693a95d"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/12.webp",
+      "bytes": 35170,
+      "sha256": "35e53c35ea5feb0cb9a5ee6f8fde8fa65fb4447d1cc349fa586803105333c58a"
+    },
+    {
+      "file": "assets/podglady/chmurnik-niebo/13.webp",
+      "bytes": 41396,
+      "sha256": "c7aaf32afb3bde00009d0e2b0f614ae957a559b59ec49428f6cfd6c4aedfae84"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pierwsza-historia/01.webp",
+      "bytes": 34428,
+      "sha256": "67a64eb8b1ca72b98e60aa488b7b81f7056a0be0dfd58e01430e81e0ae288cc0"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pierwsza-historia/02.webp",
+      "bytes": 32624,
+      "sha256": "6d7d1ecc639c6674a64fad3a019376bae4eae0e1b0856f757930836878f989b4"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pierwsza-historia/03.webp",
+      "bytes": 32174,
+      "sha256": "03f3fbba72f5cfa8d3d6fc383fb548b6c1ce705b21ff03abea93470ce3bf23f0"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pierwsza-historia/04.webp",
+      "bytes": 27216,
+      "sha256": "cf2533edba43796e7f27a58468d4fa1b01788f0e72f6073bc5eec0dc4c1f8232"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pierwsza-historia/05.webp",
+      "bytes": 31216,
+      "sha256": "94bb3e5affc29fe90d90e105bf981248a67a8ab955cf7b1be4377d05b8ff7f83"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/01.webp",
+      "bytes": 52398,
+      "sha256": "4398b1b5cbaa52adfa6473e2dded290b5d5f50400048f97c6d501501f2479977"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/02.webp",
+      "bytes": 45696,
+      "sha256": "db5033c8ce2290c7b436a1c2a0abd662eced364f915ba71f5b9bc81fef9e8ff1"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/03.webp",
+      "bytes": 71010,
+      "sha256": "ecbb86811e372dade920d9ea32da460af90bcb3a0525c03a0c298fcb47a00e67"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/04.webp",
+      "bytes": 68428,
+      "sha256": "c5f2f5b7d20792222dcc6d079b812c9413a75313ddaa301afa35476df32c340a"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/05.webp",
+      "bytes": 51492,
+      "sha256": "a51bd7fa8bf713e0af223076cca8f523c76a06ab21ffc75a0fb4a19ba9e2dbd8"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/06.webp",
+      "bytes": 55560,
+      "sha256": "16d76213c5f950103e3e0d62d149e3a90d1746a87668edd22a08dfe71dec6454"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/07.webp",
+      "bytes": 63376,
+      "sha256": "d8aa65295e93a6954bb02f8a52e8494a2bcf7eb70484f4548e0b4140af6d1b2f"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/08.webp",
+      "bytes": 60304,
+      "sha256": "0d42a4d2cff0f80e94b2777e6321c943ba12a74833ec057b8673e2f2e0ea5d6d"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/09.webp",
+      "bytes": 65808,
+      "sha256": "02d8f1a46d82cd45f3864c929fa2d2a23108b821d9f832690a76b26b86825596"
+    },
+    {
+      "file": "assets/podglady/chmurnik-pracownie/10.webp",
+      "bytes": 74948,
+      "sha256": "985ab9e0a68fcac657e836249c1ea66f78f25570362dea5bdf4e46e2654ab2ed"
+    },
+    {
+      "file": "assets/podglady/chmurnik-premiera/01.webp",
+      "bytes": 26132,
+      "sha256": "0301bfa084a479906544bc3d3dbef9ac6d1a046833ea33c294e0d6d00f4dd1f7"
+    },
+    {
+      "file": "assets/podglady/chmurnik-premiera/02.webp",
+      "bytes": 35208,
+      "sha256": "1b2be30355b37a3045344e745fc79a81d7db8a114010261a90695ff36acd9254"
+    },
+    {
+      "file": "assets/podglady/chmurnik-premiera/03.webp",
+      "bytes": 31824,
+      "sha256": "5be1a94673e51f9336dc34a3bbfe28ed024db4a0d7b4a414a529c850832a0b02"
+    },
+    {
+      "file": "assets/podglady/chmurnik-premiera/04.webp",
+      "bytes": 30354,
+      "sha256": "d47c85e69a07626eafb64a50a0d8cdcf8f23808b52eff244e26ffa573054da44"
+    },
+    {
+      "file": "assets/podglady/chmurnik-premiera/05.webp",
+      "bytes": 24288,
+      "sha256": "f91595f0a80b10690ad48caaf4ca478d3a89fe0ca14b810d4ef6ed11e7684269"
+    },
+    {
+      "file": "assets/podglady/chmurnik-stacja-metar/01.webp",
+      "bytes": 82212,
+      "sha256": "67a1317b90d9a46f6401f98ea2fdd39867aff52270b67d87875256510fda105e"
+    },
+    {
+      "file": "assets/podglady/chmurnik-stacja-metar/02.webp",
+      "bytes": 79388,
+      "sha256": "446ca8091d89fb068448a03cd7907ad6cf5e5e6d8401b0f17c206777427d5b74"
+    },
+    {
+      "file": "assets/podglady/chmurnik-stacja-metar/03.webp",
+      "bytes": 75544,
+      "sha256": "acc36526088dc645d1aeda5f0b010a8dc7cc0c8d85361de0de89dd38cefc94f5"
+    },
+    {
+      "file": "assets/podglady/chmurnik-stacja-metar/04.webp",
+      "bytes": 86330,
+      "sha256": "6b1e1a796458ace6aa6d6d09a6b300b5e74b5221cccd043899c31efdf322f04f"
+    },
+    {
+      "file": "assets/podglady/chmurnik-stacja-metar/05.webp",
+      "bytes": 84278,
+      "sha256": "a62296b2ac4ebccbaf660a2ec8eccb7e8f5b50dc5b674dccbc41e18de1a61041"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/01.webp",
+      "bytes": 137666,
+      "sha256": "492956f563bc8e28810a8d9eb17552e80e400149a6d81a21e0c18aa0539fed92"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/02.webp",
+      "bytes": 202066,
+      "sha256": "2c849b3b7c66cd8e593cba29514660a20d9645bbcc0e69706a7367056b1f496c"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/03.webp",
+      "bytes": 193590,
+      "sha256": "21cb74cddb313df2e1fbaf911c8d77c8825e2340be0dd4b1e062ce6b5e35dee5"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/04.webp",
+      "bytes": 178636,
+      "sha256": "b8949b6c2dda63ab8157dbf4927b431dddf92d5b1eb9d8df3ce6a5e66852e6ac"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/05.webp",
+      "bytes": 180374,
+      "sha256": "6a924d143a6103b0dd87c6c7d24bdcf01458bdcd299642aaf6733d46b7650831"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/06.webp",
+      "bytes": 122028,
+      "sha256": "b9819e262ad06fb28094e760dbf7da7a20ea6f05f12243553504379a7b63a9d2"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/07.webp",
+      "bytes": 160828,
+      "sha256": "f47fbf2a07e433276836cb1e81e51109c690a211b37fa7a12b71ecdffb0ff6c3"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/08.webp",
+      "bytes": 183176,
+      "sha256": "9b4efe9b87944882a7e5848d14a0aec5477012bdb1f4c0e9f17d49220c166b67"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/09.webp",
+      "bytes": 131740,
+      "sha256": "e8c598f599f13a0171dbe5c925e1b8fc3e925dc1afe028175f84cd2483f656f1"
+    },
+    {
+      "file": "assets/podglady/harmonia-jazz/10.webp",
+      "bytes": 210200,
+      "sha256": "e439c76ccdad3e9bf92fcabb484e703a36970f359f816249e6702036d71478f2"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/01.webp",
+      "bytes": 100274,
+      "sha256": "e291601957915e701797b9889d0db20d597fc2459c0a901a00c7f9f2d7723640"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/02.webp",
+      "bytes": 89972,
+      "sha256": "1cad92beecf35bd92caf55971e9765ecdaf65e363d1da9ea452470a4a420c050"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/03.webp",
+      "bytes": 109740,
+      "sha256": "db74cc7549e09f9c2a367dbcffe43b0a57f9b5d7368063e42f16bbca031ad979"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/04.webp",
+      "bytes": 94792,
+      "sha256": "ab2733b96654a6472e7d546b5c8a6fde0a2887812682a14c0ea22779d215f3ae"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/05.webp",
+      "bytes": 75828,
+      "sha256": "081f71027222c232c49efedae9bfd6723edd117ac83c9465800f49dbc301ba3b"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/06.webp",
+      "bytes": 85718,
+      "sha256": "d1dc229585ebba8f62aaee23579eda83295f81ff5db9f15ecc8fd745eecd6461"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/07.webp",
+      "bytes": 96576,
+      "sha256": "9011b4f1b8d9efd423be4f5388a95c1c5a35252f2a1c2c0705f544ccea09fdd4"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/08.webp",
+      "bytes": 85132,
+      "sha256": "24ead00836dcbf74583b31c8782b2b37909c9202d7a880978e3665192d8390cc"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/09.webp",
+      "bytes": 103398,
+      "sha256": "ba85040e0bbfed536989a5bcdb47afa7c8cc60d144c9c56d34879c6db85222bc"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-jeszcze-chwile/10.webp",
+      "bytes": 96100,
+      "sha256": "9b6d685f5be146596dcdaa0bb4770de85f15bf1091608ca1054e930f173eb56e"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/01.webp",
+      "bytes": 99620,
+      "sha256": "058253ba79b1fa5f883195d84c7a7205ee07a0b2e307dc20dfeb70ded8fc726c"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/02.webp",
+      "bytes": 90540,
+      "sha256": "b272dbe239e64cebd70916491cfec4d1173b49f22e5f1d655be070328cdfed02"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/03.webp",
+      "bytes": 97978,
+      "sha256": "6f322f4ce4533d69351b85d201ecd63b14e60f09b6da16e8443e1888bd14e562"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/04.webp",
+      "bytes": 89204,
+      "sha256": "b68a1d162bba7bfb2bae1444dd349ee2abe6ea1e938a328447a553db42312728"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/05.webp",
+      "bytes": 112202,
+      "sha256": "69186beb3ae64d961e9dbfec7c766a0b1de9570b1859e1104c55292089d6072a"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/06.webp",
+      "bytes": 74974,
+      "sha256": "0e6f2567df9162e3437b619fee9243363fb72de9130bcd420e1f2e80117d786c"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/07.webp",
+      "bytes": 84152,
+      "sha256": "4864ba6458a1126d87365a51395016c0f7bef62b41158de685540fc25b213529"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/08.webp",
+      "bytes": 97788,
+      "sha256": "cedffc8c53dafede94003b0323de27ef4b4c06e3779b32b026cde79803651d22"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/09.webp",
+      "bytes": 98826,
+      "sha256": "37758d4fa387b95c49f152f9cc468d5fc564090a63f07e21e7bf09c3d67d18a3"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-malarskie-obserwatorium/10.webp",
+      "bytes": 103958,
+      "sha256": "4e5f081a6f35b049922ff76be08cfe9cd90db2241d30f42253da5605a4b44d94"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/01.webp",
+      "bytes": 109140,
+      "sha256": "765ebc3edef3174f433ea5346729c083fa1353fd26f52034c2a9ce81fb12d4ae"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/02.webp",
+      "bytes": 86116,
+      "sha256": "5a252497f2968f1652a10a71f51ec20c30c51e30f99fce4f1ce085f979c80044"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/03.webp",
+      "bytes": 98496,
+      "sha256": "70148206891c2d66cf46478a2158c3bb0d97279402c4037bdd0683fe43b8ddf9"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/04.webp",
+      "bytes": 109030,
+      "sha256": "ad60e8256f642c534a80038e49a8c43df9bc7e0d17ae0984d76f2d72448372b7"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/05.webp",
+      "bytes": 93106,
+      "sha256": "a993df928f80e8061b19b58014899148b191ba6f56ff642a8176f4698bf589ff"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/06.webp",
+      "bytes": 90016,
+      "sha256": "226cb7c28c6c6107fc6893e4fdf9b19e90649a1af3cab589dfbddb7dc76a6312"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/07.webp",
+      "bytes": 110510,
+      "sha256": "a5a2c3331c5ab5c0849907747b61c92e8d66df2bd34482cc5c096410a4890c22"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/08.webp",
+      "bytes": 83594,
+      "sha256": "655d51ea3d5995373f9c43c44e1a80a14cacf5bc86e8fc409b2eced0b821cdd7"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/09.webp",
+      "bytes": 102238,
+      "sha256": "ff79cf6a8ca21ca1cc2d6f9e6bd86ff94f9ef459c770b5dd79b397352a35071e"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-szesc-odkryc/10.webp",
+      "bytes": 101578,
+      "sha256": "437d3f5b488dbeb53f2732a82a358d8b236356c6297fe698e064a656b9a17cfa"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/01.webp",
+      "bytes": 99288,
+      "sha256": "45527561f7212672de7a4c65862692144677a5d7c2421782b933e2ec03195690"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/02.webp",
+      "bytes": 86738,
+      "sha256": "6ebf1fbcee795447176f3264c5d8ad5a4e94c1fcbd49801a9659327d88689d26"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/03.webp",
+      "bytes": 90992,
+      "sha256": "16ee7d8732ae4adaec7ad43f8d58694e301081d0a567dbb3e86aeb5a23c0fa95"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/04.webp",
+      "bytes": 112556,
+      "sha256": "528b1f9199f9687b5b38cdc5c3343201a0e0c916a68abd50204ca9267163f7ae"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/05.webp",
+      "bytes": 95364,
+      "sha256": "6eb1704b8a42bd869e1c95afe5b919b239156ca0a4cacd28eb178d4e6d8e53d9"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/06.webp",
+      "bytes": 91328,
+      "sha256": "3f5ab2b9e66283911041dd901e3c427a9d450ecc321a98e664550bb1ae3ecebc"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/07.webp",
+      "bytes": 98220,
+      "sha256": "0d9418596206f742d5d6ba3ffe790ae4502e7075113e3014779c03b1dd56bb2a"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/08.webp",
+      "bytes": 91572,
+      "sha256": "bf149a8827461ed60904ebf211199dc7f94d25a945f257adc521ae69b0b06800"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/09.webp",
+      "bytes": 111084,
+      "sha256": "669faafd8a265b8510f910d25b8184d869324e8b7e03347c9a08f9a514513fd1"
+    },
+    {
+      "file": "assets/podglady/kosmiczne-wspolne-odkrywanie/10.webp",
+      "bytes": 104412,
+      "sha256": "812b6c60431fc23ec4bc23f17b70d505e63e95a6c9a4077de0f03e0e194a2862"
+    },
+    {
+      "file": "assets/podglady/zabhop-hop-w-swiat/01.webp",
+      "bytes": 27966,
+      "sha256": "857e1d441a75b2360846c48a58ece29d1740fb6c577dc34bc33a1813639e8e80"
+    },
+    {
+      "file": "assets/podglady/zabhop-hop-w-swiat/02.webp",
+      "bytes": 30732,
+      "sha256": "bf7cfeae54b8eb97a66cefbdb0fdbe37bed0077ded910f1f04b918bc5601ed8d"
+    },
+    {
+      "file": "assets/podglady/zabhop-hop-w-swiat/03.webp",
+      "bytes": 25628,
+      "sha256": "fc9d42e20b8ad63236fd273bc0b798e35a33c8d4f7f142e0e4cb1b581e339be7"
+    },
+    {
+      "file": "assets/podglady/zabhop-hop-w-swiat/04.webp",
+      "bytes": 30870,
+      "sha256": "a0e58585cc313da1a8d97488ed1116c4ecc2858d5540db14b8dd9c2b3c8a9867"
+    },
+    {
+      "file": "assets/podglady/zabhop-hop-w-swiat/05.webp",
+      "bytes": 27260,
+      "sha256": "d10c1c136cb9e2d7b841ec49c54d62510220db4ce52c8c77f6a49b9dbc022ee8"
+    },
+    {
+      "file": "assets/porownania/calvus.webp",
+      "bytes": 311390,
+      "sha256": "02c2ba2a732901916f516273796c76108a900b4a025ce4df1b93fc09b2c46280"
+    },
+    {
+      "file": "assets/porownania/congestus.webp",
+      "bytes": 330776,
+      "sha256": "db16bc2739cd8860dda29a608e209d322bbd1bf03f0c9185a11feabbab50f7c5"
+    },
+    {
+      "file": "assets/porownania/dots.webp",
+      "bytes": 70532,
+      "sha256": "7e4775fd086f80ffa00c50d42bd8b3291b16c5a6563506ad48c1898bdde986f3"
+    },
+    {
+      "file": "assets/porownania/fill.webp",
+      "bytes": 69606,
+      "sha256": "ba110ea208cc905e1f58ae62e323592734b0904cbd5b1d6ec387af405dad3080"
+    },
+    {
+      "file": "assets/porownania/newsky.webp",
+      "bytes": 83872,
+      "sha256": "549940888bf4be8429d6a7f776faf8ac880773227c7dd586060fec8c25bba319"
+    },
+    {
+      "file": "assets/porownania/oldsky.webp",
+      "bytes": 77514,
+      "sha256": "096cd153732e4a4ce905c19f9ecf81fa0e2b2a112da4fef158fc48d01602f1e8"
+    },
+    {
+      "file": "assets/review-core.js",
+      "bytes": 7567,
+      "sha256": "053649e741ecedd09d6ea41f63358059b79c6b4a6eafc8cba3234795de21cdf3"
+    },
+    {
+      "file": "assets/review.js",
+      "bytes": 27559,
+      "sha256": "9f03287e29c1a180d9c177e0f84f1867e897df38c6530cd3c036c20a2c660be6"
+    },
+    {
       "file": "assets/style.css",
       "bytes": 10057,
       "sha256": "cb9cccc42f676c7bc7bf86d725465d50ec11b13d56b220f880db4a4f55fba5a6"
+    },
+    {
+      "file": "assets/workshop.css",
+      "bytes": 36660,
+      "sha256": "109117f3b9d64d5b7160be311926952d15efe0d5aa2b0c03603e19e2028593bb"
     },
     {
       "file": "autor/mieszko-kierunek.png",
@@ -28,29 +763,1214 @@
       "sha256": "d5b36da8682e292c7b1af4a349883a2f763e26c6373afcd480817d2fad52b752"
     },
     {
+      "file": "autor/trzy-projekty.txt",
+      "bytes": 1115,
+      "sha256": "68f9bc1fcdfd0d7f3d33b50dc5806dc1b691c09b4e27f9a7a6246c7e3de532fd"
+    },
+    {
       "file": "campaigns.json",
-      "bytes": 27475,
-      "sha256": "9fe30481db989d343a4712d84d22f737bf3e7cca0ed92357ff9072a0ea8cf5f5"
+      "bytes": 90361,
+      "sha256": "2740e2a6a797327a0866b1e437ddc30d3ac8942e90f78cd3848b6e878f753803"
     },
     {
       "file": "catalog.json",
-      "bytes": 28240,
-      "sha256": "adb6ccd64a846af4688c5071b29faaf0ef8e2bfdcaea74af1154cb7693b2c7b0"
+      "bytes": 47878,
+      "sha256": "488dddf80a47f473570322dafdbecb53cd42f64ab5341a512d4a47ff0784770c"
     },
     {
       "file": "chmurnik/index.html",
-      "bytes": 7400,
-      "sha256": "49b148e036a6a4d71aa267de9448dc1afb5d3adc100ca11838fe2cd7b8ea5b9b"
+      "bytes": 316160,
+      "sha256": "fba14669ac0986b8ce3c9b96aba2f85a9c3e71335b0cc65a64accba295663b52"
     },
     {
       "file": "gdzie-zaba/index.html",
-      "bytes": 5297,
-      "sha256": "96bed7864f0a61516f3d1759714b9740772f21e82f992d73d49065e60e60d529"
+      "bytes": 191741,
+      "sha256": "180b7afcc6c927c0a2f7fa518be4c211fb16cbeae117ca8346c143a591e8fb90"
+    },
+    {
+      "file": "ilustracje/jazz/01-fortepian.jpg",
+      "bytes": 1106820,
+      "sha256": "a6b88ba8c1bcd5a5a22ded2f6f81cc947711b0a45fb6c1a57f79807301b79c7e"
+    },
+    {
+      "file": "ilustracje/jazz/02-kontrabas.jpg",
+      "bytes": 1426638,
+      "sha256": "700eaa3178dd29ab2875a820826b624fe1a1545e3668429a82c75fc34c67922f"
+    },
+    {
+      "file": "ilustracje/jazz/03-ride.jpg",
+      "bytes": 1537753,
+      "sha256": "07e2de483149d0283b6a5134d73c69933ee7c6a9ff79be22062ec9b43db8bf9f"
+    },
+    {
+      "file": "ilustracje/jazz/04-winyl.jpg",
+      "bytes": 1187301,
+      "sha256": "05d1be41074b3b91b09f84c939846e4b10e16d0d205c64dafb925358a879206b"
+    },
+    {
+      "file": "ilustracje/jazz/05-saksofon.jpg",
+      "bytes": 1351689,
+      "sha256": "bcadba77feddb3ee2099152439829948e9e160bb7c4d30b6a65169a3662f2120"
+    },
+    {
+      "file": "ilustracje/jazz/06-trio.jpg",
+      "bytes": 955696,
+      "sha256": "863bc09cdb59783ea805f83ccce5faa4c00d2fc1cf55b7a802d54a562d32ef82"
+    },
+    {
+      "file": "ilustracje/jazz/07-duet.jpg",
+      "bytes": 1193988,
+      "sha256": "99a0d0ea3e287349fbf21d71f1ec0c2d211cbb5186f933d9b1e03e00ba9758fb"
+    },
+    {
+      "file": "ilustracje/jazz/08-struny.jpg",
+      "bytes": 1343289,
+      "sha256": "100253c809907dd48be69edb1f5f08dbb98e7dceae5af7d3324f4591e4b4f574"
+    },
+    {
+      "file": "ilustracje/jazz/09-improwizacja.jpg",
+      "bytes": 1012511,
+      "sha256": "6d627d330019c555fdbabdd830a89d9e17388aeb57723db02f086363613a1fd5"
+    },
+    {
+      "file": "ilustracje/jazz/10-ilustracji.zip",
+      "bytes": 12599785,
+      "sha256": "19737b8097591a3949f6383596fd15283e9569b937916aaa88519200c5cbab36"
+    },
+    {
+      "file": "ilustracje/jazz/10-trabka.jpg",
+      "bytes": 1481467,
+      "sha256": "487bd6bb685c4541377318c208dcc8672ae4b68137bf5db2098595a28b0bc634"
     },
     {
       "file": "index.html",
-      "bytes": 5371,
-      "sha256": "d5406607bc4b815af20059312578ac00e90a922e21b9f23f1f0df692036a7c22"
+      "bytes": 167256,
+      "sha256": "d38ba5a50fc8df3c33b88bd39badd04b81f2a1d179d50e6b35102f6718b67c92"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/ALT-TEXT.json",
+      "bytes": 7848,
+      "sha256": "affc3313c5048bbf154e0966052bbeda2abe621ee75c782592283a8b860b181f"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/facebook/okladka.jpg",
+      "bytes": 262257,
+      "sha256": "1775becf9aaec7283e1abbd635c4abfaca2971145bc5f1c4206646b7fd2bae14"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/index.html",
+      "bytes": 221651,
+      "sha256": "23417fcafafbd1081392f1c05c168f3a65b74255281aa11f83972dc5dbc05b42"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/01.jpg",
+      "bytes": 537915,
+      "sha256": "3b4be43d6234a08163991b08f9f29680a43890b3be24823afd25037def0c7f06"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/02.jpg",
+      "bytes": 283613,
+      "sha256": "52f337e1c0e3f8ddc84079056cf4c7e5a55c828866aa2af6326964a0da739494"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/03.jpg",
+      "bytes": 304666,
+      "sha256": "75aed0f5f0f4adfb1ca5216af365af7cb8750957e6344f71798a14d1d737564a"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/04.jpg",
+      "bytes": 337519,
+      "sha256": "0ead3d29ffe14a19f5c96f3f740b63388723a7ad3ad4da1f308ef598b5c91c9d"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/05.jpg",
+      "bytes": 308032,
+      "sha256": "465bc5a92f8c02cfb116fa1092ad8a61049489c4649b375e2ae816e89d56bb2b"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/06.jpg",
+      "bytes": 353156,
+      "sha256": "7bc4c39bdeb8e8091d89f12250b96ee2ffbdd72913bdb43dd62178722ea5e22c"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/07.jpg",
+      "bytes": 326268,
+      "sha256": "fd48af823c644b31a84c7a7bd6d3c49ad355560656274e3c1fc8835306de2e35"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/08.jpg",
+      "bytes": 357213,
+      "sha256": "4105a0a4b35bce7e995376961422ad0bc9e9559690f66fe3847f123431214dd3"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/09.jpg",
+      "bytes": 368666,
+      "sha256": "10e4f6353f23595f1ad0126ba51c7e782906c9b032a8e6ceb75b3fbf4922654f"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/instagram/10.jpg",
+      "bytes": 307492,
+      "sha256": "784289c702f1d3680f28a252016af551c991d5ec33034647c65f48b508320843"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/linkedin/chmurnik-nad-pasem.pdf",
+      "bytes": 4345093,
+      "sha256": "e749f583825f3d9a513afd11c7a9142979bb6f7507ceaccf0064811893243555"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/manifest.json",
+      "bytes": 32530,
+      "sha256": "71c467068b12158b97166b3da8925983c7599ff56b45ad2bdbcb06e9aba3a252"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-calosc.zip",
+      "bytes": 12305808,
+      "sha256": "0b039bdd7ab6c15827115dadfeaffc3a221e7f8353d415931da5180ff8feecbe"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-facebook.zip",
+      "bytes": 265899,
+      "sha256": "502a50cd0db913e63fdd3232d03e4f2386ad66578ec7baa1aa1ea0afa0cc2129"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-instagram.zip",
+      "bytes": 3492285,
+      "sha256": "a5b538f28535aae5fbb882bf03de73133f1503f942d3e7ee93640eac9afb5137"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-linkedin.zip",
+      "bytes": 4352382,
+      "sha256": "1ce308e02edc0949c99d0ee6c3129f2a0538deeceeee2cbe15e43bbd0f4532f0"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-skrot.zip",
+      "bytes": 440025,
+      "sha256": "c6d39db80e77ed8c82819e57c717f5867ac88b95312c18b575f5c92119025ecb"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-stories.zip",
+      "bytes": 3768947,
+      "sha256": "924d84e8cb05422eecbaeadc92ab3258931af1a41c604db117d077b55825a362"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-teksty.zip",
+      "bytes": 18755,
+      "sha256": "756e2470b4b893e7ece6c9a4f493e39b77d8282ef37a8365747868ca36602365"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/facebook/okladka.jpg",
+      "bytes": 51676,
+      "sha256": "5041e58b7a07edead1a3acd3258dde1239281c43ecfc490f721a053815b44692"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/01.jpg",
+      "bytes": 61098,
+      "sha256": "408df4c1f0b5a7d356dfc9ccbea986f5988412198aa4c2e5b096189e1ee412ba"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/02.jpg",
+      "bytes": 38797,
+      "sha256": "95d45b90608da015fbd586721592e2706c63212b6ff89866d166e20cf1b68f96"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/03.jpg",
+      "bytes": 38231,
+      "sha256": "af1ffeac7248b46d4ced13b1a6d0c15a73680ab94b360c163ed76ba00d5e7521"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/04.jpg",
+      "bytes": 46846,
+      "sha256": "7e34db86649a9120ed585238fd21caa80a30d6f1c42318e02587662b0e88efe3"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/05.jpg",
+      "bytes": 45324,
+      "sha256": "0ca7c2a0cb598e1a03125e8b50583faa8274c185610ec4c9a313872b2d0b71d6"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/06.jpg",
+      "bytes": 42365,
+      "sha256": "4cb79dbabb384d1ecf089f64cb6b98cee5282fe3812714e22cfd8e6153176883"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/07.jpg",
+      "bytes": 39486,
+      "sha256": "2cc4fae3175e3df1e830620cd5e6189f880ba1ee3c85a7fcd1465f678a74de4b"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/08.jpg",
+      "bytes": 45250,
+      "sha256": "1682593e7e5d76446a716eac9e9e868648839ec07508e3d59441610ea2da6811"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/09.jpg",
+      "bytes": 42495,
+      "sha256": "b1a0b7ae681daa55f07b81a8418cd1e6aec81753937fdb2ea462229c965b706e"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/instagram/10.jpg",
+      "bytes": 41822,
+      "sha256": "d99f08b6fc49d00473c8eb37dc1f1790c361fd2b24dc2f2aaad3234b3ba94871"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/01.jpg",
+      "bytes": 53662,
+      "sha256": "e5d9bc5ff40aed06474a777d174d64878cdce75eaa62df682a92f7d32859489a"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/02.jpg",
+      "bytes": 34831,
+      "sha256": "bdb0dd50e2cdb5977ca1701554743e5a3d654b86f58bc15cc11adba9a98ed228"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/03.jpg",
+      "bytes": 34312,
+      "sha256": "c3ac5cd0a6babf986ee8b5e6379238efd5db129b5f157b63d76cd499b61cafc3"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/04.jpg",
+      "bytes": 40762,
+      "sha256": "2bbcff0da56244af3fd2f72368eafc48dd86cb284b29e2c045b002a6b173556c"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/05.jpg",
+      "bytes": 39913,
+      "sha256": "e4ffddd8008db12a1eac2596c4aaf44118aff263cd59987d1aeddd37ba8af9e6"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/06.jpg",
+      "bytes": 37066,
+      "sha256": "e6604d9a942015d42ac742e2e09f139dbf7a97d28dab4621925020ca91ed54db"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/07.jpg",
+      "bytes": 34548,
+      "sha256": "e845d2ab167fe9a50c7afa7959aec73e682bc782613019183f2214e254e29252"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/08.jpg",
+      "bytes": 38845,
+      "sha256": "e2bf3e45719e6c5ea190847e712ea104aa1fed49b65069c5fbcc89aac896521e"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/09.jpg",
+      "bytes": 37765,
+      "sha256": "fea1e5d510d62f2d00f0a1dae31452d9804f4d36aa72ad9f0cfda0c40e25723e"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/linkedin/10.jpg",
+      "bytes": 36801,
+      "sha256": "91d3133c69f6f969b9fb8989b73c898e07a8222c696bbd3e4a0a8cce496848c6"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/01.jpg",
+      "bytes": 66561,
+      "sha256": "5375c948deb9baf11c6995a6e5f0ead9b97f48dfef34c08cc0d9a5703cefb06c"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/02.jpg",
+      "bytes": 42577,
+      "sha256": "6636322b8d8d229774dc9203de9ef6e41c322783b28348736687ff66b9133003"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/03.jpg",
+      "bytes": 37321,
+      "sha256": "a73d130c956b117c389ac04f48cb206555aa00c63f7ae2489b01681421c93a21"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/04.jpg",
+      "bytes": 49575,
+      "sha256": "90c3bdac3dd2de55129cf4e624d1041084a60d5ae58fa43fcca054afad151bbe"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/05.jpg",
+      "bytes": 44724,
+      "sha256": "711ef9953d243e585d27499684ff02d60b4ffda65c9f1fce7a8b5f5681a4d8d0"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/06.jpg",
+      "bytes": 47884,
+      "sha256": "a5ed98e00be73c371b6238d8a6f85ac46d065e85b1a298b32717496f2592e5ff"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/07.jpg",
+      "bytes": 44443,
+      "sha256": "0c3b48873e29065573a20d0c658a7c595cf5282fd7ccd9422a7cb158c3184fb3"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/08.jpg",
+      "bytes": 47219,
+      "sha256": "266e20a9675e0e961623b2a4a825c01025ba87b9ac031f5d83c4d9869f707b89"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/09.jpg",
+      "bytes": 47276,
+      "sha256": "0cf7a1a59829225ec872fc9bd758407a4aad74bd0525a6832707018baae2c2a2"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/stories/10.jpg",
+      "bytes": 41414,
+      "sha256": "4b2b33908974723e4dfa2622a0cd2cfb73850058b13d369d78101f33bd6a63f0"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/previews/uniwersalne/kwadrat.jpg",
+      "bytes": 47941,
+      "sha256": "60699053d0f5bfc67a7f9f1074be95843ab92fd1c6ed9200033a0e633c5caca7"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/PUBLIKACJA.txt",
+      "bytes": 1095,
+      "sha256": "94362f9b2e41e660a5d423d701b1ef0977a3e02670891bac76387c0e2c613933"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/01.jpg",
+      "bytes": 580735,
+      "sha256": "2a940706363aa25a4932a65f4d52bfb30865af87012f0cbfd7b09e33e7d5adba"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/02.jpg",
+      "bytes": 309221,
+      "sha256": "b3c6141ee66d2c5f00319bd874588b0c4b81444655e892dce04dedfbc3c051c0"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/03.jpg",
+      "bytes": 305356,
+      "sha256": "cebb2e1974651af08e2a956c10aa1b6fc8446054f1c026b7ca9e8becc2656f1d"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/04.jpg",
+      "bytes": 348525,
+      "sha256": "5eb744cbf9d30fe6fecd4b420473959916f39efaeda2c06a1b6c90a35574ae82"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/05.jpg",
+      "bytes": 309287,
+      "sha256": "501a322d259394480a91190d42476eccae615dc8ba2c18d71aed3a0d7c97dfad"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/06.jpg",
+      "bytes": 412738,
+      "sha256": "8248da03fa41683d25c2161941153f36132848faa439ec369202b9a2dca4a574"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/07.jpg",
+      "bytes": 384893,
+      "sha256": "f7654fb52ae63a63bc8c080e2e9386ccb4c3cdc821907d8312c24faa1727a873"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/08.jpg",
+      "bytes": 378327,
+      "sha256": "b1ee3d39615f08b26e1708a41fb1422aa306d41b2b8257d5e37e8c0492eae77e"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/09.jpg",
+      "bytes": 418336,
+      "sha256": "9756949d0379d1b587667604bbead5e6c9909b750033403e02a6dd745e3b3938"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/stories/10.jpg",
+      "bytes": 309549,
+      "sha256": "5acdcad40baecaa6fdf12bf4fcf45519b372eebab91a8e88123f22b19935f064"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/bluesky.txt",
+      "bytes": 246,
+      "sha256": "d5ac3949a14bcef48dcbd4b1a2933cb0a7e14b6ef75ec653f439a553b058a827"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/facebook.txt",
+      "bytes": 782,
+      "sha256": "c1622c09df0a2535792b14c1ab17d125fb1948e7d9faff4655350af90b5bb278"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/instagram.txt",
+      "bytes": 599,
+      "sha256": "98975f6857951512fe3a0b4069875bd6bcc5a5a8a84e79ce3389f0d313317777"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/linkedin.txt",
+      "bytes": 786,
+      "sha256": "1ecfbbe2b7ba1cfee5a3cf098ed6f7d782c7982dd47736a3740b206fb23baf94"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/mastodon.txt",
+      "bytes": 381,
+      "sha256": "efc68d0c5946ce4e71fc8c335262176c3e2cd2f98cdef4d66d0467d40251d4fa"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/stories-linki.txt",
+      "bytes": 4212,
+      "sha256": "e633b6b6758818f8f9d17909c723b0a3b4e41439f15c74c94abf56060feab756"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/threads.txt",
+      "bytes": 310,
+      "sha256": "d4daa359373b0fed1732db351ff5b0115164ce4687453786e41cf190a39d8f96"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/teksty/x.txt",
+      "bytes": 195,
+      "sha256": "4bf77f64921c3851ecb7d064b1fa190ed8fa339dd438a9b66760d468a6994b65"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/uniwersalne/kwadrat.jpg",
+      "bytes": 435700,
+      "sha256": "162e3a8372868641ab6b932ee5dffcf4e309d0e6fc783412a769a941c05810aa"
+    },
+    {
+      "file": "kampanie/chmurnik-nad-pasem/ZRODLA.txt",
+      "bytes": 1071,
+      "sha256": "916316e3be8ad1abdeb7495bf808a9d48961f19a829ffd3f98573d70419be9ea"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/ALT-TEXT.json",
+      "bytes": 8516,
+      "sha256": "59dfbd184bc494bf7bc9f221bd2de65b20157aeaa5e0ee152af07f07a21ac1ea"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/facebook/okladka.jpg",
+      "bytes": 224140,
+      "sha256": "09e0a07a6182ac720fab6240753f206ce749dad2cb714c6610c1ab037420634d"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/index.html",
+      "bytes": 224502,
+      "sha256": "9692ebeaf01417fec53429bbb1405bd7e55368b76de8ea568a774f5eb4f4d909"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/01.jpg",
+      "bytes": 493566,
+      "sha256": "8b677cc9f7199236b65bf880a667cf8130bfd757fe9badabfa732e1def834750"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/02.jpg",
+      "bytes": 341450,
+      "sha256": "b5b1a981f40abc95de2f927d913f16682b12907856b48b0ed347754603366960"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/03.jpg",
+      "bytes": 247798,
+      "sha256": "ae8c627b538ea613392ec3880c209a8b4eff7ea348bc1bfd80aef440b31dedfd"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/04.jpg",
+      "bytes": 402101,
+      "sha256": "824fb60772a84bb2203e860b4796eb4ffc7818ec82ee5cbef8f4a83fa36c9b40"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/05.jpg",
+      "bytes": 223292,
+      "sha256": "1301078c2a2769350539ae56d947848b68ba96e9ba040e6c296a56281c4e269a"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/06.jpg",
+      "bytes": 451947,
+      "sha256": "ef0597587d2b0c8fe13fdd3454b95415da03853d84ca11086b9351a097981b80"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/07.jpg",
+      "bytes": 258433,
+      "sha256": "9039dfe82857f3e7d70e7089d5a6b9b72c4e1231f32d1ac3fa764a75f2788b52"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/08.jpg",
+      "bytes": 221657,
+      "sha256": "af96db3d059582bd7863011b81fc636f89bef4f44fd444a22fb824e5f5637706"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/09.jpg",
+      "bytes": 258197,
+      "sha256": "c2a37309a24d0819620f823115e3dc855cce447963f5c09789738c736b4a89b3"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/instagram/10.jpg",
+      "bytes": 288119,
+      "sha256": "206007be0b8339c63b12e43c648bfbc5ec3f685a0b858a1cd1d745cf5cf8953a"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/linkedin/harmonia-dwie-nuty.pdf",
+      "bytes": 3966092,
+      "sha256": "6935b0b7650dab27c19c3e617907491ad92141c4096cb04cad42aa90454d3783"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/manifest.json",
+      "bytes": 33414,
+      "sha256": "7b71dd9c2956c6a1cd3667246a4a3da6ce0a596d19980729f510f3d7bbfc861c"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-calosc.zip",
+      "bytes": 11383279,
+      "sha256": "e869ff9a0199bb9d6574cd996186271318d08a084776f3f1993222d13d9cc591"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-facebook.zip",
+      "bytes": 228042,
+      "sha256": "843bce27d72b06ca494b69f67286b6120673aca4f66bb7feb5a44f7ba1e7b162"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-instagram.zip",
+      "bytes": 3195051,
+      "sha256": "58e50cf17085f662dc3d20f4961dca8e780f8478c668843fa94aa15062ae9d77"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-linkedin.zip",
+      "bytes": 3973925,
+      "sha256": "f2989dc2a1676959e42ee1b940c0e011b0916c5e4e37b100e5c8205fcd5bf774"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-skrot.zip",
+      "bytes": 378485,
+      "sha256": "fdefcd8ec02c8b1f2d94a02184f31391eea72b5a56f0732ace6b1ed0d26df37d"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-stories.zip",
+      "bytes": 3622604,
+      "sha256": "28c7020eabcad3cd134b247a5fe9c23b3c9c4582120c8e03f98cdbf2e4c86d50"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-teksty.zip",
+      "bytes": 20866,
+      "sha256": "c8e6ef8b9a20908c548bd7209df1369e136574f6cfc2e476f2f8cac258b6f5ba"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/facebook/okladka.jpg",
+      "bytes": 37601,
+      "sha256": "144fd8625523f1c312a34a269c0965185bb154fdcb7bec36cf18f9a36315a0bf"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/01.jpg",
+      "bytes": 51998,
+      "sha256": "0dd09f7849509fcaa05755a3f4e284dff420285cc8534917e043629628ff138c"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/02.jpg",
+      "bytes": 45674,
+      "sha256": "300c66637d047b38cfdd5002aa57f6a7903b7d4473d1b0c5b2738ba34e73a576"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/03.jpg",
+      "bytes": 41839,
+      "sha256": "60aac61e0079a92db2e26da53588e5bf90fb90e3ca728eb6cda63eb29c53b6fb"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/04.jpg",
+      "bytes": 43837,
+      "sha256": "427ea89cdec7c2d2f92904aa0ac8c6d396430a7f2711078ff6bdf57e0aa378a2"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/05.jpg",
+      "bytes": 40590,
+      "sha256": "e86c00489cc5018c620dce2ad0841766e62aebc1dd20d28489b44c7965edc589"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/06.jpg",
+      "bytes": 60360,
+      "sha256": "4189ab6436cd92631d06dc6c4056b9fa7039701c7328289a2c7b31ee189b74e1"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/07.jpg",
+      "bytes": 42632,
+      "sha256": "178a8b91e553f0a6628f51c09fb6d255a0648aec4a2a65f3f448371fa6fa7b4c"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/08.jpg",
+      "bytes": 39167,
+      "sha256": "c3260b3a23b389161c120772e66a060eb39bc6ad7d99179568e261b525f67538"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/09.jpg",
+      "bytes": 42897,
+      "sha256": "7b674f41224045d71bb40d1a55913d3040c729ddb6f06f072af173b9a850efd9"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/instagram/10.jpg",
+      "bytes": 41442,
+      "sha256": "30466dca5ad58f9b1af27d1d8c66b276ad51611ec97bdb613ed945e5be14d156"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/01.jpg",
+      "bytes": 46378,
+      "sha256": "a0ea4dd6e3903eafb3dc1d9123bf4f04308bf52e3dd5711f997fcb5bec70425d"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/02.jpg",
+      "bytes": 41317,
+      "sha256": "68ca1111e0774aa70f11f8eb1b6357e2e13f7415e0489d5c76f1ca09b2ec98cb"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/03.jpg",
+      "bytes": 38030,
+      "sha256": "d23417cbfcecd9e858f36198a538e9b8825f6ab86f4ff391b6f6a5c01f19cc7d"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/04.jpg",
+      "bytes": 38604,
+      "sha256": "b16812336cffa98da652bb0e63ac5573a1670c835eaadd608c33c11236a9dbf2"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/05.jpg",
+      "bytes": 37140,
+      "sha256": "d2a9b6e195b9b778a78ef02b7a436a1568022ed4d43e4ba6177e0434288415b7"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/06.jpg",
+      "bytes": 54499,
+      "sha256": "11be5c6dbd27697ae7e723f5dcbd8171ad8e75bbf8f4b4255e7ab8ddd8c1ca4b"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/07.jpg",
+      "bytes": 38786,
+      "sha256": "3a459985bf8cc167ed720b72bd2debe065f1cb3f5e3c94fa1f641b405366b058"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/08.jpg",
+      "bytes": 35431,
+      "sha256": "354f838e8fa54015999dfb7b74e07d3460f2b7bb6407eaca25a9e50bf37ed005"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/09.jpg",
+      "bytes": 38671,
+      "sha256": "2f68ffc38d3228cdf351920d2134542725d6c598384a899e484e810d3aad5090"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/linkedin/10.jpg",
+      "bytes": 37948,
+      "sha256": "93e7db260538ebd1237a935a70ce856e14e89201762e7551325f9bb90dcc3610"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/01.jpg",
+      "bytes": 56885,
+      "sha256": "dfb7c37259947489f9b2299aaa51a62a7e8b2297db7ba8cb89206790d6f662e5"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/02.jpg",
+      "bytes": 51542,
+      "sha256": "98cf84f9d6f126f613c3942036824ccb99fb3d4a311d83001e160fded1123567"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/03.jpg",
+      "bytes": 40633,
+      "sha256": "6173d436b049c2054cf1dcc6e91181a5ef6e309dbc8e082ed8f882f52fc2acb6"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/04.jpg",
+      "bytes": 53445,
+      "sha256": "6b48ae54cceca027af7d46e28d9a8c7e5a08e7454e1ca188f4f96a2c640da545"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/05.jpg",
+      "bytes": 39054,
+      "sha256": "f94a1df07c6c5c31998b744436c1831a11ca5a924c1ecaa942281e9e826491ae"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/06.jpg",
+      "bytes": 74236,
+      "sha256": "0d08891500f01e26b9a558fe8ca1e2a4b729c69585bb089d32cd1418283dba08"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/07.jpg",
+      "bytes": 49214,
+      "sha256": "61528937fb54d0dafb48a89414d23c2387cd45cdf78216bd4a4cb657d2b3aebb"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/08.jpg",
+      "bytes": 36854,
+      "sha256": "11f086cceb1a94c7017d6c67ae38470ff962b760981a75c45e1edcc8291d82ea"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/09.jpg",
+      "bytes": 41523,
+      "sha256": "9e033042a4b6d95c9ea2e12df1968bd6e83b7d5269a398053c9932905baf715d"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/stories/10.jpg",
+      "bytes": 44669,
+      "sha256": "d8e8b76c77077db2d66d4f23a9315b193069c38d606de83dc257414820521628"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/previews/uniwersalne/kwadrat.jpg",
+      "bytes": 36253,
+      "sha256": "e1d34df61cc00e339b8f3c0e61ca89092c4649aafe4f1968541e03ee188e7f41"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/PUBLIKACJA.txt",
+      "bytes": 1134,
+      "sha256": "5169acf0bc621d2bf3f99d7265c1297dede9b523cd532321f7a39fe7bce604ee"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/01.jpg",
+      "bytes": 545208,
+      "sha256": "7efb586635c3e57830b49a7fcbb8957223f03d8c0980932a9d4769ed51afdb64"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/02.jpg",
+      "bytes": 408274,
+      "sha256": "5b51204b5a7c183a91c5202c38b69c177871bbf27caecc30073fc6bb06752510"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/03.jpg",
+      "bytes": 248688,
+      "sha256": "1846805c5335409747865a8fd6fa6433eb2d5dd83863ecb4051fbe31302aab50"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/04.jpg",
+      "bytes": 516029,
+      "sha256": "7338e71054d9f957d6bc1d5af5414aa1ba4546700dc7e40da8444f889a4e9090"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/05.jpg",
+      "bytes": 223052,
+      "sha256": "d56e9cd6ceef602f3204e7c1f079617e62ddc353bba1ccac78b2f073b97f92bd"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/06.jpg",
+      "bytes": 567499,
+      "sha256": "c7c513a52132492ba2fa71081ae60cbeee24a31c06299f0e9c3f89d763d17f6a"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/07.jpg",
+      "bytes": 288440,
+      "sha256": "63b3eb495836f6cfaa16b73c21db382425c194732fa31dcb0f0e0e106e5b3de0"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/08.jpg",
+      "bytes": 223488,
+      "sha256": "248c20fb855eaeda10d2687f06969a5e0f879b515c40b5181a824b7a359048ea"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/09.jpg",
+      "bytes": 259495,
+      "sha256": "2b00027f3c2764a759eb4f34e06ed156308d2874250af12d39bed70f7e61af2b"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/stories/10.jpg",
+      "bytes": 329213,
+      "sha256": "9113fa4c192221104d9058eac7c03b125ef61dbbf3fd9a03669de921b8be96a5"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/bluesky.txt",
+      "bytes": 290,
+      "sha256": "b0439dd63aee727494a3e3a815a27a725919c00b442f9cba917d7f12f878deb9"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/facebook.txt",
+      "bytes": 821,
+      "sha256": "5ee15a140e857cd8869d61fdeeff0cfcacbaf25cb7d29dc7d4c33f8b5be8d1ee"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/instagram.txt",
+      "bytes": 928,
+      "sha256": "b8d59f26ad56cc57845497c6d6bbab2fc7f8693eb200bb1855875f7ef1a46cc2"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/linkedin.txt",
+      "bytes": 913,
+      "sha256": "7746445e5354ab208b1c6b6661b57aabdee9312c40b12fc9b1b72f34533f3131"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/mastodon.txt",
+      "bytes": 382,
+      "sha256": "ab07af9ea5b25bd7519c571795bc21235e018e0309a4a1adc36d5fc46584cbe8"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/stories-linki.txt",
+      "bytes": 4733,
+      "sha256": "3168f2ba442aa9ae775b11df81c5044888209142a432d76db036b603988699e3"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/threads.txt",
+      "bytes": 397,
+      "sha256": "89a415b1739d2e0b8ed048c6d47b1296f5414c8f86a78e82d20d1d3ac512d947"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/teksty/x.txt",
+      "bytes": 263,
+      "sha256": "a3c8f62588fabd23f0275d78b9e167b56ca2c2a7c46bcd0b16fdcf04ef4dce24"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/uniwersalne/kwadrat.jpg",
+      "bytes": 373739,
+      "sha256": "d2d327df5ba8bbfa8e24ab52551e31b8b55ad9060503a8c5e2fc53fb319f5f96"
+    },
+    {
+      "file": "kampanie/harmonia-dwie-nuty/ZRODLA.txt",
+      "bytes": 1259,
+      "sha256": "e3a35c5828cb79ef6181908b0db1c61b90f903fe2213ddb1154c069eb72964b7"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/ALT-TEXT.json",
+      "bytes": 8502,
+      "sha256": "f44d388582fbb40d69449d011f04c411b4efde6dff19b8523a4381a647dd2f49"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/facebook/okladka.jpg",
+      "bytes": 147922,
+      "sha256": "77c7711893db3b87278d661925a65ecc85a83aefce3f91e7f7f642f7e9977af5"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/index.html",
+      "bytes": 224594,
+      "sha256": "4fd51c66911cb8d649f974ca93823774f28bdad8c9e1e0956bb8be1f2aaaa36f"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/01.jpg",
+      "bytes": 328470,
+      "sha256": "c769994363fd2d39d0b4a68c43f640298d4db8c35ad93dcae5793e6cc899fe26"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/02.jpg",
+      "bytes": 436235,
+      "sha256": "744f68d854eeae6828ffec1697a0ccd54a626fefa99573ceccd7d498cac08555"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/03.jpg",
+      "bytes": 561077,
+      "sha256": "bd6308737257f4a9c4d8c932c183e30e9c76a235542d3db88bbd8716a7974cd8"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/04.jpg",
+      "bytes": 337104,
+      "sha256": "483ad44b1050cc8fdc4c252ca6e83e3223286574e74420ad43da36b60c66bd24"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/05.jpg",
+      "bytes": 396095,
+      "sha256": "8ab48db79085d783e1084881c0c4052d39895308b790a7e897f0ec6573731a72"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/06.jpg",
+      "bytes": 372470,
+      "sha256": "6012c581b4b6985cff671bbf2e6e0101026253ab91b83d4699b0ccac42a77ac8"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/07.jpg",
+      "bytes": 326342,
+      "sha256": "6a4ae50419512642aff2f44991a1c499b94b6629e8b6aab825ab21f2a5a21e65"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/08.jpg",
+      "bytes": 255391,
+      "sha256": "854894d3b0da47e35229874edae2576a1910ef8e1546d5b0ce8b03297312c6d6"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/09.jpg",
+      "bytes": 335861,
+      "sha256": "dd4a7754450ac52e30fe70c32f87196257f734a197892d8957cd12d6c91e44c7"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/instagram/10.jpg",
+      "bytes": 277677,
+      "sha256": "8e1469f8102c1db7cd534cc514e3c99e5b4c0bb7d0dc1a962105348f5402c3a7"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/linkedin/kosmiczne-teatr-cieni.pdf",
+      "bytes": 4559060,
+      "sha256": "4c1e43bc4230c458932d09581e5ac5ac2fe9d5f2b87215d97fce20f239517b67"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/manifest.json",
+      "bytes": 33661,
+      "sha256": "493d3ad4a38d20f01e478bd486388de1a73218fe1a48e126a92ee02503d75254"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-calosc.zip",
+      "bytes": 13162970,
+      "sha256": "3bf0daf499e2ccd67f1a3a825910c78179dc3cef29c906c1aa1bf4cdc3cdb081"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-facebook.zip",
+      "bytes": 151860,
+      "sha256": "f1005068012d0012a3baf38313bb882b280f83634b09c45511baf9496f54a42b"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-instagram.zip",
+      "bytes": 3635011,
+      "sha256": "5bfbe19c514aa8596a5f2b14f4ebd411b6b1fc0626fd40c74a2788f474d88802"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-linkedin.zip",
+      "bytes": 4566992,
+      "sha256": "364d7b6cd458dae1846b371c99972dd3f2b3590cbfdec8a446551b1371214fef"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-skrot.zip",
+      "bytes": 232027,
+      "sha256": "fdda7dd8c8f0ac887034e16f90ae85fc1c267db4fc363094a17dc415cd60d348"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-stories.zip",
+      "bytes": 4592290,
+      "sha256": "7ab473aad0b19ec0ce274ac2c06f31a9034c5c2ac5f35c29cd5b1ae2c37edd76"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-teksty.zip",
+      "bytes": 20546,
+      "sha256": "a0b78ab58362ffe1b492f28486a9659c7ae83a411b7e32bd24abfe0b4008f012"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/facebook/okladka.jpg",
+      "bytes": 26381,
+      "sha256": "e7f96c4448405124a9b62d3b32e9e9b571ee4868b159d5dc838b5930b5319ba2"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/01.jpg",
+      "bytes": 42326,
+      "sha256": "0d5afe13cb195b0f85b88f87b102c6fe8f106682eb3ba91bb494066ae3f1ce4d"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/02.jpg",
+      "bytes": 48109,
+      "sha256": "005e140863c5bc67330fc999122dfb1b9c5bda8c3e7e7c1e8ed4e5ed9f3d9109"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/03.jpg",
+      "bytes": 51463,
+      "sha256": "130a15b93fd22446be0c2520fb56395311724630b98557a8ae1b2f366ac570c0"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/04.jpg",
+      "bytes": 40421,
+      "sha256": "d812baf90719a67a7b833ae7347bfb9d2a6f4c97b658b3ecb9cc8efde66ac047"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/05.jpg",
+      "bytes": 45612,
+      "sha256": "c069cf5dbee8a0e3f7d7d02263fa0a7ceee75a22dc6a1167be7fb45109e19611"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/06.jpg",
+      "bytes": 47740,
+      "sha256": "b8fca2ec8072189d1c7f85e6d0e7d4eb2e62b170a72e18e6e6f45ba458e2960b"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/07.jpg",
+      "bytes": 36365,
+      "sha256": "1211a0e674faee1281ed9930a45d9e1e09c83697a51a468f52e4e69b5819c40d"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/08.jpg",
+      "bytes": 35524,
+      "sha256": "2b6aacb0215287ce59b9dd377df1332eb80751a9fd2e9cd8fb3b640a07747c95"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/09.jpg",
+      "bytes": 39162,
+      "sha256": "01beb7bc458514c357a3d9cfb83c5127d677a50bbb0ed42fbff2ca7604641c41"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/instagram/10.jpg",
+      "bytes": 34522,
+      "sha256": "f3473955ab36b60330c36b0000845f02eb5b1017902050a428481bdff929994e"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/01.jpg",
+      "bytes": 37897,
+      "sha256": "afebc4f0920e81c4676925330433b1a5559bccbbf589e8090acf76ca1c8db6b1"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/02.jpg",
+      "bytes": 42323,
+      "sha256": "5dad050a197c8b5eeed61005fdc10474e1924d2bb6f5c0ce59d6336bc828efe3"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/03.jpg",
+      "bytes": 46155,
+      "sha256": "a728079487bc73fd935335c829b1dd4615ececebb6ac40237f27af4d43447701"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/04.jpg",
+      "bytes": 35818,
+      "sha256": "8bea860f64fd4cc10d60b06616858ee97266fda713675abda8910626c5bde045"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/05.jpg",
+      "bytes": 40049,
+      "sha256": "f9682acba2c97ef39fdb5f3c16116cd89aca9928932d3a5584c764151a03d24d"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/06.jpg",
+      "bytes": 42401,
+      "sha256": "6d185ee152b3edbb976296eea1ee478fce564187e0d9ea0af375f1fdaeaeaf7f"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/07.jpg",
+      "bytes": 32345,
+      "sha256": "a729878e5071414df3357e71ea2a17eab150521ca9812f1b82976659e02004fd"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/08.jpg",
+      "bytes": 31779,
+      "sha256": "4ea8caf70febade7274221d7c7ad0e4a2ae660e8e87a25268388d786080e8d6b"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/09.jpg",
+      "bytes": 35088,
+      "sha256": "88332d96a50e70c181e715acecc7f0ebebb0400aacdb555978ff7c746bfda9f2"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/linkedin/10.jpg",
+      "bytes": 30779,
+      "sha256": "0b26657f7ca43ad3cf90fac240cf7523ff0b1a3509e30a2d909995f203617755"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/01.jpg",
+      "bytes": 51988,
+      "sha256": "20d7d94466aef4cee33eaef0973d8b092e856b33c3a5d85ef574a60336252552"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/02.jpg",
+      "bytes": 62236,
+      "sha256": "d77502bcd5882a8e31a8fc8230c4f8d2ce070784880fd601323e0a22a993b15c"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/03.jpg",
+      "bytes": 64926,
+      "sha256": "1e0478c119049e3e72d0586f3252dfdcc5d0831e8a86be295f67e1436897dfc6"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/04.jpg",
+      "bytes": 52832,
+      "sha256": "88e4e6d6b6269faa8ae9efe15862206bceb514f7d905a49055eba4c5bd881bff"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/05.jpg",
+      "bytes": 57519,
+      "sha256": "88ad5e6e5d548efcd7288c8976c0ccaf170481f02a6f90e28f74560f0fe9b420"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/06.jpg",
+      "bytes": 56840,
+      "sha256": "2bb8a9c4130eebec00ad1ffe0d00103f967de79316f26becc7ac01f37dccde4f"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/07.jpg",
+      "bytes": 46723,
+      "sha256": "15ba996811360fc49caf893558baa75e3612e0dc3d903cf29bae95db516b552e"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/08.jpg",
+      "bytes": 44987,
+      "sha256": "6fdb7a491288d702d6c6bb6f253a4f05cd6c53c7d2ce67a560ad547ee47a3cc3"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/09.jpg",
+      "bytes": 49900,
+      "sha256": "1ee4cad5b3b7cdba1a88fc6fa4b0406feb793173c692cadd7765da2dfd4e20a7"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/stories/10.jpg",
+      "bytes": 37011,
+      "sha256": "b3f2c0cd19729503b13916eb2cf11bd02205f9c5baf9a85c11724beb0bdbcdd5"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/previews/uniwersalne/kwadrat.jpg",
+      "bytes": 28689,
+      "sha256": "7bb7853447ba416bed4bc5aba8a805ea6e36bfab4b4f26d4cfff6bb5583f9290"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/PUBLIKACJA.txt",
+      "bytes": 1137,
+      "sha256": "f1fb7d7be25e16506923703890501ac87bfe6c525064328968e2a0e0ec1483c0"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/01.jpg",
+      "bytes": 413585,
+      "sha256": "aee01a9e2b7f485c4212bbb6e977b050241f2bcbdce26ca67c0a9250e35144a8"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/02.jpg",
+      "bytes": 572205,
+      "sha256": "c2d6d6746c3caf745b4cf96ef8361e3834c8ad492d9e20e1c1a7b2698b1fb5bd"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/03.jpg",
+      "bytes": 689426,
+      "sha256": "416a10bccd04cfb5a7d460cc99bb533b9a814a332d75fdd935b2545fc2c88cc0"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/04.jpg",
+      "bytes": 454813,
+      "sha256": "dd254805422141482dcc8170b6eecef64a7726828a29e48b61e9c387b46f1438"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/05.jpg",
+      "bytes": 506101,
+      "sha256": "08ee6233e134426cd06cd68781f5dde811b91a38622c0ddfb7d1ba43f095269b"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/06.jpg",
+      "bytes": 455434,
+      "sha256": "9eb518e4d2b97da5d1ef7393e08ace711e278f7d693627344d047a32eedca366"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/07.jpg",
+      "bytes": 417585,
+      "sha256": "f135d7e01b3d1482d040b3d9007937a7d9ffda4ef1ecce1d03656a26dcf25f37"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/08.jpg",
+      "bytes": 340101,
+      "sha256": "8f76f39a208d455087b052667174885a3692ebe2db19269f9265ea168524b026"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/09.jpg",
+      "bytes": 434011,
+      "sha256": "50edd19ae9ad8fc543410ee41349a9580f912eb57cad7266da65c1e5349b555a"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/stories/10.jpg",
+      "bytes": 295778,
+      "sha256": "e7db603be34f7dd322cc5ec4ed4bddf0b6a106b8c44cf7cbbe7df056e2422aaa"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/bluesky.txt",
+      "bytes": 274,
+      "sha256": "a14df057f2e94924995c6a43e0c323196ae6856ce03c7a7cdf6b2d3009b46e0f"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/facebook.txt",
+      "bytes": 709,
+      "sha256": "28bc262cecb0ccc72521c60f225657f7158d4ad78ad97bd08cb70e82a204ba22"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/instagram.txt",
+      "bytes": 686,
+      "sha256": "e5dcd2af9026b89bfdde2a3cc892298f6452cf256d1e35d5e491f286c431a7b0"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/linkedin.txt",
+      "bytes": 936,
+      "sha256": "859a2528de6f117df4bc67d4d0fc5dabff28fcd987a06e8cde9cd3784ae50c37"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/mastodon.txt",
+      "bytes": 424,
+      "sha256": "ac2c7c407f2622f0b6fb34124bf1dc251226eeda1fe5bad8afa0d12cb71e66a5"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/stories-linki.txt",
+      "bytes": 4700,
+      "sha256": "7369bece74fec70c41e68dfa3508bbc3a630ce30cc877251e15f2460c7df3fc6"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/threads.txt",
+      "bytes": 350,
+      "sha256": "556bfef9406eabc7e37f2e31430f212405bfc3736116ad1e69b2ba50d14475a8"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/teksty/x.txt",
+      "bytes": 238,
+      "sha256": "496b8dd78f2371a26f238eb3071205b3f41fc596f7235b11c5ce50f0020b2179"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/uniwersalne/kwadrat.jpg",
+      "bytes": 227179,
+      "sha256": "139532d6ceae613934dff184e8b8aaccdfb6fca7484f5dd12021aff8bcd919d1"
+    },
+    {
+      "file": "kampanie/kosmiczne-teatr-cieni/ZRODLA.txt",
+      "bytes": 1360,
+      "sha256": "a76ca5cb49b874f2c4627d77cca65af557a48ed3e28484b258fbbb0689d37a25"
     },
     {
       "file": "kampanie/mieszko-cztery-aplikacje/ALT-TEXT.json",
@@ -64,8 +1984,8 @@
     },
     {
       "file": "kampanie/mieszko-cztery-aplikacje/index.html",
-      "bytes": 17344,
-      "sha256": "709a296aad6ca5cba65bb7759380a68451850044b1162a4cf9bbfb503b8c37a9"
+      "bytes": 194704,
+      "sha256": "af3f84d692e3c6bf844882474a36ebf4bf6c9e633921a1e28d26f960145f54dd"
     },
     {
       "file": "kampanie/mieszko-cztery-aplikacje/instagram/01.jpg",
@@ -433,6 +2353,211 @@
       "sha256": "3f545a2f26fff331f013e510e218e3f9edaf21bf09678d7c06fb3b7b56cbf23e"
     },
     {
+      "file": "kampanie/mieszko-trzy-projekty/ALT-TEXT.json",
+      "bytes": 2910,
+      "sha256": "5d7709b5ded8c611cfe1729c6133451121a0beff0da2026a4bf35e468c5d9434"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/facebook/okladka.jpg",
+      "bytes": 212307,
+      "sha256": "433176415022277382b3e1e8b70b22d99630b76cc9bdd2892fdedc4f6c7ffec5"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/index.html",
+      "bytes": 201876,
+      "sha256": "d76c8c9ea7455c8fa29fdbb7627195e41b470b9ef5b49ff919906f391b4a5682"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/instagram/01.jpg",
+      "bytes": 195993,
+      "sha256": "c0610b8cb5eeed007b50ab47b69506cef94657124161bf6facc3cb69dc765ebf"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/instagram/02.jpg",
+      "bytes": 349215,
+      "sha256": "b39c7c241c805af906bececa6bdc4edb6129835e69bdee802c62781f5d83d31e"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/instagram/03.jpg",
+      "bytes": 266594,
+      "sha256": "97c7b5e40d200b1355593033408be89738305091b0d69ca7f27a2fde49707a6e"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/linkedin/mieszko-trzy-projekty.pdf",
+      "bytes": 1015573,
+      "sha256": "d3f2a163e5d3722f7405dd8d4854c5d6d88bcfad7e0c5414b47827dcf940b0ca"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/manifest.json",
+      "bytes": 16400,
+      "sha256": "7211d0acdea7852045965c44fff9cd175212c5aed50f8f363a2f2f1899488b31"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-calosc.zip",
+      "bytes": 3190509,
+      "sha256": "311ee9dbecc4999618c0329fb924a38b7f9aea4b910553b6177f3b482c5e7803"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-facebook.zip",
+      "bytes": 216123,
+      "sha256": "e38e5f36b33fe9d21349fe2d4dada1d807dcddb0a2d5d654639c05bd6f30bba9"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-instagram.zip",
+      "bytes": 816361,
+      "sha256": "b33b074ab1b9fdb9e746b4a6c95b5b2d394f510033f9b34067deb7942f165d22"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-linkedin.zip",
+      "bytes": 1020584,
+      "sha256": "4233e1222615648381df063906093b4653f0d70efb2d651e233467cb1061ca84"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-skrot.zip",
+      "bytes": 274167,
+      "sha256": "bf399c65b87831622567338cebcbd7e6b5a6b04b7b99abe58450ef9f017033ed"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-stories.zip",
+      "bytes": 873223,
+      "sha256": "efc23734d64638b924208f142e39e30eb8723f39e2defcd4d0e99a5d12340c9d"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-teksty.zip",
+      "bytes": 12982,
+      "sha256": "bcf5e1e1fb36fc23401cdbdb956f7edb39622739f5d8608eb12d84842c894408"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/facebook/okladka.jpg",
+      "bytes": 38272,
+      "sha256": "e2662050bf289816deb8b52361072028b53bedcce810fc1197fe2b13ef69e749"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/instagram/01.jpg",
+      "bytes": 37018,
+      "sha256": "1f1e39f9b481b75e198a0322aef6f4fcc76f66c90b31b66e2a680f190e2043a9"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/instagram/02.jpg",
+      "bytes": 41710,
+      "sha256": "70aa3b630be51728a066457c417c03ce5502ca880bf38a3942ecd88f081ef262"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/instagram/03.jpg",
+      "bytes": 39717,
+      "sha256": "62737a08b72af209800d3cb60b2892251525c5dde9f96f676b73c93f3fb416fc"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/linkedin/01.jpg",
+      "bytes": 34960,
+      "sha256": "242c473013fbd5e3e0063c1a62ae570673faef3d86b48eec14b00e8b80e366cd"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/linkedin/02.jpg",
+      "bytes": 37931,
+      "sha256": "c8a8c3d6207b75826cb883cdc99599a1fefa1d7fbc8744f2487bebd6a5238d84"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/linkedin/03.jpg",
+      "bytes": 37534,
+      "sha256": "e4a312fc8aca79badf4b88d282fbf46dbd6c76dd1a4b60348c60d57155d415f7"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/stories/01.jpg",
+      "bytes": 37653,
+      "sha256": "92112184952cf47929ce957a6f26c2ad05c63daf9c56675dd50b0eadf67015e7"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/stories/02.jpg",
+      "bytes": 42597,
+      "sha256": "5962ee3d071b3c6748dc307a6b1f2043aa5557d0e3675c19addc8800d9348bd2"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/stories/03.jpg",
+      "bytes": 45468,
+      "sha256": "c68a8408f2f83f07403ba62d65ac00430e8878057a1cbfdddb875a24aff1c47e"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/previews/uniwersalne/kwadrat.jpg",
+      "bytes": 29732,
+      "sha256": "d903aae057c0e715689579b9014a4c70bbee00ba6b730aa888caf610d96f92eb"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/PUBLIKACJA.txt",
+      "bytes": 1220,
+      "sha256": "35e03d42be18585247dca01fe5a92ee994c5820c40c08e978b6569714fc3fd79"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/stories/01.jpg",
+      "bytes": 204048,
+      "sha256": "5da4b23b39f5ecc9153b46a282fac0837d8a07416e6cda648e10e5c17661f211"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/stories/02.jpg",
+      "bytes": 358006,
+      "sha256": "d898cbe909b10044d05a9a26ad3d6baa1a7e24bcfb0f1f43288c922b12782ee2"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/stories/03.jpg",
+      "bytes": 305177,
+      "sha256": "ca177cfaf3f4b4ecd10c056a27993468db9d2f9733c2e905fe1a995ba08c0351"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/bluesky.txt",
+      "bytes": 269,
+      "sha256": "6bf3eac5e95f3ca12b261e4a49aafc2efae201f2ad607c468c498d22d9af8221"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/facebook.txt",
+      "bytes": 935,
+      "sha256": "c0d754ee781d9f79823ec4452aa605a72f05eb1a854fee59efedec9ce23be981"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/instagram.txt",
+      "bytes": 485,
+      "sha256": "7e4e07c643864bb44670204c471cc83be7cb246dc74e9f3e8d78b867635337e9"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/linkedin.txt",
+      "bytes": 1020,
+      "sha256": "b5ce8930d5c9354d3b63bdcd0d938c4ca5a5e96216dfedd94299b569f9daaccf"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/mastodon.txt",
+      "bytes": 382,
+      "sha256": "6734bf7975cec6a72c93e9f916aac8b67022497a43008052cd0937c7b17da308"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/stories-linki.txt",
+      "bytes": 1648,
+      "sha256": "97a2219103666b99071ac671cdb0ed46e993086786b90da69e5a389d47cb9eb3"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/threads.txt",
+      "bytes": 437,
+      "sha256": "5099ac2e20fc9f7121f7e18f0b193dff0274789df8199ca3344b323d00847b6d"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/trzy-projekty.txt",
+      "bytes": 1115,
+      "sha256": "68f9bc1fcdfd0d7f3d33b50dc5806dc1b691c09b4e27f9a7a6246c7e3de532fd"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/teksty/x.txt",
+      "bytes": 269,
+      "sha256": "44f73eb32af8618ebbfdfe2a37802182adca232ac335a45692c78aa48a5ae164"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/uniwersalne/kwadrat.jpg",
+      "bytes": 269596,
+      "sha256": "1a34a8dd903f714c72491fb343b52ab01f91ef1953009d02ca76726d5674c561"
+    },
+    {
+      "file": "kampanie/mieszko-trzy-projekty/ZRODLA.txt",
+      "bytes": 938,
+      "sha256": "30196b750f7d925b756991bb5d66fb9084aff5c67a493c1b877eea08eb53aca5"
+    },
+    {
       "file": "kampanie/pogodapark-zanim-ruszycie/ALT-TEXT.json",
       "bytes": 6410,
       "sha256": "5dcf5bf248d63d97e11f5a158d896c5527cec9649999cd585df091757293a584"
@@ -444,8 +2569,8 @@
     },
     {
       "file": "kampanie/pogodapark-zanim-ruszycie/index.html",
-      "bytes": 17450,
-      "sha256": "ba854ec875c2bca120887a8a79911f71116a030c788b526172838750ab0b050c"
+      "bytes": 195158,
+      "sha256": "71fac5a23a5c296b7dce11eaf75e3a826e243e1445e8a421ba84a042d666ad21"
     },
     {
       "file": "kampanie/pogodapark-zanim-ruszycie/instagram/01.jpg",
@@ -769,8 +2894,8 @@
     },
     {
       "file": "kampanie/zabhop-po-drodze/index.html",
-      "bytes": 16899,
-      "sha256": "d6492060589906c7412f08c0acc1894c44779c808cf0868d85e733ee8c33df82"
+      "bytes": 193940,
+      "sha256": "31a51dce6cd30d5fb893c84da2089277df73da0daec52ce6a431e951ac9c8787"
     },
     {
       "file": "kampanie/zabhop-po-drodze/instagram/01.jpg",
@@ -1084,33 +3209,38 @@
     },
     {
       "file": "mieszko/index.html",
-      "bytes": 4092,
-      "sha256": "a7935bc79b34e08679f6fc2c28f8356d894f9a4f15161a54a5726bd14e80d256"
+      "bytes": 208123,
+      "sha256": "d091a0f2fa1c3c4adfa06fc8fe565919a0e043b459228ee234bbe26df93527c4"
     },
     {
       "file": "pogodapark/index.html",
-      "bytes": 5972,
-      "sha256": "14b45e36e2f3ac65d976c326bfa888636448d053fec5403faee069b47c26b9d9"
+      "bytes": 187934,
+      "sha256": "ab69f632df3e2404974794dd17cc7a37a71a3f860db5551030fc35d9386f8713"
+    },
+    {
+      "file": "pracownia-harmonii/index.html",
+      "bytes": 217373,
+      "sha256": "33f62328ab1d08b930204a7793ee2bd21c7de517928dac1936a2e76a2ce55c52"
     },
     {
       "file": "README.md",
-      "bytes": 1646,
-      "sha256": "5a72d363f85bc9942bc27d00a3df1962865b51aa6083bb280bdb017f1c46d200"
+      "bytes": 4007,
+      "sha256": "30f34420c029c5ea2c0439ef1dffcb149f409c14c02a0983237cec6e91bfae7d"
     },
     {
       "file": "tapety/gdzie-zaba/index.html",
-      "bytes": 3805,
-      "sha256": "f0e3ff2793e302c30375faca717c71e4be44c1f8cb21cd4f1373bd12495817bc"
+      "bytes": 159719,
+      "sha256": "415cbea36f5264dd51e84991b7c685278f8477ee9dbef3a19d03c5e386c9b33e"
     },
     {
       "file": "tapety/mieszko/index.html",
-      "bytes": 5886,
-      "sha256": "99351f847aa5b33520a8b602e5f5bfba36c615a5f557928d8722de3cf637cb28"
+      "bytes": 161800,
+      "sha256": "3159473bca06792acc108b12dae836d8a1ef417fe6b1aded9a5bf3e96df896be"
     },
     {
       "file": "tapety/pogodapark/index.html",
-      "bytes": 3972,
-      "sha256": "f9e32af7cd70b258c1e0cf3b8367860f3cc4c3e405149a6250c19ae897ec8a1c"
+      "bytes": 159886,
+      "sha256": "8cfd03696d414215adcbe683415d3dbcf7df656a2e0ebf2de52144381375385d"
     },
     {
       "file": "tapety/wiciograwitacja/desktop/01-observatory-milky-way-desktop.png",
@@ -1229,8 +3359,8 @@
     },
     {
       "file": "tapety/wiciograwitacja/index.html",
-      "bytes": 25488,
-      "sha256": "b290f70dcce40b40331ee44c82ca9c967d61eb91b7d96f14051b5a29fa22f834"
+      "bytes": 180937,
+      "sha256": "2c4dcf15678cd893021b3b2810dd9725c3cf09bbbf48e3e517eda1fd6e2167dd"
     },
     {
       "file": "tapety/wiciograwitacja/Kosmiczne-Laboratorium-tapety-komputer-2026-09-05.zip",
@@ -1368,14 +3498,34 @@
       "sha256": "4214147905c5f1240e54d9b9a35cd046b99de94273181462a9a36f96f51fcdc6"
     },
     {
+      "file": "tools/check.mjs",
+      "bytes": 6840,
+      "sha256": "4f99783dfa42904fbd0c4f2ced207053ac2f5e8fe93d9a58ccca2e3d26cddf9f"
+    },
+    {
+      "file": "tools/portable.mjs",
+      "bytes": 4221,
+      "sha256": "ebc25d48c2ab679969f83cdaad46cdd432eced5c40bff679982c8e293177f51b"
+    },
+    {
       "file": "tools/render.mjs",
-      "bytes": 14776,
-      "sha256": "a8a20d12fc889099b959dafc2521008f824ed178bad7205fd0942d24c08c132d"
+      "bytes": 16641,
+      "sha256": "31ea7686ab72a3579b61a32b751df809cfc826606391afbcaca7dcbc09fa46c3"
+    },
+    {
+      "file": "tools/templates.mjs",
+      "bytes": 6361,
+      "sha256": "8689df2831a6d6639b3efa1f08bb6b047da0075cd94f85f0afa221b58795c996"
+    },
+    {
+      "file": "tools/viewer.mjs",
+      "bytes": 12074,
+      "sha256": "91889ec6dade1db79c66fa3361f23f779a0edef1c0de4cbc942a3aa1a30e107e"
     },
     {
       "file": "wiciograwitacja/index.html",
-      "bytes": 8333,
-      "sha256": "128f208bec466f24e2a5a28b1e8fac1760c768a4d7d68e3996e116560ff9e9ca"
+      "bytes": 273095,
+      "sha256": "6395e38f9a4ee31e10e7fd79ebdd9249e4a3dad86ec9d51d05b1e6ca5231555e"
     }
   ]
 }

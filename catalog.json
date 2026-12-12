@@ -1,7 +1,880 @@
 {
   "url": "https://jakiesluchawki.github.io/materialy/",
-  "date": "2026-09-07",
+  "date": "2026-12-12",
   "apps": [
+    {
+      "id": "pracownia-harmonii",
+      "color": "harmony",
+      "name": "Pracownia harmonii",
+      "short": "Od zasłyszanej frazy do klawiatury.",
+      "web": "https://harmony.mahboob.pl/?lang=pl",
+      "note": "Ilustracje jak z okładek jazzowych płyt. Nuty, akordy i ćwiczenia, do których możesz od razu usiąść przy pianinie.",
+      "cover": "assets/okladki/pracownia-harmonii.webp",
+      "alt": "Pianista pochylony nad klawiaturą. Za nim perkusista i kontrabasista na tle pomarańczowego słońca.",
+      "packs": [
+        {
+          "title": "Co on tam zagrał?",
+          "date": "2026-12-12",
+          "note": "Na nagraniu drugi dźwięk wchodzi 113 milisekund po pierwszym. Z nut zagrałbym je razem.",
+          "gallery": "kampanie/harmonia-dwie-nuty/",
+          "links": [
+            [
+              "Cała kampania",
+              "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-calosc.zip",
+              "Wszystkie formaty i teksty · ZIP · 11,4 MB"
+            ],
+            [
+              "Stories",
+              "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-stories.zip",
+              "10 JPG i linki do naklejek · ZIP · 3,6 MB"
+            ],
+            [
+              "Instagram",
+              "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-instagram.zip",
+              "10 plansz i opis · ZIP · 3,2 MB"
+            ],
+            [
+              "Facebook",
+              "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-facebook.zip",
+              "Okładka i post · ZIP · 229 kB"
+            ],
+            [
+              "LinkedIn",
+              "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-linkedin.zip",
+              "10 stron PDF i post · ZIP · 4,0 MB"
+            ],
+            [
+              "Krótkie wpisy",
+              "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-skrot.zip",
+              "Kwadrat i cztery wersje do wklejenia · ZIP · 379 kB"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-teksty.zip",
+              "Wszystkie kanały · ZIP · 21 kB"
+            ]
+          ],
+          "series": [
+            "harmonia-dwie-nuty"
+          ],
+          "featured": true
+        },
+        {
+          "title": "Jazz bez napisów",
+          "date": "2026-11-06",
+          "note": "Dziesięć pionowych ilustracji na tło relacji. Od fortepianu po trąbkę. Ilustracje wygenerowane z AI, bez tekstu. Eksporty są powiększone do 1080 × 1920.",
+          "links": [
+            [
+              "Wszystkie ilustracje",
+              "ilustracje/jazz/10-ilustracji.zip",
+              "10 JPG · ZIP"
+            ]
+          ],
+          "series": [
+            "harmonia-jazz"
+          ]
+        }
+      ],
+      "active": "harmonia-dwie-nuty",
+      "featured": true
+    },
+    {
+      "id": "chmurnik",
+      "name": "Chmurnik",
+      "short": "Od atlasu chmur do map i warstw.",
+      "color": "cloud",
+      "note": "Filcowe krajobrazy, zdjęcia w atlasie i ćwiczenia z czytania map. Wśród wcześniejszych historii znajdziesz też Stację METAR i tapety „Pogoda w miniaturze”.",
+      "cover": "assets/okladki/chmurnik.webp",
+      "alt": "Filcowa dolina z lotniskiem nad rzeką i wysokimi górami.",
+      "web": "https://chmurnik.cloud/",
+      "store": "https://apps.apple.com/pl/app/chmurnik/id6782159027",
+      "library": "https://jakiesluchawki.github.io/chmurnik/assetySM/",
+      "wallpaperLinks": [
+        [
+          "Pogoda w miniaturze",
+          "https://jakiesluchawki.github.io/chmurnik/premiera/miniatury/",
+          "12 motywów · dwa kadry każdego"
+        ],
+        [
+          "Oryginały · 24 PNG",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/tapety-31-42-20261208/CHMURNIK-31-42-ORYGINALY.zip",
+          "Oryginały · ZIP"
+        ],
+        [
+          "Oba formaty w 4K · 24 PNG",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/tapety-31-42-20261208/CHMURNIK-31-42-4K.zip",
+          "Powiększenia · ZIP"
+        ],
+        [
+          "Telefon w 4K · 12 PNG",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/tapety-31-42-20261208/CHMURNIK-31-42-TELEFON-4K.zip",
+          "Powiększenia · ZIP"
+        ],
+        [
+          "Komputer w 4K · 12 PNG",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/tapety-31-42-20261208/CHMURNIK-31-42-KOMPUTER-4K.zip",
+          "Powiększenia · ZIP"
+        ],
+        [
+          "Galeria tapet Niebo",
+          "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/#tapety",
+          "Podglądy i pojedyncze pliki"
+        ],
+        [
+          "Niebo — oryginały",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-20-TAPET-ORYGINALY.zip",
+          "20 motywów · 40 PNG"
+        ],
+        [
+          "Niebo — powiększone 4K",
+          "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-20-TAPET-4K.zip",
+          "20 motywów · 40 PNG"
+        ],
+        [
+          "Astra — wcześniejszy pakiet tapet",
+          "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-TAPETY-4K.zip",
+          "Istniejący ZIP · 20 PNG"
+        ]
+      ],
+      "packs": [
+        {
+          "title": "8 czy 30 węzłów?",
+          "date": "2026-12-12",
+          "note": "Ta sama godzina, to samo lotnisko i dwa odczyty wiatru. W tej zagadce wystarczy zauważyć jedną zmianę.",
+          "gallery": "kampanie/chmurnik-nad-pasem/",
+          "links": [
+            [
+              "Cała kampania",
+              "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-calosc.zip",
+              "Wszystkie formaty i teksty · ZIP · 12,3 MB"
+            ],
+            [
+              "Stories",
+              "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-stories.zip",
+              "10 JPG i linki do naklejek · ZIP · 3,8 MB"
+            ],
+            [
+              "Instagram",
+              "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-instagram.zip",
+              "10 plansz i opis · ZIP · 3,5 MB"
+            ],
+            [
+              "Facebook",
+              "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-facebook.zip",
+              "Okładka i post · ZIP · 266 kB"
+            ],
+            [
+              "LinkedIn",
+              "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-linkedin.zip",
+              "10 stron PDF i post · ZIP · 4,4 MB"
+            ],
+            [
+              "Krótkie wpisy",
+              "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-skrot.zip",
+              "Kwadrat i cztery wersje do wklejenia · ZIP · 441 kB"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-teksty.zip",
+              "Wszystkie kanały · ZIP · 19 kB"
+            ]
+          ],
+          "series": [
+            "chmurnik-nad-pasem"
+          ],
+          "featured": true
+        },
+        {
+          "title": "Miał być atlas chmur. Dorobiłem lotnisko.",
+          "date": "2026-12-10",
+          "note": "Pięć plansz o czytaniu meldunku z lotniska. Przy każdej jest link do konkretnego ćwiczenia.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/stacja-metar/",
+          "links": [
+            [
+              "Pięć plansz na telefon",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/stacja-metar/CHMURNIK-LABORATORIUM-5-STORIES.zip",
+              "ZIP"
+            ],
+            [
+              "Teksty i linki do naklejek",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/stacja-metar/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "chmurnik-stacja-metar"
+          ]
+        },
+        {
+          "title": "Niebo i woda mają swoje opowieści.",
+          "date": "2026-09-15",
+          "note": "Dwie opowieści po dziesięć plansz. Osobno chmury i woda, a w galerii także karuzele i panoramy.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/niebo-i-woda/",
+          "links": [
+            [
+              "Oba tematy · cały pakiet",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-woda-20260915/CHMURNIK-NIEBO-I-WODA-CALOSC.zip",
+              "ZIP"
+            ],
+            [
+              "Chmury · cały temat",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-woda-20260915/CHMURNIK-CHMURY-CALOSC.zip",
+              "ZIP"
+            ],
+            [
+              "Woda · cały temat",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-woda-20260915/CHMURNIK-WODA-CALOSC.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram · chmury i pierwsza panorama",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-woda-20260915/CHMURNIK-CHMURY-INSTAGRAM.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram · woda i druga panorama",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-woda-20260915/CHMURNIK-WODA-INSTAGRAM.zip",
+              "ZIP"
+            ],
+            [
+              "Pełne teksty i linki",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/niebo-i-woda/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "chmurnik-niebo-i-woda-chmury",
+            "chmurnik-niebo-i-woda-woda"
+          ]
+        },
+        {
+          "title": "Zaproszenie do wspólnego patrzenia w niebo.",
+          "date": "2026-09-14",
+          "note": "Pięć wersji wpisu dla osób, które latają, żeglują lub obserwują pogodę. Materiały z września.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/grupy/",
+          "links": [
+            [
+              "Wszystkie posty i dobrane obrazy",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/grupy/CHMURNIK-GRUPY-CALOSC.zip",
+              "ZIP"
+            ],
+            [
+              "Pełne teksty",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/grupy/PELNE-POSTY.txt",
+              "TXT"
+            ],
+            [
+              "Grupy, zasady i publikacja",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/grupy/GRUPY-I-PUBLIKACJA.txt",
+              "TXT"
+            ]
+          ]
+        },
+        {
+          "title": "Niebo ma swoje powody.",
+          "date": "2026-09-09",
+          "note": "Dziesięć plansz o pogodzie. Zachowany wrześniowy opis ówczesnej wersji aplikacji.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/pracownie/",
+          "links": [
+            [
+              "Cały pakiet · wszystkie platformy",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pracownie/CHMURNIK-PRACOWNIE-PELNY-PAKIET.zip",
+              "ZIP"
+            ],
+            [
+              "Stories · 10 PNG",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pracownie/CHMURNIK-PRACOWNIE-STORIES.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram · karuzela i opis",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pracownie/CHMURNIK-PRACOWNIE-INSTAGRAM.zip",
+              "ZIP"
+            ],
+            [
+              "Facebook · grafika i post",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pracownie/CHMURNIK-PRACOWNIE-FACEBOOK.zip",
+              "ZIP"
+            ],
+            [
+              "LinkedIn · PDF i post",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pracownie/CHMURNIK-PRACOWNIE-LINKEDIN.zip",
+              "ZIP"
+            ],
+            [
+              "Wszystkie teksty i linki",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pracownie/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "chmurnik-pracownie"
+          ]
+        },
+        {
+          "title": "Jak powstaje pogoda.",
+          "date": "2026-09-08",
+          "note": "Wrześniowy szkic opowieści o powstawaniu pogody. Zawiera teksty bez ilustracji.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/pogoda/",
+          "links": [
+            [
+              "Wszystkie teksty i linki",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pogoda/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ],
+            [
+              "Robocza paczka tekstów",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/pogoda/CHMURNIK-POGODA-TEKSTY.zip",
+              "ZIP"
+            ]
+          ]
+        },
+        {
+          "title": "Żeby niebo stawało się znajome",
+          "note": "7 września 2026. 13 Stories, 13 plansz karuzeli, Facebook, LinkedIn i 20 motywów tapet.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/",
+          "links": [
+            [
+              "Całość: sociale i tapety",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-CALOSC.zip",
+              "ZIP · wszystkie formaty"
+            ],
+            [
+              "Instagram",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-INSTAGRAM.zip",
+              "13 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-STORIES.zip",
+              "13 PNG"
+            ],
+            [
+              "Facebook",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-FACEBOOK.zip",
+              "Grafika i post"
+            ],
+            [
+              "LinkedIn",
+              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-LINKEDIN.zip",
+              "PDF i post"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "chmurnik-niebo"
+          ],
+          "date": "2026-09-07"
+        },
+        {
+          "title": "W tym niebie jest trochę Astry",
+          "note": "Kampania z 4 września 2026.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/astra/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-PELNY-PAKIET.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-INSTAGRAM.zip",
+              "ZIP"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-10-STORIES-PNG.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-FACEBOOK.zip",
+              "ZIP"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-LINKEDIN.zip",
+              "ZIP"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "chmurnik-astra"
+          ],
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Zaczęło się od kogoś bliskiego",
+          "note": "Osobista historia. Pakiet z 3 września 2026.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/historia/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-pelny-pakiet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-instagram-karuzela.zip",
+              "Karuzela"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-stories-jpg.zip",
+              "JPG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-facebook.zip",
+              "ZIP"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-linkedin.zip",
+              "ZIP"
+            ]
+          ],
+          "series": [
+            "chmurnik-historia"
+          ],
+          "date": "2026-09-03"
+        },
+        {
+          "title": "Mamy to. CHMURNIK w App Store",
+          "note": "Pakiet premierowy z 2 września 2026.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/chmurnik-polska-2026-09-02.zip",
+              "ZIP"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/chmurnik-storki-pl-2026-09-02.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram, Facebook i LinkedIn",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/",
+              "Grafiki i teksty w galerii"
+            ]
+          ],
+          "series": [
+            "chmurnik-premiera"
+          ],
+          "date": "2026-09-02"
+        },
+        {
+          "title": "Skąd się wziął Chmurnik",
+          "note": "Pierwsza, krótsza opowieść o atlasie. Pięć plansz z września.",
+          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/2026-09-03/",
+          "links": [
+            [
+              "Starszy pakiet · JPG i MP4",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/2026-09-03/chmurnik-historia-2026-09-03.zip",
+              "ZIP"
+            ],
+            [
+              "Starszy pakiet · tylko JPG",
+              "https://jakiesluchawki.github.io/chmurnik/premiera/2026-09-03/chmurnik-storki-jpg-2026-09-03.zip",
+              "ZIP"
+            ]
+          ],
+          "series": [
+            "chmurnik-pierwsza-historia"
+          ],
+          "date": "2026-09-02"
+        }
+      ],
+      "wallpaperNote": "Oryginalne obrazy i ich powiększenia są w osobnych zestawach. Grudniowe miniatury mają numery od 31 do 42.",
+      "extraLinks": [
+        [
+          "Wcześniejsze Stories z 3 września",
+          "https://jakiesluchawki.github.io/chmurnik/premiera/2026-09-03/",
+          "Galeria historycznego pakietu"
+        ]
+      ],
+      "wallpaperTitle": "Tapety Chmurnika",
+      "active": "chmurnik-nad-pasem",
+      "featured": true
+    },
+    {
+      "id": "wiciograwitacja",
+      "name": "Kosmiczne Laboratorium",
+      "short": "Malowane niebo i małe doświadczenia.",
+      "color": "cosmic",
+      "note": "Dwanaście pracowni pod nowym niebem. Trzy doświadczenia można zacząć od pytania, na które dziecko samo znajdzie odpowiedź.",
+      "cover": "assets/okladki/wiciograwitacja.webp",
+      "alt": "Wycinek ekranu Teatru cieni. Dinozaur stoi między lampką a ekranem. Różne położenia można wypróbować w aplikacji.",
+      "web": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+      "store": "https://apps.apple.com/pl/app/id6808138806",
+      "library": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/",
+      "wallpapers": "tapety/wiciograwitacja/",
+      "packs": [
+        {
+          "title": "Jak powiększyć dinozaura?",
+          "date": "2026-12-12",
+          "note": "Na początek wystarczą lampka, figurka i kawałek ściany. Potem przyda się jeszcze kaczka.",
+          "gallery": "kampanie/kosmiczne-teatr-cieni/",
+          "links": [
+            [
+              "Cała kampania",
+              "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-calosc.zip",
+              "Wszystkie formaty i teksty · ZIP · 13,2 MB"
+            ],
+            [
+              "Stories",
+              "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-stories.zip",
+              "10 JPG i linki do naklejek · ZIP · 4,6 MB"
+            ],
+            [
+              "Instagram",
+              "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-instagram.zip",
+              "10 plansz i opis · ZIP · 3,6 MB"
+            ],
+            [
+              "Facebook",
+              "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-facebook.zip",
+              "Okładka i post · ZIP · 152 kB"
+            ],
+            [
+              "LinkedIn",
+              "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-linkedin.zip",
+              "10 stron PDF i post · ZIP · 4,6 MB"
+            ],
+            [
+              "Krótkie wpisy",
+              "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-skrot.zip",
+              "Kwadrat i cztery wersje do wklejenia · ZIP · 233 kB"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-teksty.zip",
+              "Wszystkie kanały · ZIP · 21 kB"
+            ]
+          ],
+          "series": [
+            "kosmiczne-teatr-cieni"
+          ],
+          "featured": true
+        },
+        {
+          "title": "Jeszcze chwilę pod gwiazdami",
+          "note": "NOWE · 6 września 2026. Spokojne zaproszenie do jednego pytania i własnej próby.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "kosmiczne-jeszcze-chwile"
+          ],
+          "date": "2026-09-06"
+        },
+        {
+          "title": "Wspólne odkrywanie",
+          "note": "Ciekawość i wspólna chwila w domowym obserwatorium.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "kosmiczne-wspolne-odkrywanie"
+          ],
+          "date": "2026-09-05"
+        },
+        {
+          "title": "Sześć odkryć",
+          "note": "Od masy i lotu po pory roku i fazy Księżyca.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "kosmiczne-szesc-odkryc"
+          ],
+          "date": "2026-09-05"
+        },
+        {
+          "title": "Malarskie obserwatorium",
+          "note": "Obrazy, głosy i atmosfera Kosmicznego Laboratorium.",
+          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-komplet.zip",
+              "ZIP"
+            ],
+            [
+              "Instagram",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-instagram.zip",
+              "10 PNG + opis"
+            ],
+            [
+              "Stories",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-stories.zip",
+              "10 PNG"
+            ],
+            [
+              "Facebook",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-facebook.zip",
+              "PNG + tekst"
+            ],
+            [
+              "LinkedIn",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-linkedin.zip",
+              "PDF + tekst"
+            ],
+            [
+              "Teksty i linki",
+              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/TEKSTY-I-LINKI.txt",
+              "TXT"
+            ]
+          ],
+          "series": [
+            "kosmiczne-malarskie-obserwatorium"
+          ],
+          "date": "2026-09-05"
+        }
+      ],
+      "extraLinks": [
+        [
+          "Starsza biblioteka social i materiały dodatkowe",
+          "https://jakiesluchawki.github.io/kosmiczne-laboratorium-media/",
+          "Stories, posty, media kit i pakiety"
+        ],
+        [
+          "Wszystkie starsze sociale JPG",
+          "https://github.com/jakiesluchawki/kosmiczne-laboratorium-media/releases/download/media-latest/kosmiczne-laboratorium-social-wszystko-jpg.zip",
+          "ZIP"
+        ]
+      ],
+      "aka": "Wiciograwitacja",
+      "active": "kosmiczne-teatr-cieni",
+      "featured": true
+    },
+    {
+      "id": "mieszko",
+      "name": "Mieszko",
+      "short": "Dźwięk, AI i autorskie aplikacje",
+      "color": "author",
+      "note": "Dźwięk, AI i autorskie aplikacje",
+      "cover": "kampanie/mieszko-cztery-aplikacje/previews/tapety/01-wspolny-horyzont-desktop.jpg",
+      "alt": "Cztery projekty w jednym krajobrazie: chmury, żaba z kompasem, park i nocne obserwatorium.",
+      "web": "https://linktr.ee/mieszkomahboob",
+      "packs": [
+        {
+          "title": "Gdzie ja mam patrzeć?",
+          "date": "2026-12-12",
+          "note": "Dwie kropki nad nutami, jeden domek nad jeziorem i magnes na ekranie telefonu. Trzy drobiazgi z pracy nad moimi projektami.",
+          "gallery": "kampanie/mieszko-trzy-projekty/",
+          "links": [
+            [
+              "Cała kampania",
+              "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-calosc.zip",
+              "Wszystkie formaty i teksty · ZIP · 3,2 MB"
+            ],
+            [
+              "Stories",
+              "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-stories.zip",
+              "3 JPG i linki do naklejek · ZIP · 874 kB"
+            ],
+            [
+              "Instagram",
+              "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-instagram.zip",
+              "3 plansze i opis · ZIP · 817 kB"
+            ],
+            [
+              "Facebook",
+              "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-facebook.zip",
+              "Okładka i post · ZIP · 217 kB"
+            ],
+            [
+              "LinkedIn",
+              "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-linkedin.zip",
+              "3 strony PDF i post · ZIP · 1,0 MB"
+            ],
+            [
+              "Krótkie wpisy",
+              "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-skrot.zip",
+              "Kwadrat i cztery wersje do wklejenia · ZIP · 275 kB"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-teksty.zip",
+              "Wszystkie kanały · ZIP · 13 kB"
+            ]
+          ],
+          "series": [
+            "mieszko-trzy-projekty"
+          ],
+          "featured": true
+        },
+        {
+          "title": "Zrobiłem cztery aplikacje",
+          "note": "7 września 2026. Pełna opowieść: 10 Stories, 10 plansz karuzeli, Facebook, LinkedIn, krótkie posty i 4 nowe motywy tapet. Copy do oceny autora.",
+          "gallery": "kampanie/mieszko-cztery-aplikacje/",
+          "links": [
+            [
+              "Cała kampania",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-CALOSC.zip",
+              "Sociale, teksty i tapety"
+            ],
+            [
+              "Instagram",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-INSTAGRAM.zip",
+              "10 JPG + opis"
+            ],
+            [
+              "Stories",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-STORIES.zip",
+              "10 JPG + linki"
+            ],
+            [
+              "Facebook",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-FACEBOOK.zip",
+              "Grafika + post"
+            ],
+            [
+              "LinkedIn",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-LINKEDIN.zip",
+              "10-stronicowy PDF + post"
+            ],
+            [
+              "Krótkie posty",
+              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-KROTKIE-POSTY.zip",
+              "Kwadrat + Threads, Bluesky, Mastodon, X"
+            ],
+            [
+              "Teksty i linki",
+              "kampanie/mieszko-cztery-aplikacje/teksty/stories-linki.txt",
+              "Kolejność i treść Stories"
+            ]
+          ],
+          "series": [
+            "mieszko-cztery-aplikacje"
+          ],
+          "date": "2026-09-07"
+        }
+      ],
+      "sectionTitle": "Wcześniejsza kampania",
+      "wallpaperLinks": [
+        [
+          "Galeria nowych tapet",
+          "tapety/mieszko/",
+          "4 motywy · 8 oryginalnych PNG"
+        ],
+        [
+          "Pobierz wszystkie nowe tapety",
+          "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-TAPETY.zip",
+          "ZIP · telefon i komputer"
+        ]
+      ],
+      "wallpaperTitle": "Wspólne tapety czterech projektów.",
+      "wallpaperNote": "4 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania.",
+      "editorial": {
+        "date": "2026-12-12",
+        "title": "Czasem chcę się nauczyć dwóch sekund.",
+        "body": "W studiu mogę w kółko słuchać tych samych dwóch sekund. A kiedy siadam do pianina, żeby samemu spróbować to zagrać, po chwili orientuję się, że omijam akurat tę jedną nutę, dla której usiadłem.\n\nDlatego zrobiłem Pracownię harmonii. Dziś mogę sobie zapętlić dwa takty, zwolnić je i sprawdzić, co właściwie gra pianista. Ostatnio w jednym miejscu wystarczyło rozdzielić dwie nuty. Na papierze miały zabrzmieć razem. Na nagraniu słychać je po kolei.\n\nCo mają z tym wspólnego atlas chmur i doświadczenia dla dzieci?\n\nW Chmurniku zostawiam to samo lotnisko, tę samą godzinę i zmieniam wysokość. Przy pasie wieje 8 węzłów, kawałek wyżej już 30. W Kosmicznym Laboratorium zostawiam lampkę w spokoju, przesuwam małego dinozaura i jego cień nagle zajmuje całą scenę.\n\nChyba najbardziej lubię tę krótką chwilę, kiedy już mi się wydaje, że wiem, jak coś działa. A potem mogę to sprawdzić.\n\nPracownia harmonii\nhttps://harmony.mahboob.pl/?lang=pl\n\nChmurnik\nhttps://chmurnik.cloud/\n\nKosmiczne Laboratorium\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+      },
+      "active": "mieszko-trzy-projekty",
+      "featured": false
+    },
     {
       "id": "gdzie-zaba",
       "name": "GDZIE ŻABA",
@@ -54,11 +927,15 @@
               "kampanie/zabhop-po-drodze/teksty/stories-linki.txt",
               "Kolejność i treść Stories"
             ]
-          ]
+          ],
+          "series": [
+            "zabhop-po-drodze"
+          ],
+          "date": "2026-09-07"
         },
         {
           "title": "Hop, w świat",
-          "note": "Pakiet premierowy ŻabHop: grafiki i teksty do ręcznej publikacji.",
+          "note": "Pięć plansz z premiery ŻabHopa. Dane i godziny na ekranach aplikacji to przykłady z września.",
           "gallery": "https://jakiesluchawki.github.io/zabhop/premiera/",
           "links": [
             [
@@ -91,7 +968,11 @@
               "https://jakiesluchawki.github.io/zabhop/premiera/teksty/instagram.txt",
               "TXT"
             ]
-          ]
+          ],
+          "series": [
+            "zabhop-hop-w-swiat"
+          ],
+          "date": "2026-09-03"
         }
       ],
       "wallpaperLinks": [
@@ -107,354 +988,8 @@
         ]
       ],
       "wallpaperTitle": "Nowe tapety.",
-      "wallpaperNote": "2 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania."
-    },
-    {
-      "id": "wiciograwitacja",
-      "name": "WICIOGRAWITACJA",
-      "short": "Jeszcze chwilę pod gwiazdami.",
-      "color": "cosmic",
-      "note": "W App Store: Kosmiczne Laboratorium. Cztery opowieści, gotowe formaty i malarskie tapety.",
-      "cover": "tapety/wiciograwitacja/desktop/21-swiatlo-w-oknie-desktop.png",
-      "alt": "Ciepłe okno obserwatorium pod malarskim nocnym niebem.",
-      "web": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
-      "store": "https://apps.apple.com/pl/app/id6808138806",
-      "library": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/",
-      "wallpapers": "tapety/wiciograwitacja/",
-      "packs": [
-        {
-          "title": "Jeszcze chwilę pod gwiazdami",
-          "note": "NOWE · 6 września 2026. Spokojne zaproszenie do jednego pytania i własnej próby.",
-          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-komplet.zip",
-              "ZIP"
-            ],
-            [
-              "Instagram",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-instagram.zip",
-              "10 PNG + opis"
-            ],
-            [
-              "Stories",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-stories.zip",
-              "10 PNG"
-            ],
-            [
-              "Facebook",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-facebook.zip",
-              "PNG + tekst"
-            ],
-            [
-              "LinkedIn",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/kosmiczne-jeszcze-chwile-linkedin.zip",
-              "PDF + tekst"
-            ],
-            [
-              "Teksty i linki",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/TEKSTY-I-LINKI.txt",
-              "TXT"
-            ]
-          ]
-        },
-        {
-          "title": "Wspólne odkrywanie",
-          "note": "Ciekawość i wspólna chwila w domowym obserwatorium.",
-          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-komplet.zip",
-              "ZIP"
-            ],
-            [
-              "Instagram",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-instagram.zip",
-              "10 PNG + opis"
-            ],
-            [
-              "Stories",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-stories.zip",
-              "10 PNG"
-            ],
-            [
-              "Facebook",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-facebook.zip",
-              "PNG + tekst"
-            ],
-            [
-              "LinkedIn",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/kosmiczne-wspolne-odkrywanie-linkedin.zip",
-              "PDF + tekst"
-            ],
-            [
-              "Teksty i linki",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/wspolne-odkrywanie/TEKSTY-I-LINKI.txt",
-              "TXT"
-            ]
-          ]
-        },
-        {
-          "title": "Sześć odkryć",
-          "note": "Od masy i lotu po pory roku i fazy Księżyca.",
-          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-komplet.zip",
-              "ZIP"
-            ],
-            [
-              "Instagram",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-instagram.zip",
-              "10 PNG + opis"
-            ],
-            [
-              "Stories",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-stories.zip",
-              "10 PNG"
-            ],
-            [
-              "Facebook",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-facebook.zip",
-              "PNG + tekst"
-            ],
-            [
-              "LinkedIn",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/kosmiczne-szesc-odkryc-linkedin.zip",
-              "PDF + tekst"
-            ],
-            [
-              "Teksty i linki",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/szesc-odkryc/TEKSTY-I-LINKI.txt",
-              "TXT"
-            ]
-          ]
-        },
-        {
-          "title": "Malarskie obserwatorium",
-          "note": "Obrazy, głosy i atmosfera Kosmicznego Laboratorium.",
-          "gallery": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-komplet.zip",
-              "ZIP"
-            ],
-            [
-              "Instagram",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-instagram.zip",
-              "10 PNG + opis"
-            ],
-            [
-              "Stories",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-stories.zip",
-              "10 PNG"
-            ],
-            [
-              "Facebook",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-facebook.zip",
-              "PNG + tekst"
-            ],
-            [
-              "LinkedIn",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/kosmiczne-malarskie-obserwatorium-linkedin.zip",
-              "PDF + tekst"
-            ],
-            [
-              "Teksty i linki",
-              "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/malarskie-obserwatorium/TEKSTY-I-LINKI.txt",
-              "TXT"
-            ]
-          ]
-        }
-      ],
-      "extraLinks": [
-        [
-          "Starsza biblioteka social i materiały dodatkowe",
-          "https://jakiesluchawki.github.io/kosmiczne-laboratorium-media/",
-          "Stories, posty, media kit i pakiety"
-        ],
-        [
-          "Wszystkie starsze sociale JPG",
-          "https://github.com/jakiesluchawki/kosmiczne-laboratorium-media/releases/download/media-latest/kosmiczne-laboratorium-social-wszystko-jpg.zip",
-          "ZIP"
-        ]
-      ]
-    },
-    {
-      "id": "chmurnik",
-      "name": "CHMURNIK",
-      "short": "Żeby niebo stawało się znajome.",
-      "color": "cloud",
-      "note": "Historie powstawania aplikacji, premierowe pakiety i kolekcja tapet. Wszystkie wcześniejsze materiały pozostają w bibliotece CHMURNIKA.",
-      "cover": "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/previews/tapety/11-zagle-desktop.jpg",
-      "alt": "Filcowa żaglówka pod chmurą z kolekcji CHMURNIK Niebo.",
-      "web": "https://chmurnik.cloud/",
-      "store": "https://apps.apple.com/pl/app/chmurnik/id6782159027",
-      "library": "https://jakiesluchawki.github.io/chmurnik/assetySM/",
-      "wallpaperLinks": [
-        [
-          "Galeria tapet Niebo",
-          "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/#tapety",
-          "Podglądy i pojedyncze pliki"
-        ],
-        [
-          "Niebo — oryginały",
-          "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-20-TAPET-ORYGINALY.zip",
-          "20 motywów · 40 PNG"
-        ],
-        [
-          "Niebo — powiększone 4K",
-          "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-20-TAPET-4K.zip",
-          "20 motywów · 40 PNG"
-        ],
-        [
-          "Astra — wcześniejszy pakiet tapet",
-          "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-TAPETY-4K.zip",
-          "Istniejący ZIP · 20 PNG"
-        ]
-      ],
-      "packs": [
-        {
-          "title": "Żeby niebo stawało się znajome",
-          "note": "7 września 2026. 13 Stories, 13 plansz karuzeli, Facebook, LinkedIn i 20 motywów tapet.",
-          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/",
-          "links": [
-            [
-              "Całość: sociale i tapety",
-              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-CALOSC.zip",
-              "ZIP · wszystkie formaty"
-            ],
-            [
-              "Instagram",
-              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-INSTAGRAM.zip",
-              "13 PNG + opis"
-            ],
-            [
-              "Stories",
-              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-STORIES.zip",
-              "13 PNG"
-            ],
-            [
-              "Facebook",
-              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-FACEBOOK.zip",
-              "Grafika i post"
-            ],
-            [
-              "LinkedIn",
-              "https://github.com/jakiesluchawki/chmurnik/releases/download/sm-niebo-20260907/CHMURNIK-NIEBO-LINKEDIN.zip",
-              "PDF i post"
-            ],
-            [
-              "Teksty i linki",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/niebo/TEKSTY-I-LINKI.txt",
-              "TXT"
-            ]
-          ]
-        },
-        {
-          "title": "W tym niebie jest trochę Astry",
-          "note": "Kampania z 4 września 2026.",
-          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/astra/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-PELNY-PAKIET.zip",
-              "ZIP"
-            ],
-            [
-              "Instagram",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-INSTAGRAM.zip",
-              "ZIP"
-            ],
-            [
-              "Stories",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-10-STORIES-PNG.zip",
-              "10 PNG"
-            ],
-            [
-              "Facebook",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-FACEBOOK.zip",
-              "ZIP"
-            ],
-            [
-              "LinkedIn",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/CHMURNIK-ASTRA-LINKEDIN.zip",
-              "ZIP"
-            ],
-            [
-              "Teksty i linki",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/astra/TEKSTY-I-LINKI.txt",
-              "TXT"
-            ]
-          ]
-        },
-        {
-          "title": "Zaczęło się od kogoś bliskiego",
-          "note": "Osobista historia. Pakiet z 3 września 2026.",
-          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/historia/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-pelny-pakiet.zip",
-              "ZIP"
-            ],
-            [
-              "Instagram",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-instagram-karuzela.zip",
-              "Karuzela"
-            ],
-            [
-              "Stories",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-stories-jpg.zip",
-              "JPG"
-            ],
-            [
-              "Facebook",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-facebook.zip",
-              "ZIP"
-            ],
-            [
-              "LinkedIn",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/historia/chmurnik-linkedin.zip",
-              "ZIP"
-            ]
-          ]
-        },
-        {
-          "title": "Mamy to. CHMURNIK w App Store",
-          "note": "Pakiet premierowy z 2 września 2026.",
-          "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/chmurnik-polska-2026-09-02.zip",
-              "ZIP"
-            ],
-            [
-              "Stories",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/chmurnik-storki-pl-2026-09-02.zip",
-              "ZIP"
-            ],
-            [
-              "Instagram, Facebook i LinkedIn",
-              "https://jakiesluchawki.github.io/chmurnik/premiera/",
-              "Grafiki i teksty w galerii"
-            ]
-          ]
-        }
-      ],
-      "wallpaperNote": "Kolekcja Niebo: 20 motywów na telefon i komputer, w oryginale i powiększonym eksporcie 4K. Kolekcja Astra pozostaje pod swoim adresem.",
-      "extraLinks": [
-        [
-          "Wcześniejsze Stories z 3 września",
-          "https://jakiesluchawki.github.io/chmurnik/premiera/2026-09-03/",
-          "Galeria historycznego pakietu"
-        ]
-      ]
+      "wallpaperNote": "2 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania.",
+      "active": "zabhop-po-drodze"
     },
     {
       "id": "pogodapark",
@@ -508,7 +1043,11 @@
               "kampanie/pogodapark-zanim-ruszycie/teksty/stories-linki.txt",
               "Kolejność i treść Stories"
             ]
-          ]
+          ],
+          "series": [
+            "pogodapark-zanim-ruszycie"
+          ],
+          "date": "2026-09-07"
         },
         {
           "title": "Ilustracje PogodaParku",
@@ -570,76 +1109,8 @@
         ]
       ],
       "wallpaperTitle": "Nowe tapety.",
-      "wallpaperNote": "2 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania."
-    },
-    {
-      "id": "mieszko",
-      "name": "Mieszko",
-      "short": "Dźwięk, AI i autorskie aplikacje.",
-      "color": "author",
-      "note": "Opowieść o czterech aplikacjach, materiały autora i wspólne tapety. Główne miejsce na kolejne serie przygotowane w tym zadaniu.",
-      "cover": "kampanie/mieszko-cztery-aplikacje/previews/tapety/01-wspolny-horyzont-desktop.jpg",
-      "alt": "Cztery projekty w jednym krajobrazie: chmury, żaba z kompasem, park i nocne obserwatorium.",
-      "web": "https://linktr.ee/mieszkomahboob",
-      "packs": [
-        {
-          "title": "Zrobiłem cztery aplikacje",
-          "note": "7 września 2026. Pełna opowieść: 10 Stories, 10 plansz karuzeli, Facebook, LinkedIn, krótkie posty i 4 nowe motywy tapet. Copy do oceny autora.",
-          "gallery": "kampanie/mieszko-cztery-aplikacje/",
-          "links": [
-            [
-              "Cała kampania",
-              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-CALOSC.zip",
-              "Sociale, teksty i tapety"
-            ],
-            [
-              "Instagram",
-              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-INSTAGRAM.zip",
-              "10 JPG + opis"
-            ],
-            [
-              "Stories",
-              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-STORIES.zip",
-              "10 JPG + linki"
-            ],
-            [
-              "Facebook",
-              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-FACEBOOK.zip",
-              "Grafika + post"
-            ],
-            [
-              "LinkedIn",
-              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-LINKEDIN.zip",
-              "10-stronicowy PDF + post"
-            ],
-            [
-              "Krótkie posty",
-              "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-KROTKIE-POSTY.zip",
-              "Kwadrat + Threads, Bluesky, Mastodon, X"
-            ],
-            [
-              "Teksty i linki",
-              "kampanie/mieszko-cztery-aplikacje/teksty/stories-linki.txt",
-              "Kolejność i treść Stories"
-            ]
-          ]
-        }
-      ],
-      "sectionTitle": "Opowieści autora.",
-      "wallpaperLinks": [
-        [
-          "Galeria nowych tapet",
-          "tapety/mieszko/",
-          "4 motywy · 8 oryginalnych PNG"
-        ],
-        [
-          "Pobierz wszystkie nowe tapety",
-          "https://github.com/jakiesluchawki/materialy/releases/download/social-2026-09-07-trzy-opowiesci/MIESZKO-TAPETY.zip",
-          "ZIP · telefon i komputer"
-        ]
-      ],
-      "wallpaperTitle": "Wspólne tapety czterech projektów.",
-      "wallpaperNote": "4 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania."
+      "wallpaperNote": "2 motywy, każdy w osobnej kompozycji na telefon i komputer. Oryginalne pliki 1672 × 941 i 941 × 1672 px, bez powiększania.",
+      "active": "pogodapark-zanim-ruszycie"
     }
   ],
   "shared": {
@@ -654,6 +1125,11 @@
     ]
   },
   "wallpaperCollections": [
+    [
+      "Chmurnik · Pogoda w miniaturze",
+      "https://jakiesluchawki.github.io/chmurnik/premiera/miniatury/",
+      "12 motywów · 24 oryginały i osobne powiększenia"
+    ],
     [
       "Mieszko — cztery projekty razem",
       "tapety/mieszko/",
@@ -670,7 +1146,7 @@
       "2 nowe motywy · telefon i komputer"
     ],
     [
-      "WICIOGRAWITACJA",
+      "Kosmiczne Laboratorium",
       "tapety/wiciograwitacja/",
       "22 motywy · 44 oryginalne PNG"
     ],
@@ -683,6 +1159,20 @@
       "CHMURNIK — Astra",
       "https://jakiesluchawki.github.io/chmurnik/premiera/astra/#tapety",
       "Wcześniejsza kolekcja tapet"
+    ]
+  ],
+  "wallpaperSpotlight": {
+    "title": "Pogoda w miniaturze",
+    "date": "2026-12-08",
+    "caption": "Balon, gramofon, kolejka nad przełęczą. Dwanaście motywów Chmurnika, każdy w osobnym kadrze na telefon i na komputer.",
+    "gallery": "https://jakiesluchawki.github.io/chmurnik/premiera/miniatury/",
+    "cover": "assets/okladki/miniatury.webp",
+    "alt": "Miniaturowa kolejka linowa nad górską przełęczą."
+  },
+  "archiveLinks": [
+    [
+      "Kosmiczne Laboratorium · Jeszcze chwilę pod gwiazdami",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/assetySM/jeszcze-chwile/"
     ]
   ]
 }

@@ -1,0 +1,10 @@
+Pianista zagrał drugi dźwięk 113 milisekund po pierwszym. Z nut zagrałbym oba naraz.
+
+Od ponad dwudziestu lat pracuję z dźwiękiem. Przy budowaniu Pracowni harmonii z AI przydało mi się to samo, co w studiu. Mogłem wrócić do nagrania i dokładnie wskazać, w którym miejscu coś mi się nie zgadza.
+
+W takcie 119 utworu „Pianista i ja” czasy wejść były zapisane osobno. Dopiero na pięciolinii dwa dźwięki wylądowały razem. Musiałem wyjaśnić modelowi, że dla muzyka to zupełnie inny gest. Na trzeciej stronie pokazałem oba zapisy.
+
+Dziś nadal sprawdzam takie miejsca przy instrumencie. Pracownia pozwala zwolnić fragment, zapisać go i wrócić do niego. Tam, gdzie mam wątpliwości co do akordu, przy symbolu można zobaczyć znak ≈.
+
+Tu można samemu posłuchać tego taktu.
+https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl

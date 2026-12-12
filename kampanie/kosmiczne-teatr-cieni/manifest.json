@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 2,
+  "project": "Kosmiczne Laboratorium",
+  "id": "kosmiczne-teatr-cieni",
+  "topic": "Jak powiększyć dinozaura?",
+  "web": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+  "version": 1,
+  "status": "Do oceny autora",
+  "asOf": "2026-12-12",
+  "release": "Kosmiczne Laboratorium 1.2.0",
+  "sources": [
+    [
+      "Kosmiczne Laboratorium · historia wersji na iPhone’a i iPada",
+      "https://apps.apple.com/pl/app/kosmiczne-laboratorium/id6808138806"
+    ],
+    [
+      "Obserwatorium",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+    ],
+    [
+      "Teatr cieni",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows"
+    ],
+    [
+      "Wahadła",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#pendulums"
+    ],
+    [
+      "Fale na wodzie",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#ripples"
+    ],
+    [
+      "Doświadczenia",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments"
+    ],
+    [
+      "Magnes",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn"
+    ],
+    [
+      "Rzut",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=2#learn"
+    ],
+    [
+      "Kosmiczny plac zabaw",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab#play"
+    ],
+    [
+      "Voyager 2",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&mission=voyager2#play"
+    ]
+  ],
+  "channels": [
+    "Stories",
+    "Instagram",
+    "Facebook",
+    "LinkedIn",
+    "Threads, X, Bluesky i Mastodon",
+    "Teksty",
+    "Podgląd"
+  ],
+  "credits": "Ilustracje oraz wycinki ekranów pochodzą z Kosmicznego Laboratorium. Głosy w aplikacji ∙ Iza Szela i Piotr Makowski. W tej serii wykorzystano statyczne obrazy, bez nagrań głosu.",
+  "typography": "Nunito · SIL Open Font License",
+  "linkZone": [
+    240,
+    1570,
+    600,
+    112
+  ],
+  "files": [
+    {
+      "file": "stories/01.jpg",
+      "bytes": 413585,
+      "sha256": "aee01a9e2b7f485c4212bbb6e977b050241f2bcbdce26ca67c0a9250e35144a8",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Malowana figurka pomarańczowego dinozaura i lampka z Teatru cieni na tle nocnego nieba. Jak powiększyć dinozaura? Macie pod ręką latarkę i małą figurkę? Postawcie ją między światłem a ścianą. Chcecie, żeby cień sięgał sufitu. W którą stronę przesuniecie figurkę? Najpierw obstawcie.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+      "sticker": "Otwórz Teatr cieni",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 51988,
+      "sha256": "20d7d94466aef4cee33eaef0973d8b092e856b33c3a5d85ef574a60336252552",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/01.jpg",
+      "bytes": 328470,
+      "sha256": "c769994363fd2d39d0b4a68c43f640298d4db8c35ad93dcae5793e6cc899fe26",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Malowana figurka pomarańczowego dinozaura i lampka z Teatru cieni na tle nocnego nieba. Jak powiększyć dinozaura? Macie pod ręką latarkę i małą figurkę? Postawcie ją między światłem a ścianą. Chcecie, żeby cień sięgał sufitu. W którą stronę przesuniecie figurkę? Najpierw obstawcie.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/01.jpg",
+      "bytes": 42326,
+      "sha256": "0d5afe13cb195b0f85b88f87b102c6fe8f106682eb3ba91bb494066ae3f1ce4d",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 572205,
+      "sha256": "c2d6d6746c3caf745b4cf96ef8361e3834c8ad492d9e20e1c1a7b2698b1fb5bd",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Wycinek ekranu Teatru cieni. Dinozaur stoi między lampką a ekranem. Różne położenia można wypróbować w aplikacji. Bliżej lampy. W Kosmicznym Laboratorium możecie to zrobić palcem. Przesuńcie dinozaura w stronę światła. Cień rośnie, chociaż figurka cały czas mieści się w dłoni. A co zostanie, kiedy zgasimy lampę?",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+      "sticker": "Przesuń figurkę",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 62236,
+      "sha256": "d77502bcd5882a8e31a8fc8230c4f8d2ce070784880fd601323e0a22a993b15c",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/02.jpg",
+      "bytes": 436235,
+      "sha256": "744f68d854eeae6828ffec1697a0ccd54a626fefa99573ceccd7d498cac08555",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Wycinek ekranu Teatru cieni. Dinozaur stoi między lampką a ekranem. Różne położenia można wypróbować w aplikacji. Bliżej lampy. W Kosmicznym Laboratorium możecie to zrobić palcem. Przesuńcie dinozaura w stronę światła. Cień rośnie, chociaż figurka cały czas mieści się w dłoni. A co zostanie, kiedy zgasimy lampę?",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/02.jpg",
+      "bytes": 48109,
+      "sha256": "005e140863c5bc67330fc999122dfb1b9c5bda8c3e7e7c1e8ed4e5ed9f3d9109",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 689426,
+      "sha256": "416a10bccd04cfb5a7d460cc99bb533b9a814a332d75fdd935b2545fc2c88cc0",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Pusta, oświetlona scena w ramie z ciemnych zasłon. To malowane tło Teatru cieni. Chwilę bym tu poczekał. Na co dzień pracuję z dźwiękiem. Tutaj zależało mi, żeby po pytaniu była chwila ciszy. Żeby można było usłyszeć, co dziecko samo o tym myśli. I dać mu czas, żeby sprawdziło to po swojemu.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments",
+      "sticker": "Wybierz doświadczenie",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 64926,
+      "sha256": "1e0478c119049e3e72d0586f3252dfdcc5d0831e8a86be295f67e1436897dfc6",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/03.jpg",
+      "bytes": 561077,
+      "sha256": "bd6308737257f4a9c4d8c932c183e30e9c76a235542d3db88bbd8716a7974cd8",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Pusta, oświetlona scena w ramie z ciemnych zasłon. To malowane tło Teatru cieni. Chwilę bym tu poczekał. Na co dzień pracuję z dźwiękiem. Tutaj zależało mi, żeby po pytaniu była chwila ciszy. Żeby można było usłyszeć, co dziecko samo o tym myśli. I dać mu czas, żeby sprawdziło to po swojemu.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/03.jpg",
+      "bytes": 51463,
+      "sha256": "130a15b93fd22446be0c2520fb56395311724630b98557a8ae1b2f366ac570c0",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/04.jpg",
+      "bytes": 454813,
+      "sha256": "dd254805422141482dcc8170b6eecef64a7726828a29e48b61e9c387b46f1438",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 4,
+      "alt": "Żółta kaczka pośród kręgów na wodzie. Na drugim brzegu widać oświetlone okno. Czy kaczka odpłynie? Dotknijcie wody daleko od kaczki. Fala do niej dotrze i co wtedy? W naszym stawie kaczka podskakuje i zostaje na miejscu. Warto jeszcze sprawdzić, co zrobi, kiedy spotkają się dwie fale.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#ripples",
+      "sticker": "Puść falę na wodzie",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/04.jpg",
+      "bytes": 52832,
+      "sha256": "88e4e6d6b6269faa8ae9efe15862206bceb514f7d905a49055eba4c5bd881bff",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/04.jpg",
+      "order": 4,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/04.jpg",
+      "bytes": 337104,
+      "sha256": "483ad44b1050cc8fdc4c252ca6e83e3223286574e74420ad43da36b60c66bd24",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 4,
+      "alt": "Żółta kaczka pośród kręgów na wodzie. Na drugim brzegu widać oświetlone okno. Czy kaczka odpłynie? Dotknijcie wody daleko od kaczki. Fala do niej dotrze i co wtedy? W naszym stawie kaczka podskakuje i zostaje na miejscu. Warto jeszcze sprawdzić, co zrobi, kiedy spotkają się dwie fale.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/04.jpg",
+      "bytes": 40421,
+      "sha256": "d812baf90719a67a7b833ae7347bfb9d2a6f4c97b658b3ecb9cc8efde66ac047",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/04.jpg",
+      "order": 4,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/05.jpg",
+      "bytes": 506101,
+      "sha256": "08ee6233e134426cd06cd68781f5dde811b91a38622c0ddfb7d1ba43f095269b",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 5,
+      "alt": "W pracowni Wahadła nad górami wiszą dwie kulki na nitkach różnej długości. A tu już słyszę rytm. Ustawcie dwie nitki. Jedna ma 25 centymetrów, druga metr. Puśćcie obie kulki razem. Spróbujcie wystukać na stole, kiedy każda wraca. A teraz powtórzcie to na Księżycu.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#pendulums",
+      "sticker": "Puść oba wahadła",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/05.jpg",
+      "bytes": 57519,
+      "sha256": "88ad5e6e5d548efcd7288c8976c0ccaf170481f02a6f90e28f74560f0fe9b420",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/05.jpg",
+      "order": 5,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/05.jpg",
+      "bytes": 396095,
+      "sha256": "8ab48db79085d783e1084881c0c4052d39895308b790a7e897f0ec6573731a72",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 5,
+      "alt": "W pracowni Wahadła nad górami wiszą dwie kulki na nitkach różnej długości. A tu już słyszę rytm. Ustawcie dwie nitki. Jedna ma 25 centymetrów, druga metr. Puśćcie obie kulki razem. Spróbujcie wystukać na stole, kiedy każda wraca. A teraz powtórzcie to na Księżycu.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/05.jpg",
+      "bytes": 45612,
+      "sha256": "c069cf5dbee8a0e3f7d7d02263fa0a7ceee75a22dc6a1167be7fb45109e19611",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/05.jpg",
+      "order": 5,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/06.jpg",
+      "bytes": 455434,
+      "sha256": "9eb518e4d2b97da5d1ef7393e08ace711e278f7d693627344d047a32eedca366",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 6,
+      "alt": "Fragment nowego ekranu z ilustracjami piłki, magnesu, planet i Księżyca nad obserwatorium. Więcej miejsca na ręce. Przy takich zabawach na małym ekranie każdy centymetr się przydaje. Dlatego w każdej z dwunastu pracowni jest teraz więcej miejsca na ruch. A doświadczenie wybieracie prosto z malowanego nieba.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+      "sticker": "Zobacz nowe niebo",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/06.jpg",
+      "bytes": 56840,
+      "sha256": "2bb8a9c4130eebec00ad1ffe0d00103f967de79316f26becc7ac01f37dccde4f",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/06.jpg",
+      "order": 6,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/06.jpg",
+      "bytes": 372470,
+      "sha256": "6012c581b4b6985cff671bbf2e6e0101026253ab91b83d4699b0ccac42a77ac8",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 6,
+      "alt": "Fragment nowego ekranu z ilustracjami piłki, magnesu, planet i Księżyca nad obserwatorium. Więcej miejsca na ręce. Przy takich zabawach na małym ekranie każdy centymetr się przydaje. Dlatego w każdej z dwunastu pracowni jest teraz więcej miejsca na ruch. A doświadczenie wybieracie prosto z malowanego nieba.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/06.jpg",
+      "bytes": 47740,
+      "sha256": "b8fca2ec8072189d1c7f85e6d0e7d4eb2e62b170a72e18e6e6f45ba458e2960b",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/06.jpg",
+      "order": 6,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/07.jpg",
+      "bytes": 417585,
+      "sha256": "f135d7e01b3d1482d040b3d9007937a7d9ffda4ef1ecce1d03656a26dcf25f37",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 7,
+      "alt": "Na ekranie pracowni widać spinacz obok czerwono-niebieskiego magnesu w kształcie podkowy. Co złapie magnes? Spróbujcie przeciągnąć spinacz w stronę magnesu. Potem wybierzcie inny przedmiot. Zanim go ruszycie, każde z Was może obstawić, czy tym razem zdarzy się to samo.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn",
+      "sticker": "Sprawdźcie magnes",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/07.jpg",
+      "bytes": 46723,
+      "sha256": "15ba996811360fc49caf893558baa75e3612e0dc3d903cf29bae95db516b552e",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/07.jpg",
+      "order": 7,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/07.jpg",
+      "bytes": 326342,
+      "sha256": "6a4ae50419512642aff2f44991a1c499b94b6629e8b6aab825ab21f2a5a21e65",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 7,
+      "alt": "Na ekranie pracowni widać spinacz obok czerwono-niebieskiego magnesu w kształcie podkowy. Co złapie magnes? Spróbujcie przeciągnąć spinacz w stronę magnesu. Potem wybierzcie inny przedmiot. Zanim go ruszycie, każde z Was może obstawić, czy tym razem zdarzy się to samo.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/07.jpg",
+      "bytes": 36365,
+      "sha256": "1211a0e674faee1281ed9930a45d9e1e09c83697a51a468f52e4e69b5819c40d",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/07.jpg",
+      "order": 7,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/08.jpg",
+      "bytes": 340101,
+      "sha256": "8f76f39a208d455087b052667174885a3692ebe2db19269f9265ea168524b026",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 8,
+      "alt": "Od czerwonej piłki biegnie złoty przerywany łuk zakończony strzałką. Dokąd poleci piłka? Przed rzutem możecie już zobaczyć, jak zakręci tor piłki. Naciągnijcie procę i jeszcze przez chwilę nie puszczajcie. Co się stanie z linią, jeśli odciągniecie piłkę trochę w bok?",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=2#learn",
+      "sticker": "Wypróbujcie rzut",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/08.jpg",
+      "bytes": 44987,
+      "sha256": "6fdb7a491288d702d6c6bb6f253a4f05cd6c53c7d2ce67a560ad547ee47a3cc3",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/08.jpg",
+      "order": 8,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/08.jpg",
+      "bytes": 255391,
+      "sha256": "854894d3b0da47e35229874edae2576a1910ef8e1546d5b0ce8b03297312c6d6",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 8,
+      "alt": "Od czerwonej piłki biegnie złoty przerywany łuk zakończony strzałką. Dokąd poleci piłka? Przed rzutem możecie już zobaczyć, jak zakręci tor piłki. Naciągnijcie procę i jeszcze przez chwilę nie puszczajcie. Co się stanie z linią, jeśli odciągniecie piłkę trochę w bok?",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/08.jpg",
+      "bytes": 35524,
+      "sha256": "2b6aacb0215287ce59b9dd377df1332eb80751a9fd2e9cd8fb3b640a07747c95",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/08.jpg",
+      "order": 8,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/09.jpg",
+      "bytes": 434011,
+      "sha256": "50edd19ae9ad8fc543410ee41349a9580f912eb57cad7266da65c1e5349b555a",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 9,
+      "alt": "Malowany czerwony samochodzik z antenką i silnikiem rakietowym na tle gwiazd. A samochód w kosmosie? Na kosmicznym placu zabaw możecie sami wybrać, skąd ruszy samochodzik. A jeśli chcecie zobaczyć, jak z przyciągania planet skorzystała prawdziwa sonda, poszukajcie Voyagera 2.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab#play",
+      "sticker": "Ustaw samochodzik",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/09.jpg",
+      "bytes": 49900,
+      "sha256": "1ee4cad5b3b7cdba1a88fc6fa4b0406feb793173c692cadd7765da2dfd4e20a7",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/09.jpg",
+      "order": 9,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/09.jpg",
+      "bytes": 335861,
+      "sha256": "dd4a7754450ac52e30fe70c32f87196257f734a197892d8957cd12d6c91e44c7",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 9,
+      "alt": "Malowany czerwony samochodzik z antenką i silnikiem rakietowym na tle gwiazd. A samochód w kosmosie? Na kosmicznym placu zabaw możecie sami wybrać, skąd ruszy samochodzik. A jeśli chcecie zobaczyć, jak z przyciągania planet skorzystała prawdziwa sonda, poszukajcie Voyagera 2.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/09.jpg",
+      "bytes": 39162,
+      "sha256": "01beb7bc458514c357a3d9cfb83c5127d677a50bbb0ed42fbff2ca7604641c41",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/09.jpg",
+      "order": 9,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/10.jpg",
+      "bytes": 295778,
+      "sha256": "e7db603be34f7dd322cc5ec4ed4bddf0b6a106b8c44cf7cbbe7df056e2422aaa",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 10,
+      "alt": "Pod rozgwieżdżonym niebem świeci okno obserwatorium na skraju lasu. Nad górami ostatnia łuna dnia. Od czego zaczniecie? W Kosmicznym Laboratorium można polecieć do Saturna. A ja na początek zostawiłbym Wam tę małą figurkę i latarkę. Ciekaw jestem, jak wielki cień uda się Wam zrobić na własnej ścianie.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+      "sticker": "Wróć do Teatru cieni",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/10.jpg",
+      "bytes": 37011,
+      "sha256": "b3f2c0cd19729503b13916eb2cf11bd02205f9c5baf9a85c11724beb0bdbcdd5",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/10.jpg",
+      "order": 10,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/10.jpg",
+      "bytes": 277677,
+      "sha256": "8e1469f8102c1db7cd534cc514e3c99e5b4c0bb7d0dc1a962105348f5402c3a7",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 10,
+      "alt": "Pod rozgwieżdżonym niebem świeci okno obserwatorium na skraju lasu. Nad górami ostatnia łuna dnia. Od czego zaczniecie? W Kosmicznym Laboratorium można polecieć do Saturna. A ja na początek zostawiłbym Wam tę małą figurkę i latarkę. Ciekaw jestem, jak wielki cień uda się Wam zrobić na własnej ścianie.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/10.jpg",
+      "bytes": 34522,
+      "sha256": "f3473955ab36b60330c36b0000845f02eb5b1017902050a428481bdff929994e",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/10.jpg",
+      "order": 10,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "facebook/okladka.jpg",
+      "bytes": 147922,
+      "sha256": "77c7711893db3b87278d661925a65ecc85a83aefce3f91e7f7f642f7e9977af5",
+      "channel": "Facebook",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "Jak powiększyć dinozaura? Malowana figurka pomarańczowego dinozaura i lampka z Teatru cieni na tle nocnego nieba.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "previews/facebook/okladka.jpg",
+      "bytes": 26381,
+      "sha256": "e7f96c4448405124a9b62d3b32e9e9b571ee4868b159d5dc838b5930b5319ba2",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "facebook/okladka.jpg",
+      "width": 700,
+      "height": 368
+    },
+    {
+      "file": "uniwersalne/kwadrat.jpg",
+      "bytes": 227179,
+      "sha256": "139532d6ceae613934dff184e8b8aaccdfb6fca7484f5dd12021aff8bcd919d1",
+      "channel": "Threads, X, Bluesky i Mastodon",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "Jak powiększyć dinozaura? Malowana figurka pomarańczowego dinozaura i lampka z Teatru cieni na tle nocnego nieba.",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "previews/uniwersalne/kwadrat.jpg",
+      "bytes": 28689,
+      "sha256": "7bb7853447ba416bed4bc5aba8a805ea6e36bfab4b4f26d4cfff6bb5583f9290",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "uniwersalne/kwadrat.jpg",
+      "width": 460,
+      "height": 460
+    },
+    {
+      "file": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "bytes": 4559060,
+      "sha256": "4c1e43bc4230c458932d09581e5ac5ac2fe9d5f2b87215d97fce20f239517b67",
+      "channel": "LinkedIn",
+      "pages": 10,
+      "type": "Dokument z linkami",
+      "alt": "Na początek wystarczą lampka, figurka i kawałek ściany. Potem przyda się jeszcze kaczka."
+    },
+    {
+      "file": "previews/linkedin/01.jpg",
+      "bytes": 37897,
+      "sha256": "afebc4f0920e81c4676925330433b1a5559bccbbf589e8090acf76ca1c8db6b1",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 1,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/02.jpg",
+      "bytes": 42323,
+      "sha256": "5dad050a197c8b5eeed61005fdc10474e1924d2bb6f5c0ce59d6336bc828efe3",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 2,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/03.jpg",
+      "bytes": 46155,
+      "sha256": "a728079487bc73fd935335c829b1dd4615ececebb6ac40237f27af4d43447701",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 3,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/04.jpg",
+      "bytes": 35818,
+      "sha256": "8bea860f64fd4cc10d60b06616858ee97266fda713675abda8910626c5bde045",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 4,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/05.jpg",
+      "bytes": 40049,
+      "sha256": "f9682acba2c97ef39fdb5f3c16116cd89aca9928932d3a5584c764151a03d24d",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 5,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/06.jpg",
+      "bytes": 42401,
+      "sha256": "6d185ee152b3edbb976296eea1ee478fce564187e0d9ea0af375f1fdaeaeaf7f",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 6,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/07.jpg",
+      "bytes": 32345,
+      "sha256": "a729878e5071414df3357e71ea2a17eab150521ca9812f1b82976659e02004fd",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 7,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/08.jpg",
+      "bytes": 31779,
+      "sha256": "4ea8caf70febade7274221d7c7ad0e4a2ae660e8e87a25268388d786080e8d6b",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 8,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/09.jpg",
+      "bytes": 35088,
+      "sha256": "88332d96a50e70c181e715acecc7f0ebebb0400aacdb555978ff7c746bfda9f2",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 9,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/10.jpg",
+      "bytes": 30779,
+      "sha256": "0b26657f7ca43ad3cf90fac240cf7523ff0b1a3509e30a2d909995f203617755",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/kosmiczne-teatr-cieni.pdf",
+      "page": 10,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 8502,
+      "sha256": "f44d388582fbb40d69449d011f04c411b4efde6dff19b8523a4381a647dd2f49",
+      "type": "Opisy dostępności"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 4700,
+      "sha256": "7369bece74fec70c41e68dfa3508bbc3a630ce30cc877251e15f2460c7df3fc6",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/instagram.txt",
+      "bytes": 686,
+      "sha256": "e5dcd2af9026b89bfdde2a3cc892298f6452cf256d1e35d5e491f286c431a7b0",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/facebook.txt",
+      "bytes": 709,
+      "sha256": "28bc262cecb0ccc72521c60f225657f7158d4ad78ad97bd08cb70e82a204ba22",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/linkedin.txt",
+      "bytes": 936,
+      "sha256": "859a2528de6f117df4bc67d4d0fc5dabff28fcd987a06e8cde9cd3784ae50c37",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/threads.txt",
+      "bytes": 350,
+      "sha256": "556bfef9406eabc7e37f2e31430f212405bfc3736116ad1e69b2ba50d14475a8",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/bluesky.txt",
+      "bytes": 274,
+      "sha256": "a14df057f2e94924995c6a43e0c323196ae6856ce03c7a7cdf6b2d3009b46e0f",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/mastodon.txt",
+      "bytes": 424,
+      "sha256": "ac2c7c407f2622f0b6fb34124bf1dc251226eeda1fe5bad8afa0d12cb71e66a5",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/x.txt",
+      "bytes": 238,
+      "sha256": "496b8dd78f2371a26f238eb3071205b3f41fc596f7235b11c5ce50f0020b2179",
+      "type": "Tekst"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 1137,
+      "sha256": "f1fb7d7be25e16506923703890501ac87bfe6c525064328968e2a0e0ec1483c0",
+      "type": "Tekst"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 1360,
+      "sha256": "a76ca5cb49b874f2c4627d77cca65af557a48ed3e28484b258fbbb0689d37a25",
+      "type": "Tekst"
+    },
+    {
+      "file": "paczki/kosmiczne-teatr-cieni-calosc.zip",
+      "bytes": 13162970,
+      "sha256": "3bf0daf499e2ccd67f1a3a825910c78179dc3cef29c906c1aa1bf4cdc3cdb081",
+      "type": "Archiwum ZIP",
+      "channel": "Cała kampania",
+      "included": [
+        "stories/01.jpg",
+        "instagram/01.jpg",
+        "stories/02.jpg",
+        "instagram/02.jpg",
+        "stories/03.jpg",
+        "instagram/03.jpg",
+        "stories/04.jpg",
+        "instagram/04.jpg",
+        "stories/05.jpg",
+        "instagram/05.jpg",
+        "stories/06.jpg",
+        "instagram/06.jpg",
+        "stories/07.jpg",
+        "instagram/07.jpg",
+        "stories/08.jpg",
+        "instagram/08.jpg",
+        "stories/09.jpg",
+        "instagram/09.jpg",
+        "stories/10.jpg",
+        "instagram/10.jpg",
+        "facebook/okladka.jpg",
+        "uniwersalne/kwadrat.jpg",
+        "linkedin/kosmiczne-teatr-cieni.pdf",
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/kosmiczne-teatr-cieni-stories.zip",
+      "bytes": 4592290,
+      "sha256": "7ab473aad0b19ec0ce274ac2c06f31a9034c5c2ac5f35c29cd5b1ae2c37edd76",
+      "type": "Archiwum ZIP",
+      "channel": "Stories",
+      "included": [
+        "stories/01.jpg",
+        "stories/02.jpg",
+        "stories/03.jpg",
+        "stories/04.jpg",
+        "stories/05.jpg",
+        "stories/06.jpg",
+        "stories/07.jpg",
+        "stories/08.jpg",
+        "stories/09.jpg",
+        "stories/10.jpg",
+        "teksty/stories-linki.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/kosmiczne-teatr-cieni-instagram.zip",
+      "bytes": 3635011,
+      "sha256": "5bfbe19c514aa8596a5f2b14f4ebd411b6b1fc0626fd40c74a2788f474d88802",
+      "type": "Archiwum ZIP",
+      "channel": "Instagram",
+      "included": [
+        "instagram/01.jpg",
+        "instagram/02.jpg",
+        "instagram/03.jpg",
+        "instagram/04.jpg",
+        "instagram/05.jpg",
+        "instagram/06.jpg",
+        "instagram/07.jpg",
+        "instagram/08.jpg",
+        "instagram/09.jpg",
+        "instagram/10.jpg",
+        "teksty/instagram.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/kosmiczne-teatr-cieni-facebook.zip",
+      "bytes": 151860,
+      "sha256": "f1005068012d0012a3baf38313bb882b280f83634b09c45511baf9496f54a42b",
+      "type": "Archiwum ZIP",
+      "channel": "Facebook",
+      "included": [
+        "facebook/okladka.jpg",
+        "teksty/facebook.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/kosmiczne-teatr-cieni-linkedin.zip",
+      "bytes": 4566992,
+      "sha256": "364d7b6cd458dae1846b371c99972dd3f2b3590cbfdec8a446551b1371214fef",
+      "type": "Archiwum ZIP",
+      "channel": "LinkedIn",
+      "included": [
+        "linkedin/kosmiczne-teatr-cieni.pdf",
+        "teksty/linkedin.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/kosmiczne-teatr-cieni-skrot.zip",
+      "bytes": 232027,
+      "sha256": "fdda7dd8c8f0ac887034e16f90ae85fc1c267db4fc363094a17dc415cd60d348",
+      "type": "Archiwum ZIP",
+      "channel": "Krótkie wpisy",
+      "included": [
+        "uniwersalne/kwadrat.jpg",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/kosmiczne-teatr-cieni-teksty.zip",
+      "bytes": 20546,
+      "sha256": "a0b78ab58362ffe1b492f28486a9659c7ae83a411b7e32bd24abfe0b4008f012",
+      "type": "Archiwum ZIP",
+      "channel": "Teksty i linki",
+      "included": [
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    }
+  ]
+}

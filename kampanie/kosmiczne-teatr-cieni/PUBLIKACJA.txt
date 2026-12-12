@@ -1,0 +1,17 @@
+Kosmiczne Laboratorium   /   Jak powiększyć dinozaura?
+Do oceny autora · wersja robocza 1 · 2026-12-12
+
+Wybierz kanał
+
+Stories   /   10 plików JPG w pionie, 1080 × 1920
+Dodaj naklejkę Link na Instagramie, na środku pod tekstem. Przeznaczone miejsce ma szerokość 600 i wysokość 112 pikseli, od x = 240 i y = 1570. Adresy i krótkie podpisy do kolejnych plansz są w pliku teksty/stories-linki.txt. Sam obraz jest statyczny.
+
+Instagram   /   10 plansz 1080 × 1350 w kolejności 01–10. Opis jest w pliku teksty/instagram.txt.
+Facebook   /   okładka 1200 × 630 i osobny wpis.
+LinkedIn   /   10 stron PDF i tekst posta. Klikalność odsyłaczy w PDF zależy od sposobu wyświetlania.
+Threads, X, Mastodon i Bluesky   /   cztery krótkie teksty oraz wspólny kwadrat 1080 × 1080.
+
+Do plansz dołączono opisy dostępności. Archiwum kanału obejmuje wyłącznie jego część materiału.
+Najpierw pokaż pierwszą planszę, a dopiero po odpowiedzi drugą. Jeśli macie pod ręką latarkę i figurkę, tę próbę można od razu powtórzyć na ścianie.
+
+Decyzje i uwagi z podglądu nie trafiają do materiałów na sociale.

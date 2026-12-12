@@ -1,0 +1,921 @@
+{
+  "schemaVersion": 2,
+  "project": "Pracownia harmonii",
+  "id": "harmonia-dwie-nuty",
+  "topic": "Co on tam zagrał?",
+  "web": "https://harmony.mahboob.pl/?lang=pl",
+  "version": 1,
+  "status": "Do oceny autora",
+  "asOf": "2026-12-12",
+  "release": "Wersja internetowa z 12 grudnia 2026",
+  "sources": [
+    [
+      "Pracownia harmonii · aktualna strona",
+      "https://harmony.mahboob.pl/?lang=pl"
+    ],
+    [
+      "Pianista i ja · takty 118–119",
+      "https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl"
+    ],
+    [
+      "Sleigh Ride · pierwsze dwa takty",
+      "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl"
+    ],
+    [
+      "Tribute · takty 17–20",
+      "https://harmony.mahboob.pl/tribute?petla=17-20&tempo=75&zrodlo=original&papier=wiersz&lang=pl"
+    ],
+    [
+      "Przewodnik · C7sus4",
+      "https://harmony.mahboob.pl/cwiczenia?akord=C7sus4&tryb=sklad&lang=pl#akordy"
+    ],
+    [
+      "Zbuduj akord · C7sus4",
+      "https://harmony.mahboob.pl/cwiczenia?cwicz=C7sus4&tryb=sklad&lang=pl#akordy"
+    ],
+    [
+      "Porównanie · Emily Bear",
+      "https://harmony.mahboob.pl/eksperyment?utwor=emily-bear&czas=49.873&odczyt=sluch&lang=pl"
+    ]
+  ],
+  "channels": [
+    "Stories",
+    "Instagram",
+    "Facebook",
+    "LinkedIn",
+    "Threads, X, Bluesky i Mastodon",
+    "Teksty",
+    "Podgląd"
+  ],
+  "credits": "Ilustracje i znak z Pracowni harmonii. Wycinki autorskiego porównania dawnego i poprawionego zapisu oraz bieżących ekranów. W podglądzie nut opisujemy transkrypcję. Nagrania pozostają u źródła. W paczce nie ma plików dźwiękowych.",
+  "typography": "Instrument Serif i Instrument Sans · SIL Open Font License",
+  "linkZone": [
+    240,
+    1570,
+    600,
+    112
+  ],
+  "files": [
+    {
+      "file": "stories/01.jpg",
+      "bytes": 545208,
+      "sha256": "7efb586635c3e57830b49a7fcbb8957223f03d8c0980932a9d4769ed51afdb64",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Pianista pochylony nad klawiaturą. Za nim perkusista i kontrabasista na tle pomarańczowego słońca. Co on tam zagrał? Czasem siadam do pianina, żeby powtórzyć dwie sekundy, które mnie zachwyciły. Tak dobrze mi się gra, że po drodze gubię tę jedną nutę, dla której w ogóle usiadłem.",
+      "storyLink": "https://harmony.mahboob.pl/?lang=pl",
+      "sticker": "Otwórz Pracownię",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 56885,
+      "sha256": "dfb7c37259947489f9b2299aaa51a62a7e8b2297db7ba8cb89206790d6f662e5",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/01.jpg",
+      "bytes": 493566,
+      "sha256": "8b677cc9f7199236b65bf880a667cf8130bfd757fe9badabfa732e1def834750",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Pianista pochylony nad klawiaturą. Za nim perkusista i kontrabasista na tle pomarańczowego słońca. Co on tam zagrał? Czasem siadam do pianina, żeby powtórzyć dwie sekundy, które mnie zachwyciły. Tak dobrze mi się gra, że po drodze gubię tę jedną nutę, dla której w ogóle usiadłem.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/01.jpg",
+      "bytes": 51998,
+      "sha256": "0dd09f7849509fcaa05755a3f4e284dff420285cc8534917e043629628ff138c",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 408274,
+      "sha256": "5b51204b5a7c183a91c5202c38b69c177871bbf27caecc30073fc6bb06752510",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Szpulowy magnetofon, słuchawki i otwarty zeszyt z odręcznymi nutami. Posłuchaj tego miejsca. „Pianista i ja”, takt 119. Słyszę dwa dźwięki. Jeden tuż po drugim. Tymczasem gdybym zagrał to, co miałem w pierwszej wersji nut, nacisnąłbym oba klawisze naraz.",
+      "storyLink": "https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl",
+      "sticker": "Posłuchaj taktu 119",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 51542,
+      "sha256": "98cf84f9d6f126f613c3942036824ccb99fb3d4a311d83001e160fded1123567",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/02.jpg",
+      "bytes": 341450,
+      "sha256": "b5b1a981f40abc95de2f927d913f16682b12907856b48b0ed347754603366960",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Szpulowy magnetofon, słuchawki i otwarty zeszyt z odręcznymi nutami. Posłuchaj tego miejsca. „Pianista i ja”, takt 119. Słyszę dwa dźwięki. Jeden tuż po drugim. Tymczasem gdybym zagrał to, co miałem w pierwszej wersji nut, nacisnąłbym oba klawisze naraz.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/02.jpg",
+      "bytes": 45674,
+      "sha256": "300c66637d047b38cfdd5002aa57f6a7903b7d4473d1b0c5b2738ba34e73a576",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 248688,
+      "sha256": "1846805c5335409747865a8fd6fa6433eb2d5dd83863ecb4051fbe31302aab50",
+      "channel": "Stories",
+      "type": "Porównanie zapisu",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Porównanie taktu 119. W pierwszej wersji dwie nuty stoją razem, w poprawionej jedna po drugiej. Oznaczenia wskazują tę samą parę dźwięków. 113 milisekund. O tyle później pianista naciska drugi klawisz. Dla mojego ucha kolejność była oczywista. Dopiero kiedy wyjaśniłem to modelowi, udało się te dwa dźwięki dobrze zapisać.",
+      "storyLink": "https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl",
+      "sticker": "Porównaj z nagraniem",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 40633,
+      "sha256": "6173d436b049c2054cf1dcc6e91181a5ef6e309dbc8e082ed8f882f52fc2acb6",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/03.jpg",
+      "bytes": 247798,
+      "sha256": "ae8c627b538ea613392ec3880c209a8b4eff7ea348bc1bfd80aef440b31dedfd",
+      "channel": "Instagram",
+      "type": "Porównanie zapisu",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Porównanie taktu 119. W pierwszej wersji dwie nuty stoją razem, w poprawionej jedna po drugiej. Oznaczenia wskazują tę samą parę dźwięków. 113 milisekund. O tyle później pianista naciska drugi klawisz. Dla mojego ucha kolejność była oczywista. Dopiero kiedy wyjaśniłem to modelowi, udało się te dwa dźwięki dobrze zapisać.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/03.jpg",
+      "bytes": 41839,
+      "sha256": "60aac61e0079a92db2e26da53588e5bf90fb90e3ca728eb6cda63eb29c53b6fb",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/04.jpg",
+      "bytes": 516029,
+      "sha256": "7338e71054d9f957d6bc1d5af5414aa1ba4546700dc7e40da8444f889a4e9090",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 4,
+      "alt": "Pianista widziany od tyłu przy otwartym granatowym fortepianie na tle żółtego koła. Po co mi to wszystko? Kiedy słucham świetnego pianisty, czasem chcę dokładnie skopiować taki przebieg. Palec po palcu. Potem próbuję go w innej tonacji. Za którymś razem zaczynam grać po swojemu.",
+      "storyLink": "https://harmony.mahboob.pl/?lang=pl",
+      "sticker": "Znajdź utwór",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/04.jpg",
+      "bytes": 53445,
+      "sha256": "6b48ae54cceca027af7d46e28d9a8c7e5a08e7454e1ca188f4f96a2c640da545",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/04.jpg",
+      "order": 4,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/04.jpg",
+      "bytes": 402101,
+      "sha256": "824fb60772a84bb2203e860b4796eb4ffc7818ec82ee5cbef8f4a83fa36c9b40",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 4,
+      "alt": "Pianista widziany od tyłu przy otwartym granatowym fortepianie na tle żółtego koła. Po co mi to wszystko? Kiedy słucham świetnego pianisty, czasem chcę dokładnie skopiować taki przebieg. Palec po palcu. Potem próbuję go w innej tonacji. Za którymś razem zaczynam grać po swojemu.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/04.jpg",
+      "bytes": 43837,
+      "sha256": "427ea89cdec7c2d2f92904aa0ac8c6d396430a7f2711078ff6bdf57e0aa378a2",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/04.jpg",
+      "order": 4,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/05.jpg",
+      "bytes": 223052,
+      "sha256": "d56e9cd6ceef602f3204e7c1f079617e62ddc353bba1ccac78b2f073b97f92bd",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 5,
+      "alt": "Fragment ekranu „Sleigh Ride”. Nad pierwszymi taktami fortepianu widnieje akord E i kolejna, przybliżona propozycja akordu. A co za chwilę? Nad nutami mam teraz dwa akordy. Jeden właśnie brzmi, a do drugiego już mogę ustawić rękę. Cienka kreska pokazuje mi, gdzie jestem, nawet gdy w jednym takcie dzieje się sporo.",
+      "storyLink": "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+      "sticker": "Zobacz początek utworu",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/05.jpg",
+      "bytes": 39054,
+      "sha256": "f94a1df07c6c5c31998b744436c1831a11ca5a924c1ecaa942281e9e826491ae",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/05.jpg",
+      "order": 5,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/05.jpg",
+      "bytes": 223292,
+      "sha256": "1301078c2a2769350539ae56d947848b68ba96e9ba040e6c296a56281c4e269a",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 5,
+      "alt": "Fragment ekranu „Sleigh Ride”. Nad pierwszymi taktami fortepianu widnieje akord E i kolejna, przybliżona propozycja akordu. A co za chwilę? Nad nutami mam teraz dwa akordy. Jeden właśnie brzmi, a do drugiego już mogę ustawić rękę. Cienka kreska pokazuje mi, gdzie jestem, nawet gdy w jednym takcie dzieje się sporo.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/05.jpg",
+      "bytes": 40590,
+      "sha256": "e86c00489cc5018c620dce2ad0841766e62aebc1dd20d28489b44c7965edc589",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/05.jpg",
+      "order": 5,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/06.jpg",
+      "bytes": 567499,
+      "sha256": "c7c513a52132492ba2fa71081ae60cbeee24a31c06299f0e9c3f89d763d17f6a",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 6,
+      "alt": "Dłonie pianisty na biało-granatowych klawiszach, namalowane czerwienią i żółcią. Zacznij od dwóch taktów. Włącz początek „Sleigh Ride”. Ustawiłem pół tempa i powtórkę. Na komputerze wciśnij K, potem T i 5. Usłyszysz dwa sąsiednie dźwięki z pierwszego taktu. Spróbuj trafić razem z pianistą.",
+      "storyLink": "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+      "sticker": "Zagraj w pół tempa",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/06.jpg",
+      "bytes": 74236,
+      "sha256": "0d08891500f01e26b9a558fe8ca1e2a4b729c69585bb089d32cd1418283dba08",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/06.jpg",
+      "order": 6,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/06.jpg",
+      "bytes": 451947,
+      "sha256": "ef0597587d2b0c8fe13fdd3454b95415da03853d84ca11086b9351a097981b80",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 6,
+      "alt": "Dłonie pianisty na biało-granatowych klawiszach, namalowane czerwienią i żółcią. Zacznij od dwóch taktów. Włącz początek „Sleigh Ride”. Ustawiłem pół tempa i powtórkę. Na komputerze wciśnij K, potem T i 5. Usłyszysz dwa sąsiednie dźwięki z pierwszego taktu. Spróbuj trafić razem z pianistą.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/06.jpg",
+      "bytes": 60360,
+      "sha256": "4189ab6436cd92631d06dc6c4056b9fa7039701c7328289a2c7b31ee189b74e1",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/06.jpg",
+      "order": 6,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/07.jpg",
+      "bytes": 288440,
+      "sha256": "63b3eb495836f6cfaa16b73c21db382425c194732fa31dcb0f0e0e106e5b3de0",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 7,
+      "alt": "Fragment wyciągu fortepianowego „Tribute”. Widać takt 17 i kolejne takty, a pod spodem klawiaturę. Temat wchodzi pod koniec. W „Tribute” cofam się do taktu 17. Fraza zaczyna się pod sam koniec, więc chcę usłyszeć też to, co ją poprzedza. Zapisuję sobie pętlę i następnym razem od razu tam wracam.",
+      "storyLink": "https://harmony.mahboob.pl/tribute?petla=17-20&tempo=75&zrodlo=original&papier=wiersz&lang=pl",
+      "sticker": "Włącz takty 17–20",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/07.jpg",
+      "bytes": 49214,
+      "sha256": "61528937fb54d0dafb48a89414d23c2387cd45cdf78216bd4a4cb657d2b3aebb",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/07.jpg",
+      "order": 7,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/07.jpg",
+      "bytes": 258433,
+      "sha256": "9039dfe82857f3e7d70e7089d5a6b9b72c4e1231f32d1ac3fa764a75f2788b52",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 7,
+      "alt": "Fragment wyciągu fortepianowego „Tribute”. Widać takt 17 i kolejne takty, a pod spodem klawiaturę. Temat wchodzi pod koniec. W „Tribute” cofam się do taktu 17. Fraza zaczyna się pod sam koniec, więc chcę usłyszeć też to, co ją poprzedza. Zapisuję sobie pętlę i następnym razem od razu tam wracam.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/07.jpg",
+      "bytes": 42632,
+      "sha256": "178a8b91e553f0a6628f51c09fb6d255a0648aec4a2a65f3f448371fa6fa7b4c",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/07.jpg",
+      "order": 7,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/08.jpg",
+      "bytes": 223488,
+      "sha256": "248c20fb855eaeda10d2687f06969a5e0f879b515c40b5181a824b7a359048ea",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 8,
+      "alt": "Na ekranie ćwiczenia z symbolem C7sus4 zaznaczone są klawisze zagrane w C7. E wyróżniono na czerwono. Co tu robi to „sus”? Mam zagrać C7sus4. Celowo gram zwykłe C7. Chciałem, żeby Pracownia w takim momencie pokazała mi, które palce mogą zostać na miejscu. W tym przykładzie wystarczy ruszyć jednym.",
+      "storyLink": "https://harmony.mahboob.pl/cwiczenia?cwicz=C7sus4&tryb=sklad&lang=pl#akordy",
+      "sticker": "Spróbuj z C7sus4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/08.jpg",
+      "bytes": 36854,
+      "sha256": "11f086cceb1a94c7017d6c67ae38470ff962b760981a75c45e1edcc8291d82ea",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/08.jpg",
+      "order": 8,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/08.jpg",
+      "bytes": 221657,
+      "sha256": "af96db3d059582bd7863011b81fc636f89bef4f44fd444a22fb824e5f5637706",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 8,
+      "alt": "Na ekranie ćwiczenia z symbolem C7sus4 zaznaczone są klawisze zagrane w C7. E wyróżniono na czerwono. Co tu robi to „sus”? Mam zagrać C7sus4. Celowo gram zwykłe C7. Chciałem, żeby Pracownia w takim momencie pokazała mi, które palce mogą zostać na miejscu. W tym przykładzie wystarczy ruszyć jednym.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/08.jpg",
+      "bytes": 39167,
+      "sha256": "c3260b3a23b389161c120772e66a060eb39bc6ad7d99179568e261b525f67538",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/08.jpg",
+      "order": 8,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/09.jpg",
+      "bytes": 259495,
+      "sha256": "2b00027f3c2764a759eb4f34e06ed156308d2874250af12d39bed70f7e61af2b",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 9,
+      "alt": "Zbliżenie klawiatury ćwiczenia. Trzy wspólne dźwięki są zielone. Obok czerwonego E widać niebieskie F. Przesuń E na F. Resztę zostaw. W tym akordzie miejsce tercji zajmuje kwarta. Zagraj raz z E, raz z F i wróć na E. Łatwiej mi pokazać, co zmienia ten jeden półton, kiedy mogę go zagrać.",
+      "storyLink": "https://harmony.mahboob.pl/cwiczenia?akord=C7sus4&tryb=sklad&lang=pl#akordy",
+      "sticker": "Porównaj oba brzmienia",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/09.jpg",
+      "bytes": 41523,
+      "sha256": "9e033042a4b6d95c9ea2e12df1968bd6e83b7d5269a398053c9932905baf715d",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/09.jpg",
+      "order": 9,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/09.jpg",
+      "bytes": 258197,
+      "sha256": "c2a37309a24d0819620f823115e3dc855cce447963f5c09789738c736b4a89b3",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 9,
+      "alt": "Zbliżenie klawiatury ćwiczenia. Trzy wspólne dźwięki są zielone. Obok czerwonego E widać niebieskie F. Przesuń E na F. Resztę zostaw. W tym akordzie miejsce tercji zajmuje kwarta. Zagraj raz z E, raz z F i wróć na E. Łatwiej mi pokazać, co zmienia ten jeden półton, kiedy mogę go zagrać.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/09.jpg",
+      "bytes": 42897,
+      "sha256": "7b674f41224045d71bb40d1a55913d3040c729ddb6f06f072af173b9a850efd9",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/09.jpg",
+      "order": 9,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/10.jpg",
+      "bytes": 329213,
+      "sha256": "9113fa4c192221104d9058eac7c03b125ef61dbbf3fd9a03669de921b8be96a5",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 10,
+      "alt": "Znak Pracowni harmonii. Klawiatura przechodzi w granatową falę, za fortepianem zachodzi słońce. Mam w głowie szufladki. Do jednej trafia ten przebieg. Do innej brzmienie akordu. Dla mnie improwizacja zaczyna się wtedy, kiedy słyszę, co grają inni, i już wiem, po co z tych szufladek sięgnąć.",
+      "storyLink": "https://harmony.mahboob.pl/?lang=pl",
+      "sticker": "Znajdź swoją frazę",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/10.jpg",
+      "bytes": 44669,
+      "sha256": "d8e8b76c77077db2d66d4f23a9315b193069c38d606de83dc257414820521628",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/10.jpg",
+      "order": 10,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/10.jpg",
+      "bytes": 288119,
+      "sha256": "206007be0b8339c63b12e43c648bfbc5ec3f685a0b858a1cd1d745cf5cf8953a",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 10,
+      "alt": "Znak Pracowni harmonii. Klawiatura przechodzi w granatową falę, za fortepianem zachodzi słońce. Mam w głowie szufladki. Do jednej trafia ten przebieg. Do innej brzmienie akordu. Dla mnie improwizacja zaczyna się wtedy, kiedy słyszę, co grają inni, i już wiem, po co z tych szufladek sięgnąć.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/10.jpg",
+      "bytes": 41442,
+      "sha256": "30466dca5ad58f9b1af27d1d8c66b276ad51611ec97bdb613ed945e5be14d156",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/10.jpg",
+      "order": 10,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "facebook/okladka.jpg",
+      "bytes": 224140,
+      "sha256": "09e0a07a6182ac720fab6240753f206ce749dad2cb714c6610c1ab037420634d",
+      "channel": "Facebook",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "Co on tam zagrał? Pianista przy fortepianie na tle czerwonego słońca.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "previews/facebook/okladka.jpg",
+      "bytes": 37601,
+      "sha256": "144fd8625523f1c312a34a269c0965185bb154fdcb7bec36cf18f9a36315a0bf",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "facebook/okladka.jpg",
+      "width": 700,
+      "height": 368
+    },
+    {
+      "file": "uniwersalne/kwadrat.jpg",
+      "bytes": 373739,
+      "sha256": "d2d327df5ba8bbfa8e24ab52551e31b8b55ad9060503a8c5e2fc53fb319f5f96",
+      "channel": "Threads, X, Bluesky i Mastodon",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "Co on tam zagrał? Pianista przy fortepianie na tle czerwonego słońca.",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "previews/uniwersalne/kwadrat.jpg",
+      "bytes": 36253,
+      "sha256": "e1d34df61cc00e339b8f3c0e61ca89092c4649aafe4f1968541e03ee188e7f41",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "uniwersalne/kwadrat.jpg",
+      "width": 460,
+      "height": 460
+    },
+    {
+      "file": "linkedin/harmonia-dwie-nuty.pdf",
+      "bytes": 3966092,
+      "sha256": "6935b0b7650dab27c19c3e617907491ad92141c4096cb04cad42aa90454d3783",
+      "channel": "LinkedIn",
+      "pages": 10,
+      "type": "Dokument z linkami",
+      "alt": "Na nagraniu drugi dźwięk wchodzi 113 milisekund po pierwszym. Z nut zagrałbym je razem."
+    },
+    {
+      "file": "previews/linkedin/01.jpg",
+      "bytes": 46378,
+      "sha256": "a0ea4dd6e3903eafb3dc1d9123bf4f04308bf52e3dd5711f997fcb5bec70425d",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 1,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/02.jpg",
+      "bytes": 41317,
+      "sha256": "68ca1111e0774aa70f11f8eb1b6357e2e13f7415e0489d5c76f1ca09b2ec98cb",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 2,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/03.jpg",
+      "bytes": 38030,
+      "sha256": "d23417cbfcecd9e858f36198a538e9b8825f6ab86f4ff391b6f6a5c01f19cc7d",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 3,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/04.jpg",
+      "bytes": 38604,
+      "sha256": "b16812336cffa98da652bb0e63ac5573a1670c835eaadd608c33c11236a9dbf2",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 4,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/05.jpg",
+      "bytes": 37140,
+      "sha256": "d2a9b6e195b9b778a78ef02b7a436a1568022ed4d43e4ba6177e0434288415b7",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 5,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/06.jpg",
+      "bytes": 54499,
+      "sha256": "11be5c6dbd27697ae7e723f5dcbd8171ad8e75bbf8f4b4255e7ab8ddd8c1ca4b",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 6,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/07.jpg",
+      "bytes": 38786,
+      "sha256": "3a459985bf8cc167ed720b72bd2debe065f1cb3f5e3c94fa1f641b405366b058",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 7,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/08.jpg",
+      "bytes": 35431,
+      "sha256": "354f838e8fa54015999dfb7b74e07d3460f2b7bb6407eaca25a9e50bf37ed005",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 8,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/09.jpg",
+      "bytes": 38671,
+      "sha256": "2f68ffc38d3228cdf351920d2134542725d6c598384a899e484e810d3aad5090",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 9,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/10.jpg",
+      "bytes": 37948,
+      "sha256": "93e7db260538ebd1237a935a70ce856e14e89201762e7551325f9bb90dcc3610",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/harmonia-dwie-nuty.pdf",
+      "page": 10,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 8516,
+      "sha256": "59dfbd184bc494bf7bc9f221bd2de65b20157aeaa5e0ee152af07f07a21ac1ea",
+      "type": "Opisy dostępności"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 4733,
+      "sha256": "3168f2ba442aa9ae775b11df81c5044888209142a432d76db036b603988699e3",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/instagram.txt",
+      "bytes": 928,
+      "sha256": "b8d59f26ad56cc57845497c6d6bbab2fc7f8693eb200bb1855875f7ef1a46cc2",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/facebook.txt",
+      "bytes": 821,
+      "sha256": "5ee15a140e857cd8869d61fdeeff0cfcacbaf25cb7d29dc7d4c33f8b5be8d1ee",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/linkedin.txt",
+      "bytes": 913,
+      "sha256": "7746445e5354ab208b1c6b6661b57aabdee9312c40b12fc9b1b72f34533f3131",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/threads.txt",
+      "bytes": 397,
+      "sha256": "89a415b1739d2e0b8ed048c6d47b1296f5414c8f86a78e82d20d1d3ac512d947",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/bluesky.txt",
+      "bytes": 290,
+      "sha256": "b0439dd63aee727494a3e3a815a27a725919c00b442f9cba917d7f12f878deb9",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/mastodon.txt",
+      "bytes": 382,
+      "sha256": "ab07af9ea5b25bd7519c571795bc21235e018e0309a4a1adc36d5fc46584cbe8",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/x.txt",
+      "bytes": 263,
+      "sha256": "a3c8f62588fabd23f0275d78b9e167b56ca2c2a7c46bcd0b16fdcf04ef4dce24",
+      "type": "Tekst"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 1134,
+      "sha256": "5169acf0bc621d2bf3f99d7265c1297dede9b523cd532321f7a39fe7bce604ee",
+      "type": "Tekst"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 1259,
+      "sha256": "e3a35c5828cb79ef6181908b0db1c61b90f903fe2213ddb1154c069eb72964b7",
+      "type": "Tekst"
+    },
+    {
+      "file": "paczki/harmonia-dwie-nuty-calosc.zip",
+      "bytes": 11383279,
+      "sha256": "e869ff9a0199bb9d6574cd996186271318d08a084776f3f1993222d13d9cc591",
+      "type": "Archiwum ZIP",
+      "channel": "Cała kampania",
+      "included": [
+        "stories/01.jpg",
+        "instagram/01.jpg",
+        "stories/02.jpg",
+        "instagram/02.jpg",
+        "stories/03.jpg",
+        "instagram/03.jpg",
+        "stories/04.jpg",
+        "instagram/04.jpg",
+        "stories/05.jpg",
+        "instagram/05.jpg",
+        "stories/06.jpg",
+        "instagram/06.jpg",
+        "stories/07.jpg",
+        "instagram/07.jpg",
+        "stories/08.jpg",
+        "instagram/08.jpg",
+        "stories/09.jpg",
+        "instagram/09.jpg",
+        "stories/10.jpg",
+        "instagram/10.jpg",
+        "facebook/okladka.jpg",
+        "uniwersalne/kwadrat.jpg",
+        "linkedin/harmonia-dwie-nuty.pdf",
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/harmonia-dwie-nuty-stories.zip",
+      "bytes": 3622604,
+      "sha256": "28c7020eabcad3cd134b247a5fe9c23b3c9c4582120c8e03f98cdbf2e4c86d50",
+      "type": "Archiwum ZIP",
+      "channel": "Stories",
+      "included": [
+        "stories/01.jpg",
+        "stories/02.jpg",
+        "stories/03.jpg",
+        "stories/04.jpg",
+        "stories/05.jpg",
+        "stories/06.jpg",
+        "stories/07.jpg",
+        "stories/08.jpg",
+        "stories/09.jpg",
+        "stories/10.jpg",
+        "teksty/stories-linki.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/harmonia-dwie-nuty-instagram.zip",
+      "bytes": 3195051,
+      "sha256": "58e50cf17085f662dc3d20f4961dca8e780f8478c668843fa94aa15062ae9d77",
+      "type": "Archiwum ZIP",
+      "channel": "Instagram",
+      "included": [
+        "instagram/01.jpg",
+        "instagram/02.jpg",
+        "instagram/03.jpg",
+        "instagram/04.jpg",
+        "instagram/05.jpg",
+        "instagram/06.jpg",
+        "instagram/07.jpg",
+        "instagram/08.jpg",
+        "instagram/09.jpg",
+        "instagram/10.jpg",
+        "teksty/instagram.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/harmonia-dwie-nuty-facebook.zip",
+      "bytes": 228042,
+      "sha256": "843bce27d72b06ca494b69f67286b6120673aca4f66bb7feb5a44f7ba1e7b162",
+      "type": "Archiwum ZIP",
+      "channel": "Facebook",
+      "included": [
+        "facebook/okladka.jpg",
+        "teksty/facebook.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/harmonia-dwie-nuty-linkedin.zip",
+      "bytes": 3973925,
+      "sha256": "f2989dc2a1676959e42ee1b940c0e011b0916c5e4e37b100e5c8205fcd5bf774",
+      "type": "Archiwum ZIP",
+      "channel": "LinkedIn",
+      "included": [
+        "linkedin/harmonia-dwie-nuty.pdf",
+        "teksty/linkedin.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/harmonia-dwie-nuty-skrot.zip",
+      "bytes": 378485,
+      "sha256": "fdefcd8ec02c8b1f2d94a02184f31391eea72b5a56f0732ace6b1ed0d26df37d",
+      "type": "Archiwum ZIP",
+      "channel": "Krótkie wpisy",
+      "included": [
+        "uniwersalne/kwadrat.jpg",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/harmonia-dwie-nuty-teksty.zip",
+      "bytes": 20866,
+      "sha256": "c8e6ef8b9a20908c548bd7209df1369e136574f6cfc2e476f2f8cac258b6f5ba",
+      "type": "Archiwum ZIP",
+      "channel": "Teksty i linki",
+      "included": [
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    }
+  ]
+}

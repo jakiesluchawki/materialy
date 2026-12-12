@@ -1,0 +1,74 @@
+Chmurnik   /   8 czy 30 węzłów?
+Do oceny autora · wersja robocza 1 · 2026-12-12
+
+Ta sama godzina, to samo lotnisko i dwa odczyty wiatru. W tej zagadce wystarczy zauważyć jedną zmianę.
+
+01. 8 czy 30 węzłów?
+Na mapie przy lotnisku mam 8 węzłów. Zmieniam jedno ustawienie. W tym samym miejscu pojawia się 30. Godzina się zgadza. Ile w takim razie wieje przy pasie?
+
+Naklejka Link   /   Sprawdź na mapie
+https://chmurnik.cloud/#/layers/decoder/wind
+Ilustracja   /   Filcowa dolina z lotniskiem nad rzeką i wysokimi górami.
+
+02. Gdzie teraz patrzę?
+To jedna z zagadek, które dodałem do Chmurnika. Na ćwiczebnej mapie wybieram lotnisko. Pierwszą liczbę odczytuję 10 metrów nad ziemią. Potem przełączam na 850 hPa.
+
+Naklejka Link   /   Wybierz 850 hPa
+https://chmurnik.cloud/#/layers/decoder/wind
+Ilustracja   /   Filcowy przyrząd na różowym tle. Wstęgi na różnych wysokościach obrazują przepływ powietrza.
+
+03. Przy pasie dalej 8.
+Te 30 węzłów też się zgadza. Tyle wieje wyżej. W tym przykładzie ciśnienie 850 hPa wypada mniej więcej 1160 metrów nad lotniskiem. Właśnie tam przeniosłem się jednym kliknięciem.
+
+Naklejka Link   /   Zobacz drugi odczyt
+https://chmurnik.cloud/#/layers/decoder/wind
+Ilustracja   /   Przekrój filcowej doliny od nisko położonego pasa po ośnieżony szczyt.
+
+04. A tu wiatr ustał?
+W kolejnym zadaniu na grani w ogóle znika liczba. Kusi, żeby wpisać zero. Tyle że góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Tu mapa nie ma czego pokazać.
+
+Naklejka Link   /   Przejdź do zadań
+https://chmurnik.cloud/#/layers/decoder/wind
+Ilustracja   /   Na filcowej ilustracji szczyty gór wyrastają ponad warstwę chmur.
+
+05. Po co mi ta dolina?
+Kiedy zmieniam naraz godzinę, miejsce i wysokość, sam mogę się pogubić. Dlatego dodałem „Własną mapę”. Tu w filcowej dolinie zmieniam tylko piętro chmur. Spójrz na liczby.
+
+Naklejka Link   /   Sprawdź piętra chmur
+https://chmurnik.cloud/#/layers/decoder/cloud-bands
+Fragment ekranu   /   Wycinek ekranu z ćwiczeniem o zachmurzeniu. Mapa podaje różne wartości dla lotniska, przełęczy oraz grani.
+
+06. Zapamiętaj czubek.
+Z chmurami miałem podobny pomysł. Na dwóch zdjęciach zwykle różni się wszystko, od światła po krajobraz. Dlatego na rysunkach zostawiłem to samo jezioro. Popatrz na drobne wypukłości u góry.
+
+Naklejka Link   /   Zobacz obie chmury
+https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus
+Ilustracja   /   Ilustracja Cumulus congestus. Na szczycie wysokiej wieży nad jeziorem odcinają się osobne kłęby.
+
+07. A teraz?
+Jezioro jest na miejscu. Domek też. Za to u góry zacierają się kontury. Właśnie tego szczegółu szukam, kiedy porównuję Cumulus congestus z Cumulonimbus calvus. Cofnij o jedną planszę.
+
+Naklejka Link   /   Porównaj z fotografiami
+https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus/zdjecia
+Ilustracja   /   Ilustracja Cumulonimbus calvus nad tym samym jeziorem. U góry wieży widać gładszy zarys.
+
+08. Teraz Twoja kolej.
+W ćwiczeniu „Narysuj chmurę” możesz zacząć od samego kształtu. Zbuduj chmurę z dostępnych elementów, spróbuj ją nazwać i dopiero wtedy sprawdź, które cechy podpowiadają odpowiedź.
+
+Naklejka Link   /   Narysuj chmurę
+https://chmurnik.cloud/#/atlas/rysuj
+Ilustracja   /   Jasna chmura o kształcie spłaszczonej soczewki nad jeziorem.
+
+09. A po zmroku?
+Na tym samym wzgórzu zapala się światło w oknie. W części „Po zmroku” można przyjrzeć się zorzy. A potem przejść do obłoków srebrzystych i zobaczyć, jak inaczej wyglądają na nocnym niebie.
+
+Naklejka Link   /   Zajrzyj po zmroku
+https://chmurnik.cloud/#/atlas/noc/aurora
+Ilustracja   /   Zielone pasma zorzy nad jeziorem. W białym domku na wzgórzu pali się światło.
+
+10. Zacznij od jednej zmiany.
+Wróć na lotnisko i wybierz „Własną mapę”. Tym razem zostaw wysokość w spokoju i zmień tylko godzinę. Jak myślisz, wiatr przy pasie osłabnie czy się wzmocni?
+
+Naklejka Link   /   Wypróbuj Chmurnik
+https://chmurnik.cloud/#/layers/decoder/wind
+Ilustracja   /   Detal ilustrowanej makiety z pasem startowym, hangarem i rękawem do obserwacji wiatru.

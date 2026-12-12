@@ -1,5 +1,999 @@
 [
   {
+    "id": "harmonia-dwie-nuty",
+    "hub": "pracownia-harmonii",
+    "project": "Pracownia harmonii",
+    "color": "harmony",
+    "title": "Co on tam zagrał?",
+    "subtitle": "Na nagraniu drugi dźwięk wchodzi 113 milisekund po pierwszym. Z nut zagrałbym je razem.",
+    "web": "https://harmony.mahboob.pl/?lang=pl",
+    "version": "Wersja internetowa z 12 grudnia 2026",
+    "date": "2026-12-12",
+    "note": "Najłatwiej pokazać tę różnicę na początku frazy w takcie 119. Włącz nagranie, a potem posłuchaj nut. Porównanie zapisu sprzed poprawki i po niej jest na planszy 3.",
+    "updates": [
+      [
+        "Przy pianinie",
+        "Papier w kolorze kości słoniowej i czerwono-granatowe ilustracje jak z okładek płyt. W znaku fortepian, fala i zachód słońca. Po polsku i po angielsku ten sam obraz.",
+        "https://harmony.mahboob.pl/?lang=pl",
+        "Otwórz Pracownię po polsku"
+      ],
+      [
+        "Przed zmianą akordu",
+        "Nad zapisem widać grany akord i kolejny. Można zwolnić nagranie, ustawić powtórkę, powiększyć takt i zapisać frazę w przeglądarce.",
+        "https://harmony.mahboob.pl/tribute?petla=17-20&tempo=75&zrodlo=original&papier=wiersz&lang=pl",
+        "Wejdź w temat „Tribute”"
+      ],
+      [
+        "Co słychać po błędzie",
+        "Przewodnik prowadzi od trójdźwięków po akordy z alteracjami. Ćwiczenie podpowiada, co zostawić pod palcami. Oba brzmienia można porównać.",
+        "https://harmony.mahboob.pl/cwiczenia?cwicz=C7sus4&tryb=sklad&lang=pl#akordy",
+        "Zagraj C7sus4"
+      ],
+      [
+        "Gdzie jeszcze słucham",
+        "Po wysokim przebiegu Emily Bear w takcie 21 każdy zapis wygląda trochę inaczej. Krzyżyk oznacza, że model usłyszał uderzenie, ale nie rozpoznał dźwięku.",
+        "https://harmony.mahboob.pl/eksperyment?utwor=emily-bear&czas=49.873&odczyt=sluch&lang=pl",
+        "Porównaj zapisy"
+      ]
+    ],
+    "sources": [
+      [
+        "Pracownia harmonii · aktualna strona",
+        "https://harmony.mahboob.pl/?lang=pl"
+      ],
+      [
+        "Pianista i ja · takty 118–119",
+        "https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl"
+      ],
+      [
+        "Sleigh Ride · pierwsze dwa takty",
+        "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl"
+      ],
+      [
+        "Tribute · takty 17–20",
+        "https://harmony.mahboob.pl/tribute?petla=17-20&tempo=75&zrodlo=original&papier=wiersz&lang=pl"
+      ],
+      [
+        "Przewodnik · C7sus4",
+        "https://harmony.mahboob.pl/cwiczenia?akord=C7sus4&tryb=sklad&lang=pl#akordy"
+      ],
+      [
+        "Zbuduj akord · C7sus4",
+        "https://harmony.mahboob.pl/cwiczenia?cwicz=C7sus4&tryb=sklad&lang=pl#akordy"
+      ],
+      [
+        "Porównanie · Emily Bear",
+        "https://harmony.mahboob.pl/eksperyment?utwor=emily-bear&czas=49.873&odczyt=sluch&lang=pl"
+      ]
+    ],
+    "credits": "Ilustracje i znak z Pracowni harmonii. Wycinki autorskiego porównania dawnego i poprawionego zapisu oraz bieżących ekranów. W podglądzie nut opisujemy transkrypcję. Nagrania pozostają u źródła. W paczce nie ma plików dźwiękowych.",
+    "typefaces": "Instrument Serif i Instrument Sans · SIL Open Font License",
+    "cards": [
+      {
+        "number": 1,
+        "title": "Co on tam zagrał?",
+        "body": "Czasem siadam do pianina, żeby powtórzyć dwie sekundy, które mnie zachwyciły. Tak dobrze mi się gra, że po drodze gubię tę jedną nutę, dla której w ogóle usiadłem.",
+        "label": "Otwórz Pracownię",
+        "link": "https://harmony.mahboob.pl/?lang=pl",
+        "alt": "Pianista pochylony nad klawiaturą. Za nim perkusista i kontrabasista na tle pomarańczowego słońca.",
+        "kind": "Ilustracja",
+        "signature": "7efb586635c3e57830b4"
+      },
+      {
+        "number": 2,
+        "title": "Posłuchaj tego miejsca.",
+        "body": "„Pianista i ja”, takt 119. Słyszę dwa dźwięki. Jeden tuż po drugim. Tymczasem gdybym zagrał to, co miałem w pierwszej wersji nut, nacisnąłbym oba klawisze naraz.",
+        "label": "Posłuchaj taktu 119",
+        "link": "https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl",
+        "alt": "Szpulowy magnetofon, słuchawki i otwarty zeszyt z odręcznymi nutami.",
+        "kind": "Ilustracja",
+        "signature": "5b51204b5a7c183a91c5"
+      },
+      {
+        "number": 3,
+        "title": "113 milisekund.",
+        "body": "O tyle później pianista naciska drugi klawisz. Dla mojego ucha kolejność była oczywista. Dopiero kiedy wyjaśniłem to modelowi, udało się te dwa dźwięki dobrze zapisać.",
+        "label": "Porównaj z nagraniem",
+        "link": "https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl",
+        "alt": "Porównanie taktu 119. W pierwszej wersji dwie nuty stoją razem, w poprawionej jedna po drugiej. Oznaczenia wskazują tę samą parę dźwięków.",
+        "kind": "Porównanie zapisu",
+        "signature": "1846805c533540974786"
+      },
+      {
+        "number": 4,
+        "title": "Po co mi to wszystko?",
+        "body": "Kiedy słucham świetnego pianisty, czasem chcę dokładnie skopiować taki przebieg. Palec po palcu. Potem próbuję go w innej tonacji. Za którymś razem zaczynam grać po swojemu.",
+        "label": "Znajdź utwór",
+        "link": "https://harmony.mahboob.pl/?lang=pl",
+        "alt": "Pianista widziany od tyłu przy otwartym granatowym fortepianie na tle żółtego koła.",
+        "kind": "Ilustracja",
+        "signature": "7338e71054d9f957d6bc"
+      },
+      {
+        "number": 5,
+        "title": "A co za chwilę?",
+        "body": "Nad nutami mam teraz dwa akordy. Jeden właśnie brzmi, a do drugiego już mogę ustawić rękę. Cienka kreska pokazuje mi, gdzie jestem, nawet gdy w jednym takcie dzieje się sporo.",
+        "label": "Zobacz początek utworu",
+        "link": "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+        "alt": "Fragment ekranu „Sleigh Ride”. Nad pierwszymi taktami fortepianu widnieje akord E i kolejna, przybliżona propozycja akordu.",
+        "kind": "Fragment ekranu",
+        "signature": "d56e9cd6ceef602f3204"
+      },
+      {
+        "number": 6,
+        "title": "Zacznij od dwóch taktów.",
+        "body": "Włącz początek „Sleigh Ride”. Ustawiłem pół tempa i powtórkę. Na komputerze wciśnij K, potem T i 5. Usłyszysz dwa sąsiednie dźwięki z pierwszego taktu. Spróbuj trafić razem z pianistą.",
+        "label": "Zagraj w pół tempa",
+        "link": "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+        "alt": "Dłonie pianisty na biało-granatowych klawiszach, namalowane czerwienią i żółcią.",
+        "kind": "Ilustracja",
+        "signature": "c7c513a52132492ba2fa"
+      },
+      {
+        "number": 7,
+        "title": "Temat wchodzi pod koniec.",
+        "body": "W „Tribute” cofam się do taktu 17. Fraza zaczyna się pod sam koniec, więc chcę usłyszeć też to, co ją poprzedza. Zapisuję sobie pętlę i następnym razem od razu tam wracam.",
+        "label": "Włącz takty 17–20",
+        "link": "https://harmony.mahboob.pl/tribute?petla=17-20&tempo=75&zrodlo=original&papier=wiersz&lang=pl",
+        "alt": "Fragment wyciągu fortepianowego „Tribute”. Widać takt 17 i kolejne takty, a pod spodem klawiaturę.",
+        "kind": "Fragment ekranu",
+        "signature": "63b3eb495836f6cfaa16"
+      },
+      {
+        "number": 8,
+        "title": "Co tu robi to „sus”?",
+        "body": "Mam zagrać C7sus4. Celowo gram zwykłe C7. Chciałem, żeby Pracownia w takim momencie pokazała mi, które palce mogą zostać na miejscu. W tym przykładzie wystarczy ruszyć jednym.",
+        "label": "Spróbuj z C7sus4",
+        "link": "https://harmony.mahboob.pl/cwiczenia?cwicz=C7sus4&tryb=sklad&lang=pl#akordy",
+        "alt": "Na ekranie ćwiczenia z symbolem C7sus4 zaznaczone są klawisze zagrane w C7. E wyróżniono na czerwono.",
+        "kind": "Fragment ekranu",
+        "signature": "248c20fb855eaeda10d2"
+      },
+      {
+        "number": 9,
+        "title": "Przesuń E na F.",
+        "body": "Resztę zostaw. W tym akordzie miejsce tercji zajmuje kwarta. Zagraj raz z E, raz z F i wróć na E. Łatwiej mi pokazać, co zmienia ten jeden półton, kiedy mogę go zagrać.",
+        "label": "Porównaj oba brzmienia",
+        "link": "https://harmony.mahboob.pl/cwiczenia?akord=C7sus4&tryb=sklad&lang=pl#akordy",
+        "alt": "Zbliżenie klawiatury ćwiczenia. Trzy wspólne dźwięki są zielone. Obok czerwonego E widać niebieskie F.",
+        "kind": "Fragment ekranu",
+        "signature": "2b00027f3c2764a759eb"
+      },
+      {
+        "number": 10,
+        "title": "Mam w głowie szufladki.",
+        "body": "Do jednej trafia ten przebieg. Do innej brzmienie akordu. Dla mnie improwizacja zaczyna się wtedy, kiedy słyszę, co grają inni, i już wiem, po co z tych szufladek sięgnąć.",
+        "label": "Znajdź swoją frazę",
+        "link": "https://harmony.mahboob.pl/?lang=pl",
+        "alt": "Znak Pracowni harmonii. Klawiatura przechodzi w granatową falę, za fortepianem zachodzi słońce.",
+        "kind": "Ilustracja",
+        "signature": "9113fa4c192221104d90"
+      }
+    ],
+    "captions": {
+      "instagram": "Czasem z całego utworu chcę się nauczyć dwóch sekund.\n\nSiadam do pianina, gram i po chwili orientuję się, że zgubiłem akurat tę jedną nutę, dla której usiadłem. Dlatego zrobiłem Pracownię harmonii.\n\nW utworze „Pianista i ja” dobrze słychać, co potrafi się zgubić w nutach. Drugi dźwięk pojawia się 113 milisekund po pierwszym. Na pięciolinii obie nuty stały razem. Gdybym zagrał je z kartki, wyszłoby co innego niż na nagraniu. Na trzeciej planszy widać obie wersje.\n\nW nowej Pracowni jest trochę ze starych jazzowych okładek płyt. Kiedy gram, patrzę głównie na pasek nad nutami. Widzę, co brzmi teraz, a ręka może się już ułożyć do następnego akordu.\n\nLubię się takich rzeczy uczyć nuta po nucie. Trafiają do moich szufladek. A kiedy gram z kimś, wyciągam z nich to, co właśnie pasuje.\n\nNa harmony.mahboob.pl otwórz „Sleigh Ride”. Na początek wystarczą dwa takty.",
+      "facebook": "Ile razy zdarzyło Ci się cofnąć nagranie o dwie sekundy, bo pianista zrobił coś takiego, że trzeba sprawdzić, co on tam właściwie zagrał?\n\nMnie wystarczą czasem dwa dźwięki. Zrobiłem sobie miejsce, gdzie mogę zwolnić nagranie, zobaczyć nuty i powtarzać ten kawałek do skutku. Gdy już usiądę do pianina, chcę z wyprzedzeniem widzieć, dokąd za chwilę ma trafić lewa ręka. Dlatego nad nutami są dwa akordy. Ten, który brzmi, i następny.\n\nTo początek „Sleigh Ride”. Po otwarciu kliknij odtwarzanie. Pierwsze dwa takty wracają w połowie tempa. Na komputerze wciśnij K. W środku pierwszego taktu spróbuj zagrać razem z fortepianem dwa dźwięki w dół. Najpierw T, potem 5.\n\nhttps://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+      "linkedin": "Pianista zagrał drugi dźwięk 113 milisekund po pierwszym. Z nut zagrałbym oba naraz.\n\nOd ponad dwudziestu lat pracuję z dźwiękiem. Przy budowaniu Pracowni harmonii z AI przydało mi się to samo, co w studiu. Mogłem wrócić do nagrania i dokładnie wskazać, w którym miejscu coś mi się nie zgadza.\n\nW takcie 119 utworu „Pianista i ja” czasy wejść były zapisane osobno. Dopiero na pięciolinii dwa dźwięki wylądowały razem. Musiałem wyjaśnić modelowi, że dla muzyka to zupełnie inny gest. Na trzeciej stronie pokazałem oba zapisy.\n\nDziś nadal sprawdzam takie miejsca przy instrumencie. Pracownia pozwala zwolnić fragment, zapisać go i wrócić do niego. Tam, gdzie mam wątpliwości co do akordu, przy symbolu można zobaczyć znak ≈.\n\nTu można samemu posłuchać tego taktu.\nhttps://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl",
+      "threads": "Kiedy ktoś zagra coś, co mi się bardzo podoba, mam ochotę usiąść przy pianinie i skopiować to nuta po nucie. Później sprawdzam, gdzie jeszcze mi to pasuje.\n\nTak sobie uzupełniam te moje szufladki. Jedna z nich zaczyna się pod koniec 17. taktu „Tribute”. Podrzucam od razu ten fragment.\n\nhttps://harmony.mahboob.pl/tribute?petla=17-20&tempo=75&zrodlo=original&papier=wiersz&lang=pl",
+      "bluesky": "Na nagraniu dwa dźwięki po kolei. W nutach oba naraz. Dzieliło je 113 milisekund. Tyle wystarczy, żeby zagrać zupełnie inną rzecz. Tu można posłuchać taktu 119 już po poprawce. https://harmony.mahboob.pl/pianista-i-ja?petla=118-119&tempo=60&zrodlo=original&papier=wiersz&lang=pl",
+      "mastodon": "Po czym poznać, że zagrałem C7 zamiast C7sus4? Po jednym palcu. Mam pod nim E, a wystarczy przesunąć go na F.\n\nZależało mi, żeby po pomyłce w Pracowni harmonii można było od razu porównać obie wersje. Spróbujcie najpierw zagrać C, E, G i B♭. Posłuchajcie, co zmienia ten jeden półton.\n\nhttps://harmony.mahboob.pl/cwiczenia?cwicz=C7sus4&tryb=sklad&lang=pl#akordy",
+      "x": "Przy pianinie zdarza mi się co chwilę sięgać do komputera, żeby cofnąć nagranie. Teraz oba takty wracają same. „Sleigh Ride” w połowie tempa. https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl"
+    },
+    "revision": 1,
+    "status": "Do oceny autora",
+    "links": [
+      [
+        "Cała kampania",
+        "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-calosc.zip",
+        "Wszystkie formaty i teksty · ZIP · 11,4 MB"
+      ],
+      [
+        "Stories",
+        "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-stories.zip",
+        "10 JPG i linki do naklejek · ZIP · 3,6 MB"
+      ],
+      [
+        "Instagram",
+        "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-instagram.zip",
+        "10 plansz i opis · ZIP · 3,2 MB"
+      ],
+      [
+        "Facebook",
+        "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-facebook.zip",
+        "Okładka i post · ZIP · 229 kB"
+      ],
+      [
+        "LinkedIn",
+        "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-linkedin.zip",
+        "10 stron PDF i post · ZIP · 4,0 MB"
+      ],
+      [
+        "Krótkie wpisy",
+        "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-skrot.zip",
+        "Kwadrat i cztery wersje do wklejenia · ZIP · 379 kB"
+      ],
+      [
+        "Teksty i linki",
+        "kampanie/harmonia-dwie-nuty/paczki/harmonia-dwie-nuty-teksty.zip",
+        "Wszystkie kanały · ZIP · 21 kB"
+      ]
+    ],
+    "proofs": {
+      "instagram": [
+        "kampanie/harmonia-dwie-nuty/previews/instagram/01.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/02.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/03.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/04.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/05.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/06.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/07.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/08.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/09.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/instagram/10.jpg"
+      ],
+      "linkedin": [
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/01.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/02.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/03.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/04.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/05.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/06.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/07.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/08.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/09.jpg",
+        "kampanie/harmonia-dwie-nuty/previews/linkedin/10.jpg"
+      ],
+      "facebook": [
+        "kampanie/harmonia-dwie-nuty/previews/facebook/okladka.jpg"
+      ],
+      "square": [
+        "kampanie/harmonia-dwie-nuty/previews/uniwersalne/kwadrat.jpg"
+      ]
+    },
+    "coverAlt": "Co on tam zagrał? Pianista przy fortepianie na tle czerwonego słońca.",
+    "comparison": {
+      "kind": "score",
+      "title": "Kiedy zmienić akord?",
+      "body": "To dokładnie ta sama chwila w „Sleigh Ride”. Za dwa uderzenia wejdzie E. Spróbuj patrzeć w nuty i kątem oka sprawdź, ile czasu jeszcze masz.",
+      "note": "Dwa wcześniejsze widoki Pracowni. W obu pionowa kreska w nutach pokazuje miejsce w takcie.",
+      "variants": [
+        {
+          "label": "Z kropkami",
+          "caption": "Dwie kropki nad E odciągały mi wzrok w prawo. A ja przecież cały czas gram poprzedni akord.",
+          "alt": "Nad zapisem fortepianu po prawej stronie są dwie ciemne kropki przy następnym akordzie E.",
+          "src": "assets/porownania/dots.webp",
+          "width": 1680,
+          "height": 834
+        },
+        {
+          "label": "Z kolorem",
+          "caption": "Przeniosłem odliczanie na lewą stronę. Czerwone pole kurczy się pod akordem, który mam pod palcami.",
+          "alt": "Ten sam fragment zapisu. Na kaflu po lewej czerwony kolor wypełnia połowę miejsca pod trwającym akordem.",
+          "src": "assets/porownania/fill.webp",
+          "width": 1680,
+          "height": 834
+        }
+      ]
+    }
+  },
+  {
+    "id": "chmurnik-nad-pasem",
+    "hub": "chmurnik",
+    "project": "Chmurnik",
+    "color": "cloud",
+    "title": "8 czy 30 węzłów?",
+    "subtitle": "Ta sama godzina, to samo lotnisko i dwa odczyty wiatru. W tej zagadce wystarczy zauważyć jedną zmianę.",
+    "web": "https://chmurnik.cloud/",
+    "store": "https://apps.apple.com/pl/app/chmurnik/id6782159027",
+    "version": "Chmurnik 1.6",
+    "date": "2026-12-12",
+    "note": "Najpierw spróbuj odpowiedzieć bez przewijania. Przy ilustracjach chmur przełączaj plansze 6 i 7 w obie strony. Pytanie dotyczy wierzchołka.",
+    "updates": [
+      [
+        "1.6 · Mapy i warstwy",
+        "W filcowej dolinie można zmienić godzinę, wysokość lub miejsce odczytu. W części „Jak czytać Windy” osiem warstw ma po trzy zadania. To ćwiczenia na przygotowanych przykładach.",
+        "https://chmurnik.cloud/#/layers/decoder/wind",
+        "Rozwiąż zadanie o wietrze"
+      ],
+      [
+        "1.5 · Na tym samym niebie",
+        "Porównywarka nakłada na siebie dwa rysunki nad tym samym jeziorem. Potem można przejść do fotografii. W „Narysuj chmurę” najpierw układasz kształt i próbujesz go nazwać.",
+        "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus",
+        "Przesuń granicę"
+      ],
+      [
+        "1.4 · Lotnisko",
+        "Meldunek METAR daje się rozłożyć na krótkie części. Wcześniejsza seria o lotnisku ma pięć plansz z linkami do ćwiczeń.",
+        "https://chmurnik.cloud/#/laboratorium/metar",
+        "Przeczytaj meldunek"
+      ]
+    ],
+    "sources": [
+      [
+        "Chmurnik · historia wersji na iPhone’a i iPada",
+        "https://apps.apple.com/pl/app/chmurnik/id6782159027"
+      ],
+      [
+        "Mapy i warstwy",
+        "https://chmurnik.cloud/#/layers"
+      ],
+      [
+        "Jak czytać Windy · wiatr",
+        "https://chmurnik.cloud/#/layers/decoder/wind"
+      ],
+      [
+        "Jak czytać Windy · piętra chmur",
+        "https://chmurnik.cloud/#/layers/decoder/cloud-bands"
+      ],
+      [
+        "Dwie ilustracje",
+        "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus"
+      ],
+      [
+        "Dwie fotografie w atlasie",
+        "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus/zdjecia"
+      ],
+      [
+        "Narysuj chmurę",
+        "https://chmurnik.cloud/#/atlas/rysuj"
+      ],
+      [
+        "Po zmroku · zorza",
+        "https://chmurnik.cloud/#/atlas/noc/aurora"
+      ]
+    ],
+    "credits": "Filcowe krajobrazy, chmury i przekrój doliny to ilustracje z Chmurnika. Fragmenty aplikacji pochodzą z ekranów ćwiczeń. Para zdjęć jest dostępna w atlasie pod podanym adresem. Żadna fotografia z atlasu nie jest częścią tej paczki. Materiał edukacyjny, na przykładzie fikcyjnego lotniska.",
+    "typefaces": "Fraunces i Manrope · SIL Open Font License",
+    "cards": [
+      {
+        "number": 1,
+        "title": "8 czy 30 węzłów?",
+        "body": "Na mapie przy lotnisku mam 8 węzłów. Zmieniam jedno ustawienie. W tym samym miejscu pojawia się 30. Godzina się zgadza. Ile w takim razie wieje przy pasie?",
+        "label": "Sprawdź na mapie",
+        "link": "https://chmurnik.cloud/#/layers/decoder/wind",
+        "alt": "Filcowa dolina z lotniskiem nad rzeką i wysokimi górami.",
+        "kind": "Ilustracja",
+        "signature": "2a940706363aa25a4932"
+      },
+      {
+        "number": 2,
+        "title": "Gdzie teraz patrzę?",
+        "body": "To jedna z zagadek, które dodałem do Chmurnika. Na ćwiczebnej mapie wybieram lotnisko. Pierwszą liczbę odczytuję 10 metrów nad ziemią. Potem przełączam na 850 hPa.",
+        "label": "Wybierz 850 hPa",
+        "link": "https://chmurnik.cloud/#/layers/decoder/wind",
+        "alt": "Filcowy przyrząd na różowym tle. Wstęgi na różnych wysokościach obrazują przepływ powietrza.",
+        "kind": "Ilustracja",
+        "signature": "b3c6141ee66d2c5f0031"
+      },
+      {
+        "number": 3,
+        "title": "Przy pasie dalej 8.",
+        "body": "Te 30 węzłów też się zgadza. Tyle wieje wyżej. W tym przykładzie ciśnienie 850 hPa wypada mniej więcej 1160 metrów nad lotniskiem. Właśnie tam przeniosłem się jednym kliknięciem.",
+        "label": "Zobacz drugi odczyt",
+        "link": "https://chmurnik.cloud/#/layers/decoder/wind",
+        "alt": "Przekrój filcowej doliny od nisko położonego pasa po ośnieżony szczyt.",
+        "kind": "Ilustracja",
+        "signature": "cebb2e1974651af08e2a"
+      },
+      {
+        "number": 4,
+        "title": "A tu wiatr ustał?",
+        "body": "W kolejnym zadaniu na grani w ogóle znika liczba. Kusi, żeby wpisać zero. Tyle że góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Tu mapa nie ma czego pokazać.",
+        "label": "Przejdź do zadań",
+        "link": "https://chmurnik.cloud/#/layers/decoder/wind",
+        "alt": "Na filcowej ilustracji szczyty gór wyrastają ponad warstwę chmur.",
+        "kind": "Ilustracja",
+        "signature": "5eb744cbf9d30fe6fecd"
+      },
+      {
+        "number": 5,
+        "title": "Po co mi ta dolina?",
+        "body": "Kiedy zmieniam naraz godzinę, miejsce i wysokość, sam mogę się pogubić. Dlatego dodałem „Własną mapę”. Tu w filcowej dolinie zmieniam tylko piętro chmur. Spójrz na liczby.",
+        "label": "Sprawdź piętra chmur",
+        "link": "https://chmurnik.cloud/#/layers/decoder/cloud-bands",
+        "alt": "Wycinek ekranu z ćwiczeniem o zachmurzeniu. Mapa podaje różne wartości dla lotniska, przełęczy oraz grani.",
+        "kind": "Fragment ekranu",
+        "signature": "501a322d259394480a91"
+      },
+      {
+        "number": 6,
+        "title": "Zapamiętaj czubek.",
+        "body": "Z chmurami miałem podobny pomysł. Na dwóch zdjęciach zwykle różni się wszystko, od światła po krajobraz. Dlatego na rysunkach zostawiłem to samo jezioro. Popatrz na drobne wypukłości u góry.",
+        "label": "Zobacz obie chmury",
+        "link": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus",
+        "alt": "Ilustracja Cumulus congestus. Na szczycie wysokiej wieży nad jeziorem odcinają się osobne kłęby.",
+        "kind": "Ilustracja",
+        "signature": "8248da03fa41683d25c2"
+      },
+      {
+        "number": 7,
+        "title": "A teraz?",
+        "body": "Jezioro jest na miejscu. Domek też. Za to u góry zacierają się kontury. Właśnie tego szczegółu szukam, kiedy porównuję Cumulus congestus z Cumulonimbus calvus. Cofnij o jedną planszę.",
+        "label": "Porównaj z fotografiami",
+        "link": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus/zdjecia",
+        "alt": "Ilustracja Cumulonimbus calvus nad tym samym jeziorem. U góry wieży widać gładszy zarys.",
+        "kind": "Ilustracja",
+        "signature": "f7654fb52ae63a63bc8c"
+      },
+      {
+        "number": 8,
+        "title": "Teraz Twoja kolej.",
+        "body": "W ćwiczeniu „Narysuj chmurę” możesz zacząć od samego kształtu. Zbuduj chmurę z dostępnych elementów, spróbuj ją nazwać i dopiero wtedy sprawdź, które cechy podpowiadają odpowiedź.",
+        "label": "Narysuj chmurę",
+        "link": "https://chmurnik.cloud/#/atlas/rysuj",
+        "alt": "Jasna chmura o kształcie spłaszczonej soczewki nad jeziorem.",
+        "kind": "Ilustracja",
+        "signature": "b1ee3d39615f08b26e17"
+      },
+      {
+        "number": 9,
+        "title": "A po zmroku?",
+        "body": "Na tym samym wzgórzu zapala się światło w oknie. W części „Po zmroku” można przyjrzeć się zorzy. A potem przejść do obłoków srebrzystych i zobaczyć, jak inaczej wyglądają na nocnym niebie.",
+        "label": "Zajrzyj po zmroku",
+        "link": "https://chmurnik.cloud/#/atlas/noc/aurora",
+        "alt": "Zielone pasma zorzy nad jeziorem. W białym domku na wzgórzu pali się światło.",
+        "kind": "Ilustracja",
+        "signature": "9756949d0379d1b58766"
+      },
+      {
+        "number": 10,
+        "title": "Zacznij od jednej zmiany.",
+        "body": "Wróć na lotnisko i wybierz „Własną mapę”. Tym razem zostaw wysokość w spokoju i zmień tylko godzinę. Jak myślisz, wiatr przy pasie osłabnie czy się wzmocni?",
+        "label": "Wypróbuj Chmurnik",
+        "link": "https://chmurnik.cloud/#/layers/decoder/wind",
+        "alt": "Detal ilustrowanej makiety z pasem startowym, hangarem i rękawem do obserwacji wiatru.",
+        "kind": "Ilustracja",
+        "signature": "5acdcad40baecaa6fdf1"
+      }
+    ],
+    "captions": {
+      "instagram": "Na lotnisku wieje 8 węzłów. Jedno kliknięcie i już 30. A przecież nawet nie ruszyłem zegarka.\n\nTo jedna z zagadek w nowym Chmurniku. Rozwiązanie jest na trzeciej planszy. Jeśli masz ochotę sprawdzić je samodzielnie, na chmurnik.cloud wybierz „Mapy i warstwy”, potem „Wiatr” i „Jak czytać Windy”.\n\nNa planszach 6 i 7 mam dla Ciebie drugą zagadkę. Przesuń palcem tam i z powrotem. Zostawiłem na rysunkach to samo jezioro, ten sam dom i tę samą pogodę na dole. Co się stało na samym czubku chmury?\n\nW atlasie można potem obejrzeć tę parę na prawdziwych zdjęciach.",
+      "facebook": "8 czy 30 węzłów? Zostaw tę samą godzinę i to samo lotnisko. Na ćwiczebnej mapie w Chmurniku zmień tylko wysokość. Obie liczby są prawdziwe w tym przykładzie. Tylko która mówi Ci, ile wieje przy pasie?\nhttps://chmurnik.cloud/#/layers/decoder/wind\n\nBardzo lubię takie porównania. Na dwóch zdjęciach chmur zmienia się zwykle wszystko. Światło, odległość, kawałek krajobrazu na dole. A ja akurat chciałbym pokazać komuś jedną małą różnicę na samej górze.\n\nStąd pomysł na rysunki chmur nad tym samym jeziorem. Przesuń granicę między nimi. Zobacz, co dzieje się z małymi wypukłościami na szczycie. Później przełącz na zdjęcia i spróbuj znaleźć ten szczegół na prawdziwym niebie.\nhttps://chmurnik.cloud/#/atlas/zestaw/congestus,calvus",
+      "linkedin": "W Chmurniku mam teraz lotnisko, nad którym mogę zatrzymać czas.\n\nPrzy ziemi odczytuję 8 węzłów. Po zmianie poziomu na 850 hPa widzę 30. Przy pasie wciąż wieje tak samo. Druga liczba w tym ćwiczeniu opisuje wiatr ponad kilometr wyżej.\n\nZależało mi, żeby osoba ucząca się czytać mapę mogła ruszyć jedną rzecz i od razu zobaczyć, co się zmieniło. Tak powstała filcowa dolina. Jest w niej miejsce na lotnisko, rzekę i grań, która wystaje ponad niektóre poziomy na mapie.\n\nNajbardziej lubię pytanie o puste pole. Czy skoro w górach zniknęła liczba, mogę wpisać zero?\n\nW „Jak czytać Windy” jest osiem warstw i po trzy zadania do każdej. To przygotowane przykłady do nauki. Na początek proponuję wiatr.\nhttps://chmurnik.cloud/#/layers/decoder/wind",
+      "threads": "Na mapie przy lotnisku mam 8 węzłów. Klikam raz i mam 30. Miejsce się zgadza, godzina też.\n\nGdyby ktoś zapytał, ile wieje przy pasie, którą liczbę byście podali? I gdzie spojrzelibyście najpierw?\n\nW Chmurniku można to sprawdzić na ćwiczebnej mapie.\n\nhttps://chmurnik.cloud/#/layers/decoder/wind",
+      "bluesky": "Na ćwiczebnej mapie Chmurnika oba odczyty z okładki są poprawne. Jeden przy lotnisku, drugi ponad kilometr wyżej. A co, jeśli na grani zamiast liczby pojawia się puste pole? Można wpisać zero? https://chmurnik.cloud/#/layers/decoder/wind",
+      "mastodon": "Na jednej z map w Chmurniku po wejściu na grań znika liczba. Wiatr ustał?\n\nW tym przykładzie góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Dlatego nie mogę wpisać tam zera. Bardzo lubię takie zagadki. Po jednej zaczynam uważniej przyglądać się całej mapie.\n\nNa początek proponuję zadanie z lotniskiem.\nhttps://chmurnik.cloud/#/layers/decoder/wind",
+      "x": "8 czy 30 węzłów? Obie liczby są z tego samego miejsca i z tej samej godziny. W nowej pracowni map w Chmurniku wystarczy ruszyć jedno ustawienie. https://chmurnik.cloud/#/layers/decoder/wind"
+    },
+    "revision": 1,
+    "status": "Do oceny autora",
+    "links": [
+      [
+        "Cała kampania",
+        "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-calosc.zip",
+        "Wszystkie formaty i teksty · ZIP · 12,3 MB"
+      ],
+      [
+        "Stories",
+        "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-stories.zip",
+        "10 JPG i linki do naklejek · ZIP · 3,8 MB"
+      ],
+      [
+        "Instagram",
+        "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-instagram.zip",
+        "10 plansz i opis · ZIP · 3,5 MB"
+      ],
+      [
+        "Facebook",
+        "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-facebook.zip",
+        "Okładka i post · ZIP · 266 kB"
+      ],
+      [
+        "LinkedIn",
+        "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-linkedin.zip",
+        "10 stron PDF i post · ZIP · 4,4 MB"
+      ],
+      [
+        "Krótkie wpisy",
+        "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-skrot.zip",
+        "Kwadrat i cztery wersje do wklejenia · ZIP · 441 kB"
+      ],
+      [
+        "Teksty i linki",
+        "kampanie/chmurnik-nad-pasem/paczki/chmurnik-nad-pasem-teksty.zip",
+        "Wszystkie kanały · ZIP · 19 kB"
+      ]
+    ],
+    "proofs": {
+      "instagram": [
+        "kampanie/chmurnik-nad-pasem/previews/instagram/01.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/02.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/03.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/04.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/05.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/06.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/07.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/08.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/09.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/instagram/10.jpg"
+      ],
+      "linkedin": [
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/01.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/02.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/03.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/04.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/05.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/06.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/07.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/08.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/09.jpg",
+        "kampanie/chmurnik-nad-pasem/previews/linkedin/10.jpg"
+      ],
+      "facebook": [
+        "kampanie/chmurnik-nad-pasem/previews/facebook/okladka.jpg"
+      ],
+      "square": [
+        "kampanie/chmurnik-nad-pasem/previews/uniwersalne/kwadrat.jpg"
+      ]
+    },
+    "coverAlt": "8 czy 30 węzłów? Filcowa dolina z lotniskiem nad rzeką i wysokimi górami.",
+    "comparison": {
+      "kind": "sky",
+      "title": "Zostawmy jezioro w spokoju.",
+      "body": "Kiedy oglądam dwie fotografie chmur, zmieniają się też światło, odległość i cała okolica. W atlasie mogłem zostawić to samo tło. Przełącz kilka razy i spójrz na samą górę chmury.",
+      "note": "Ilustracje z atlasu. Na zdjęciach tę różnicę trzeba już znaleźć samodzielnie.",
+      "variants": [
+        {
+          "label": "Congestus",
+          "caption": "Cumulus congestus. Na górze widać drobne wypukłości. Każda ma jeszcze dość wyraźny brzeg.",
+          "alt": "Chmura Cumulus congestus z wyraźnie oddzielonymi kłębami na szczycie. Na dole jezioro i domek.",
+          "src": "assets/porownania/congestus.webp",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "label": "Calvus",
+          "caption": "Cumulonimbus calvus. Nad tym samym jeziorem szczyt wieży wygląda tak, jakby ktoś go trochę rozmył.",
+          "alt": "Chmura Cumulonimbus calvus z gładszym zarysem u góry. Jezioro i domek są w tym samym miejscu.",
+          "src": "assets/porownania/calvus.webp",
+          "width": 1152,
+          "height": 768
+        }
+      ]
+    }
+  },
+  {
+    "id": "kosmiczne-teatr-cieni",
+    "hub": "wiciograwitacja",
+    "project": "Kosmiczne Laboratorium",
+    "color": "cosmic",
+    "title": "Jak powiększyć dinozaura?",
+    "subtitle": "Na początek wystarczą lampka, figurka i kawałek ściany. Potem przyda się jeszcze kaczka.",
+    "web": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+    "store": "https://apps.apple.com/pl/app/kosmiczne-laboratorium/id6808138806",
+    "version": "Kosmiczne Laboratorium 1.2.0",
+    "date": "2026-12-12",
+    "note": "Najpierw pokaż pierwszą planszę, a dopiero po odpowiedzi drugą. Jeśli macie pod ręką latarkę i figurkę, tę próbę można od razu powtórzyć na ścianie.",
+    "updates": [
+      [
+        "1.2.0 · Niebo",
+        "Na nowym, malowanym niebie można wybrać doświadczenie po obrazku. W każdej z 12 pracowni jest więcej miejsca na ruch palca.",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+        "Zobacz nowe niebo"
+      ],
+      [
+        "Najpierw ruch",
+        "Spinacz można przesunąć do magnesu, tor piłki obejrzeć przed rzutem, a samochodzik ustawić w wybranym miejscu na niebie.",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn",
+        "Wypróbuj magnes"
+      ],
+      [
+        "1.1.0 · Trzy doświadczenia",
+        "Do obserwatorium dołączyły Teatr cieni, Wahadła i Kręgi na wodzie. W misjach kamera podąża za lotem Apollo 13, Voyagera 2 i Galileo.",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments",
+        "Wybierz doświadczenie"
+      ]
+    ],
+    "sources": [
+      [
+        "Kosmiczne Laboratorium · historia wersji na iPhone’a i iPada",
+        "https://apps.apple.com/pl/app/kosmiczne-laboratorium/id6808138806"
+      ],
+      [
+        "Obserwatorium",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+      ],
+      [
+        "Teatr cieni",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows"
+      ],
+      [
+        "Wahadła",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#pendulums"
+      ],
+      [
+        "Fale na wodzie",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#ripples"
+      ],
+      [
+        "Doświadczenia",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments"
+      ],
+      [
+        "Magnes",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn"
+      ],
+      [
+        "Rzut",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=2#learn"
+      ],
+      [
+        "Kosmiczny plac zabaw",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab#play"
+      ],
+      [
+        "Voyager 2",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&mission=voyager2#play"
+      ]
+    ],
+    "credits": "Ilustracje oraz wycinki ekranów pochodzą z Kosmicznego Laboratorium. Głosy w aplikacji ∙ Iza Szela i Piotr Makowski. W tej serii wykorzystano statyczne obrazy, bez nagrań głosu.",
+    "typefaces": "Nunito · SIL Open Font License",
+    "cards": [
+      {
+        "number": 1,
+        "title": "Jak powiększyć dinozaura?",
+        "body": "Macie pod ręką latarkę i małą figurkę? Postawcie ją między światłem a ścianą. Chcecie, żeby cień sięgał sufitu. W którą stronę przesuniecie figurkę? Najpierw obstawcie.",
+        "label": "Otwórz Teatr cieni",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+        "alt": "Malowana figurka pomarańczowego dinozaura i lampka z Teatru cieni na tle nocnego nieba.",
+        "kind": "Ilustracja",
+        "signature": "aee01a9e2b7f485c4212"
+      },
+      {
+        "number": 2,
+        "title": "Bliżej lampy.",
+        "body": "W Kosmicznym Laboratorium możecie to zrobić palcem. Przesuńcie dinozaura w stronę światła. Cień rośnie, chociaż figurka cały czas mieści się w dłoni. A co zostanie, kiedy zgasimy lampę?",
+        "label": "Przesuń figurkę",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+        "alt": "Wycinek ekranu Teatru cieni. Dinozaur stoi między lampką a ekranem. Różne położenia można wypróbować w aplikacji.",
+        "kind": "Fragment ekranu",
+        "signature": "c2d6d6746c3caf745b4c"
+      },
+      {
+        "number": 3,
+        "title": "Chwilę bym tu poczekał.",
+        "body": "Na co dzień pracuję z dźwiękiem. Tutaj zależało mi, żeby po pytaniu była chwila ciszy. Żeby można było usłyszeć, co dziecko samo o tym myśli. I dać mu czas, żeby sprawdziło to po swojemu.",
+        "label": "Wybierz doświadczenie",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments",
+        "alt": "Pusta, oświetlona scena w ramie z ciemnych zasłon. To malowane tło Teatru cieni.",
+        "kind": "Ilustracja",
+        "signature": "416a10bccd04cfb5a7d4"
+      },
+      {
+        "number": 4,
+        "title": "Czy kaczka odpłynie?",
+        "body": "Dotknijcie wody daleko od kaczki. Fala do niej dotrze i co wtedy? W naszym stawie kaczka podskakuje i zostaje na miejscu. Warto jeszcze sprawdzić, co zrobi, kiedy spotkają się dwie fale.",
+        "label": "Puść falę na wodzie",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#ripples",
+        "alt": "Żółta kaczka pośród kręgów na wodzie. Na drugim brzegu widać oświetlone okno.",
+        "kind": "Fragment ekranu",
+        "signature": "dd254805422141482dcc"
+      },
+      {
+        "number": 5,
+        "title": "A tu już słyszę rytm.",
+        "body": "Ustawcie dwie nitki. Jedna ma 25 centymetrów, druga metr. Puśćcie obie kulki razem. Spróbujcie wystukać na stole, kiedy każda wraca. A teraz powtórzcie to na Księżycu.",
+        "label": "Puść oba wahadła",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#pendulums",
+        "alt": "W pracowni Wahadła nad górami wiszą dwie kulki na nitkach różnej długości.",
+        "kind": "Fragment ekranu",
+        "signature": "08ee6233e134426cd06c"
+      },
+      {
+        "number": 6,
+        "title": "Więcej miejsca na ręce.",
+        "body": "Przy takich zabawach na małym ekranie każdy centymetr się przydaje. Dlatego w każdej z dwunastu pracowni jest teraz więcej miejsca na ruch. A doświadczenie wybieracie prosto z malowanego nieba.",
+        "label": "Zobacz nowe niebo",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+        "alt": "Fragment nowego ekranu z ilustracjami piłki, magnesu, planet i Księżyca nad obserwatorium.",
+        "kind": "Fragment ekranu",
+        "signature": "9eb518e4d2b97da5d1ef"
+      },
+      {
+        "number": 7,
+        "title": "Co złapie magnes?",
+        "body": "Spróbujcie przeciągnąć spinacz w stronę magnesu. Potem wybierzcie inny przedmiot. Zanim go ruszycie, każde z Was może obstawić, czy tym razem zdarzy się to samo.",
+        "label": "Sprawdźcie magnes",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn",
+        "alt": "Na ekranie pracowni widać spinacz obok czerwono-niebieskiego magnesu w kształcie podkowy.",
+        "kind": "Fragment ekranu",
+        "signature": "f135d7e01b3d1482d040"
+      },
+      {
+        "number": 8,
+        "title": "Dokąd poleci piłka?",
+        "body": "Przed rzutem możecie już zobaczyć, jak zakręci tor piłki. Naciągnijcie procę i jeszcze przez chwilę nie puszczajcie. Co się stanie z linią, jeśli odciągniecie piłkę trochę w bok?",
+        "label": "Wypróbujcie rzut",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=2#learn",
+        "alt": "Od czerwonej piłki biegnie złoty przerywany łuk zakończony strzałką.",
+        "kind": "Ilustracja",
+        "signature": "8f76f39a208d455087b0"
+      },
+      {
+        "number": 9,
+        "title": "A samochód w kosmosie?",
+        "body": "Na kosmicznym placu zabaw możecie sami wybrać, skąd ruszy samochodzik. A jeśli chcecie zobaczyć, jak z przyciągania planet skorzystała prawdziwa sonda, poszukajcie Voyagera 2.",
+        "label": "Ustaw samochodzik",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab#play",
+        "alt": "Malowany czerwony samochodzik z antenką i silnikiem rakietowym na tle gwiazd.",
+        "kind": "Ilustracja",
+        "signature": "50edd19ae9ad8fc54341"
+      },
+      {
+        "number": 10,
+        "title": "Od czego zaczniecie?",
+        "body": "W Kosmicznym Laboratorium można polecieć do Saturna. A ja na początek zostawiłbym Wam tę małą figurkę i latarkę. Ciekaw jestem, jak wielki cień uda się Wam zrobić na własnej ścianie.",
+        "label": "Wróć do Teatru cieni",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+        "alt": "Pod rozgwieżdżonym niebem świeci okno obserwatorium na skraju lasu. Nad górami ostatnia łuna dnia.",
+        "kind": "Ilustracja",
+        "signature": "e7db603be34f7dd322cc"
+      }
+    ],
+    "captions": {
+      "instagram": "Jak zrobić wielkiego dinozaura z małej figurki?\n\nUstawcie ją między latarką a ścianą. W którą stronę przesunąć figurkę, żeby cień urósł? Bliżej światła czy bliżej ściany? Proponuję sprawdzić obie wersje.\n\nW Kosmicznym Laboratorium dodałem Teatr cieni, staw z kaczką i dwa wahadła. Przy wahadłach spróbujcie wystukać rytm na stole. A potem przełączcie grawitację na księżycową.\n\nZmieniło się też całe niebo nad obserwatorium. Wybieracie obrazek, a na ekranie jest więcej miejsca, żeby samemu przesunąć spinacz, ustawić samochodzik albo sprawdzić, dokąd poleci piłka.\n\nJeśli spróbujecie z latarką, dajcie znać, co u Was rzucało cień.",
+      "facebook": "Na co dzień pracuję z dźwiękiem. A jedną z rzeczy, na których najbardziej mi zależało w nowych doświadczeniach dla dzieci, była chwila ciszy po pytaniu.\n\nTrzymamy małego dinozaura między latarką a ścianą. W którą stronę go przesunąć, żeby cień urósł? W tym miejscu dobrze jest chwilę poczekać. Bardzo chętnie usłyszałbym, co na to dziecko.\n\nW Kosmicznym Laboratorium można już przesuwać figurkę palcem. Jest też staw, w którym sprawdzicie, czy fala zabierze kaczkę, i para wahadeł do wspólnego wystukiwania rytmu. Wszystko pod nowym, malowanym niebem.\n\nTu jest wejście do Teatru cieni.\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+      "linkedin": "Kiedy projektuję dźwięk, muszę wiedzieć, kiedy zostawić miejsce na ciszę. Przy pracy nad Kosmicznym Laboratorium podobnie zacząłem patrzeć na miejsce na ekranie.\n\nJeśli zadaniem dziecka jest przesunąć spinacz do magnesu, to na telefonie musi się jeszcze zmieścić jego palec. A gdy chce sprawdzić inny pomysł, przyda się miejsce na drugi ruch.\n\nW nowej wersji wszystkie dwanaście pracowni ma więcej miejsca na zabawę. Na malowanym niebie nad obserwatorium można wybrać doświadczenie. Tor piłki widać jeszcze przed rzutem, a samochodzik można postawić w wybranym miejscu.\n\nSą też trzy swobodne doświadczenia. W jednym z nich mała figurka potrafi wypełnić cieniem niemal całą scenę. Warto zgadnąć, jak to zrobić, zanim ruszy się palcem.\n\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows\n\nGłosów w Kosmicznym Laboratorium użyczają Iza Szela i Piotr Makowski.",
+      "threads": "Tu mam dla dorosłych bardzo odpowiedzialne zadanie. Trzymać latarkę. I wytrzymać chwilę bez podpowiadania.\n\nW którą stronę przesunąć małego dinozaura, żeby jego cień sięgał sufitu?\n\nJeśli nie macie figurki pod ręką, zostawiam otwarty Teatr cieni.\n\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+      "bluesky": "Mały dinozaur, lampka i kawałek ściany. Chcemy, żeby cień urósł. Przesuwamy figurkę bliżej lampy czy bliżej ściany? W Kosmicznym Laboratorium da się to sprawdzić jednym palcem. https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows",
+      "mastodon": "Po zabawie z cieniem dinozaura zajrzyjcie do wahadeł. Tu już się we mnie odzywa dźwiękowiec.\n\nUstawcie jedną nitkę na 25 centymetrów, drugą na metr. Puśćcie obie kulki razem. Spróbujcie wystukać na stole, kiedy każda wraca do miejsca, z którego ruszyła.\n\nA teraz przełączcie się na Księżyc. Co się stało z tempem?\n\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#pendulums",
+      "x": "Jak zrobić wielkiego dinozaura z małej figurki? Przyda się latarka i ściana. Można też spróbować w nowym Teatrze cieni w Kosmicznym Laboratorium. https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows"
+    },
+    "revision": 1,
+    "status": "Do oceny autora",
+    "links": [
+      [
+        "Cała kampania",
+        "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-calosc.zip",
+        "Wszystkie formaty i teksty · ZIP · 13,2 MB"
+      ],
+      [
+        "Stories",
+        "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-stories.zip",
+        "10 JPG i linki do naklejek · ZIP · 4,6 MB"
+      ],
+      [
+        "Instagram",
+        "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-instagram.zip",
+        "10 plansz i opis · ZIP · 3,6 MB"
+      ],
+      [
+        "Facebook",
+        "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-facebook.zip",
+        "Okładka i post · ZIP · 152 kB"
+      ],
+      [
+        "LinkedIn",
+        "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-linkedin.zip",
+        "10 stron PDF i post · ZIP · 4,6 MB"
+      ],
+      [
+        "Krótkie wpisy",
+        "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-skrot.zip",
+        "Kwadrat i cztery wersje do wklejenia · ZIP · 233 kB"
+      ],
+      [
+        "Teksty i linki",
+        "kampanie/kosmiczne-teatr-cieni/paczki/kosmiczne-teatr-cieni-teksty.zip",
+        "Wszystkie kanały · ZIP · 21 kB"
+      ]
+    ],
+    "proofs": {
+      "instagram": [
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/01.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/02.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/03.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/04.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/05.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/06.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/07.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/08.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/09.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/instagram/10.jpg"
+      ],
+      "linkedin": [
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/01.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/02.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/03.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/04.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/05.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/06.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/07.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/08.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/09.jpg",
+        "kampanie/kosmiczne-teatr-cieni/previews/linkedin/10.jpg"
+      ],
+      "facebook": [
+        "kampanie/kosmiczne-teatr-cieni/previews/facebook/okladka.jpg"
+      ],
+      "square": [
+        "kampanie/kosmiczne-teatr-cieni/previews/uniwersalne/kwadrat.jpg"
+      ]
+    },
+    "coverAlt": "Jak powiększyć dinozaura? Malowana figurka pomarańczowego dinozaura i lampka z Teatru cieni na tle nocnego nieba.",
+    "comparison": {
+      "kind": "phone",
+      "title": "Gdzie jest magnes?",
+      "body": "Wyobraź sobie, że dziecko chce sprawdzić, czy magnes przyciągnie spinacz. Ile musi przeczytać, zanim znajdzie magnes na ekranie?",
+      "note": "W obu ujęciach ekran telefonu ma ten sam rozmiar.",
+      "variants": [
+        {
+          "label": "Poprzedni ekran",
+          "caption": "Najpierw pytanie, przyciski i misja na start. Magnes to mały napis pod czwórką. Na dole mieszczą się tylko dwie pierwsze karty.",
+          "alt": "Poprzedni ekran wyboru. Pod nagłówkiem i opisem pojawiają się dwa pierwsze kafelki, Masa i Rzut.",
+          "src": "assets/porownania/oldsky.webp",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "label": "Nowe niebo",
+          "caption": "Teraz wystarczy dotknąć podkowy obok planety. Na jednym ekranie mieści się sześć dużych ilustracji.",
+          "alt": "Na malowanym, nocnym niebie nad obserwatorium widać sześć ilustracji. Magnes jest po prawej, w drugim rzędzie.",
+          "src": "assets/porownania/newsky.webp",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    }
+  },
+  {
+    "id": "mieszko-trzy-projekty",
+    "hub": "mieszko",
+    "project": "Mieszko",
+    "color": "author",
+    "title": "Gdzie ja mam patrzeć?",
+    "subtitle": "Dwie kropki nad nutami, jeden domek nad jeziorem i magnes na ekranie telefonu. Trzy drobiazgi z pracy nad moimi projektami.",
+    "web": "https://linktr.ee/mieszkomahboob",
+    "editorial": {
+      "date": "2026-12-12",
+      "title": "Czasem chcę się nauczyć dwóch sekund.",
+      "body": "W studiu mogę w kółko słuchać tych samych dwóch sekund. A kiedy siadam do pianina, żeby samemu spróbować to zagrać, po chwili orientuję się, że omijam akurat tę jedną nutę, dla której usiadłem.\n\nDlatego zrobiłem Pracownię harmonii. Dziś mogę sobie zapętlić dwa takty, zwolnić je i sprawdzić, co właściwie gra pianista. Ostatnio w jednym miejscu wystarczyło rozdzielić dwie nuty. Na papierze miały zabrzmieć razem. Na nagraniu słychać je po kolei.\n\nCo mają z tym wspólnego atlas chmur i doświadczenia dla dzieci?\n\nW Chmurniku zostawiam to samo lotnisko, tę samą godzinę i zmieniam wysokość. Przy pasie wieje 8 węzłów, kawałek wyżej już 30. W Kosmicznym Laboratorium zostawiam lampkę w spokoju, przesuwam małego dinozaura i jego cień nagle zajmuje całą scenę.\n\nChyba najbardziej lubię tę krótką chwilę, kiedy już mi się wydaje, że wiem, jak coś działa. A potem mogę to sprawdzić.\n\nPracownia harmonii\nhttps://harmony.mahboob.pl/?lang=pl\n\nChmurnik\nhttps://chmurnik.cloud/\n\nKosmiczne Laboratorium\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+    },
+    "version": "Grudzień 2026",
+    "date": "2026-12-12",
+    "note": "Te trzy plansze można pokazać razem albo osobno. Na każdej są dwa ujęcia, które warto porównać. Większe porównania znajdziesz na stronach trzech projektów w części „Co się zmieniło”.",
+    "related": [
+      {
+        "id": "harmonia-dwie-nuty",
+        "name": "Pracownia harmonii",
+        "hub": "pracownia-harmonii"
+      },
+      {
+        "id": "chmurnik-nad-pasem",
+        "name": "Chmurnik",
+        "hub": "chmurnik"
+      },
+      {
+        "id": "kosmiczne-teatr-cieni",
+        "name": "Kosmiczne Laboratorium",
+        "hub": "wiciograwitacja"
+      }
+    ],
+    "sources": [
+      [
+        "Mieszko Mahboob",
+        "https://linktr.ee/mieszkomahboob"
+      ],
+      [
+        "Początek „Sleigh Ride”",
+        "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl"
+      ],
+      [
+        "Dwie ilustracje w Chmurniku",
+        "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus"
+      ],
+      [
+        "Kosmiczne Laboratorium",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+      ],
+      [
+        "Co złapie magnes?",
+        "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn"
+      ]
+    ],
+    "credits": "Porównanie dwóch historycznych wersji paska akordów w Pracowni harmonii i dwóch ekranów wyboru w Kosmicznym Laboratorium. Dwie chmury z ilustrowanego atlasu Chmurnika. Ilustracje i wycinki ekranów pochodzą z projektów autora. W Kosmicznym Laboratorium głosów użyczają Iza Szela i Piotr Makowski.",
+    "typefaces": "Manrope · SIL Open Font License",
+    "cards": [
+      {
+        "number": 1,
+        "title": "Gdzie ja mam patrzeć?",
+        "body": "Gram z nut, zerkam na ręce i jeszcze mam liczyć kropki przy następnym akordzie? W Pracowni harmonii przeniosłem odliczanie pod ten akord, który właśnie gram. Widać, jak ubywa czerwieni.",
+        "label": "Włącz „Sleigh Ride”",
+        "link": "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+        "alt": "Dwa widoki tej samej chwili w „Sleigh Ride”. Na górze dwie kropki przy następnym akordzie. Na dole czerwony kolor wypełnia połowę pola obecnego akordu.",
+        "kind": "Porównanie ekranów",
+        "signature": "5da4b23b39f5ecc9153b"
+      },
+      {
+        "number": 2,
+        "title": "Po co ten domek?",
+        "body": "Spróbuj znaleźć różnicę na czubku chmury. W Chmurniku celowo zostawiłem to samo jezioro, wzgórze i domek. Na dwóch zdjęciach zwykle zmienia się wszystko naraz.",
+        "label": "Porównaj chmury",
+        "link": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus",
+        "alt": "Dwie ilustracje chmur nad tym samym jeziorem. Na pierwszej szczyt jest kłębiasty, na drugiej ma gładszy zarys.",
+        "kind": "Porównanie ilustracji",
+        "signature": "d898cbe909b10044d05a"
+      },
+      {
+        "number": 3,
+        "title": "Znajdź magnes.",
+        "body": "W Kosmicznym Laboratorium magnes był małym napisem pod czwórką. Teraz na niebie można go od razu pokazać palcem. Nawet jeśli jeszcze nie umie się czytać.",
+        "label": "Zajrzyj do obserwatorium",
+        "link": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+        "alt": "Ekrany telefonu tej samej wielkości. Po lewej tekst i małe przyciski. Po prawej duży magnes z dwoma spinaczami na tle nieba.",
+        "kind": "Porównanie ekranów",
+        "signature": "ca177cfaf3f4b4ecd10c"
+      }
+    ],
+    "captions": {
+      "instagram": "Te dwie kropki nad nutami wydawały mi się całkiem dobrym pomysłem. Potem usiadłem do pianina.\n\nCzytam nuty. Zerkam na ręce. Chcę wiedzieć, kiedy zmienić akord, a tu jeszcze trzeba policzyć kropki przy kolejnym akordzie. Na pierwszej planszy widać, co z nimi zrobiłem.\n\nNa drugiej popatrzcie na czubki chmur. A na trzeciej spróbujcie znaleźć magnes na obu ekranach.\n\nTrzy rzeczy, przy których ostatnio siedziałem. Pracownia harmonii, Chmurnik i Kosmiczne Laboratorium.",
+      "facebook": "Na obrazku pianista, chmura i dinozaur. Co to ma ze sobą wspólnego?\n\nKiedy gram, raz patrzę w nuty, raz na ręce. W Pracowni harmonii miałem jeszcze zerkać w prawo i liczyć kropki przy następnym akordzie. Teraz pod tym, który właśnie gram, ubywa czerwieni. Widzę kątem oka, ile mam czasu.\n\nW Chmurniku przy porównywaniu dwóch chmur zależało mi, żebyście patrzyli na sam czubek. Więc na obu rysunkach zostawiłem to samo jezioro i ten sam domek.\n\nA w Kosmicznym Laboratorium spróbujcie pokazać dziecku, gdzie jest magnes. Kiedyś trzeba było znaleźć napis pod czwórką. Dziś można go od razu wskazać palcem na niebie.\n\nTrzy zupełnie różne projekty. A ja za każdym razem wracam do tego samego pytania. Gdzie właściwie mam patrzeć?\n\nPracownia harmonii\nhttps://harmony.mahboob.pl/?lang=pl\n\nChmurnik\nhttps://chmurnik.cloud/\n\nKosmiczne Laboratorium\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+      "linkedin": "W studiu zdarza mi się słuchać w kółko tych samych dwóch sekund. Zmieniam jedno ustawienie i puszczam ten sam fragment jeszcze raz. Dopiero wtedy wiem, co właściwie zmieniłem.\n\nPrzy robieniu swoich aplikacji coraz częściej łapię się na tym samym.\n\nNa pierwszej stronie można zobaczyć dwa ujęcia Pracowni harmonii, zatrzymane dokładnie w tym samym miejscu. W jednym mam policzyć kropki przy następnym akordzie. W drugim widzę, ile zostało mi czasu na tym, który właśnie gram. Przy pianinie ta różnica jest dla mnie bardzo wyraźna.\n\nW Chmurniku nad tym samym jeziorem narysowane są dwie różne chmury. Zmienia się kształt wierzchołka. A w Kosmicznym Laboratorium można poszukać magnesu na starym i nowym ekranie telefonu.\n\nTu są wszystkie trzy porównania. Ciekaw jestem, którą różnicę najłatwiej zauważyć.\n\nPracownia harmonii\nhttps://harmony.mahboob.pl/?lang=pl\n\nChmurnik\nhttps://chmurnik.cloud/\n\nKosmiczne Laboratorium\nhttps://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+      "threads": "Co ma wspólnego pianista z domkiem nad jeziorem i małym dinozaurem?\n\nKiedy gram, chcę kątem oka zobaczyć, kiedy zmienić akord. Kiedy porównuję chmury, chcę patrzeć tylko na czubek. A kiedy dziecko ma sprawdzić, co stanie się z cieniem, musi najpierw znaleźć na ekranie swoją zabawkę.\n\nPrzy trzech różnych projektach wracało do mnie to samo pytanie. Gdzie ja mam właściwie patrzeć?\n\nhttps://linktr.ee/mieszkomahboob",
+      "bluesky": "Gram, zerkam w nuty, zerkam na ręce. A tu jeszcze były kropki do policzenia. Włączcie „Sleigh Ride” i zobaczcie, co się teraz dzieje z czerwonym polem. https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+      "mastodon": "W studiu lubię puścić ten sam fragment dwa razy i zmienić jedną rzecz. W Chmurniku zrobiłem podobnie. Zostawiłem na miejscu jezioro, domek i wzgórze. Podmieniłem chmurę.\n\nTu można kilka razy przejechać palcem po obrazku. Zwróćcie uwagę na sam czubek, a potem spróbujcie znaleźć tę różnicę na zdjęciach.\n\nhttps://chmurnik.cloud/#/atlas/zestaw/congestus,calvus",
+      "x": "W Pracowni harmonii zniknęły kropki nad nutami. W Chmurniku koniecznie chciałem zostawić pewien domek. A w Kosmicznym Laboratorium magnes widać teraz nawet z daleka. Trzy drobiazgi, które ułatwiają mi pokazanie, gdzie patrzeć. https://linktr.ee/mieszkomahboob"
+    },
+    "revision": 1,
+    "status": "Do oceny autora",
+    "links": [
+      [
+        "Cała kampania",
+        "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-calosc.zip",
+        "Wszystkie formaty i teksty · ZIP · 3,2 MB"
+      ],
+      [
+        "Stories",
+        "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-stories.zip",
+        "3 JPG i linki do naklejek · ZIP · 874 kB"
+      ],
+      [
+        "Instagram",
+        "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-instagram.zip",
+        "3 plansze i opis · ZIP · 817 kB"
+      ],
+      [
+        "Facebook",
+        "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-facebook.zip",
+        "Okładka i post · ZIP · 217 kB"
+      ],
+      [
+        "LinkedIn",
+        "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-linkedin.zip",
+        "3 strony PDF i post · ZIP · 1,0 MB"
+      ],
+      [
+        "Krótkie wpisy",
+        "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-skrot.zip",
+        "Kwadrat i cztery wersje do wklejenia · ZIP · 275 kB"
+      ],
+      [
+        "Teksty i linki",
+        "kampanie/mieszko-trzy-projekty/paczki/mieszko-trzy-projekty-teksty.zip",
+        "Wszystkie kanały · ZIP · 13 kB"
+      ]
+    ],
+    "proofs": {
+      "instagram": [
+        "kampanie/mieszko-trzy-projekty/previews/instagram/01.jpg",
+        "kampanie/mieszko-trzy-projekty/previews/instagram/02.jpg",
+        "kampanie/mieszko-trzy-projekty/previews/instagram/03.jpg"
+      ],
+      "linkedin": [
+        "kampanie/mieszko-trzy-projekty/previews/linkedin/01.jpg",
+        "kampanie/mieszko-trzy-projekty/previews/linkedin/02.jpg",
+        "kampanie/mieszko-trzy-projekty/previews/linkedin/03.jpg"
+      ],
+      "facebook": [
+        "kampanie/mieszko-trzy-projekty/previews/facebook/okladka.jpg"
+      ],
+      "square": [
+        "kampanie/mieszko-trzy-projekty/previews/uniwersalne/kwadrat.jpg"
+      ]
+    },
+    "coverAlt": "Gdzie ja mam patrzeć? Trzy kadry z projektów Mieszka. Fortepian, filcowa chmura i pomarańczowy dinozaur."
+  },
+  {
     "id": "zabhop-po-drodze",
     "project": "ŻabHop",
     "hub": "gdzie-zaba",

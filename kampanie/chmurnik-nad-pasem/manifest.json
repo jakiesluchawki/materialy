@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 2,
+  "project": "Chmurnik",
+  "id": "chmurnik-nad-pasem",
+  "topic": "8 czy 30 węzłów?",
+  "web": "https://chmurnik.cloud/",
+  "version": 1,
+  "status": "Do oceny autora",
+  "asOf": "2026-12-12",
+  "release": "Chmurnik 1.6",
+  "sources": [
+    [
+      "Chmurnik · historia wersji na iPhone’a i iPada",
+      "https://apps.apple.com/pl/app/chmurnik/id6782159027"
+    ],
+    [
+      "Mapy i warstwy",
+      "https://chmurnik.cloud/#/layers"
+    ],
+    [
+      "Jak czytać Windy · wiatr",
+      "https://chmurnik.cloud/#/layers/decoder/wind"
+    ],
+    [
+      "Jak czytać Windy · piętra chmur",
+      "https://chmurnik.cloud/#/layers/decoder/cloud-bands"
+    ],
+    [
+      "Dwie ilustracje",
+      "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus"
+    ],
+    [
+      "Dwie fotografie w atlasie",
+      "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus/zdjecia"
+    ],
+    [
+      "Narysuj chmurę",
+      "https://chmurnik.cloud/#/atlas/rysuj"
+    ],
+    [
+      "Po zmroku · zorza",
+      "https://chmurnik.cloud/#/atlas/noc/aurora"
+    ]
+  ],
+  "channels": [
+    "Stories",
+    "Instagram",
+    "Facebook",
+    "LinkedIn",
+    "Threads, X, Bluesky i Mastodon",
+    "Teksty",
+    "Podgląd"
+  ],
+  "credits": "Filcowe krajobrazy, chmury i przekrój doliny to ilustracje z Chmurnika. Fragmenty aplikacji pochodzą z ekranów ćwiczeń. Para zdjęć jest dostępna w atlasie pod podanym adresem. Żadna fotografia z atlasu nie jest częścią tej paczki. Materiał edukacyjny, na przykładzie fikcyjnego lotniska.",
+  "typography": "Fraunces i Manrope · SIL Open Font License",
+  "linkZone": [
+    240,
+    1570,
+    600,
+    112
+  ],
+  "files": [
+    {
+      "file": "stories/01.jpg",
+      "bytes": 580735,
+      "sha256": "2a940706363aa25a4932a65f4d52bfb30865af87012f0cbfd7b09e33e7d5adba",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Filcowa dolina z lotniskiem nad rzeką i wysokimi górami. 8 czy 30 węzłów? Na mapie przy lotnisku mam 8 węzłów. Zmieniam jedno ustawienie. W tym samym miejscu pojawia się 30. Godzina się zgadza. Ile w takim razie wieje przy pasie?",
+      "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind",
+      "sticker": "Sprawdź na mapie",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 66561,
+      "sha256": "5375c948deb9baf11c6995a6e5f0ead9b97f48dfef34c08cc0d9a5703cefb06c",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/01.jpg",
+      "bytes": 537915,
+      "sha256": "3b4be43d6234a08163991b08f9f29680a43890b3be24823afd25037def0c7f06",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Filcowa dolina z lotniskiem nad rzeką i wysokimi górami. 8 czy 30 węzłów? Na mapie przy lotnisku mam 8 węzłów. Zmieniam jedno ustawienie. W tym samym miejscu pojawia się 30. Godzina się zgadza. Ile w takim razie wieje przy pasie?",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/01.jpg",
+      "bytes": 61098,
+      "sha256": "408df4c1f0b5a7d356dfc9ccbea986f5988412198aa4c2e5b096189e1ee412ba",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 309221,
+      "sha256": "b3c6141ee66d2c5f00319bd874588b0c4b81444655e892dce04dedfbc3c051c0",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Filcowy przyrząd na różowym tle. Wstęgi na różnych wysokościach obrazują przepływ powietrza. Gdzie teraz patrzę? To jedna z zagadek, które dodałem do Chmurnika. Na ćwiczebnej mapie wybieram lotnisko. Pierwszą liczbę odczytuję 10 metrów nad ziemią. Potem przełączam na 850 hPa.",
+      "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind",
+      "sticker": "Wybierz 850 hPa",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 42577,
+      "sha256": "6636322b8d8d229774dc9203de9ef6e41c322783b28348736687ff66b9133003",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/02.jpg",
+      "bytes": 283613,
+      "sha256": "52f337e1c0e3f8ddc84079056cf4c7e5a55c828866aa2af6326964a0da739494",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Filcowy przyrząd na różowym tle. Wstęgi na różnych wysokościach obrazują przepływ powietrza. Gdzie teraz patrzę? To jedna z zagadek, które dodałem do Chmurnika. Na ćwiczebnej mapie wybieram lotnisko. Pierwszą liczbę odczytuję 10 metrów nad ziemią. Potem przełączam na 850 hPa.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/02.jpg",
+      "bytes": 38797,
+      "sha256": "95d45b90608da015fbd586721592e2706c63212b6ff89866d166e20cf1b68f96",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 305356,
+      "sha256": "cebb2e1974651af08e2a956c10aa1b6fc8446054f1c026b7ca9e8becc2656f1d",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Przekrój filcowej doliny od nisko położonego pasa po ośnieżony szczyt. Przy pasie dalej 8. Te 30 węzłów też się zgadza. Tyle wieje wyżej. W tym przykładzie ciśnienie 850 hPa wypada mniej więcej 1160 metrów nad lotniskiem. Właśnie tam przeniosłem się jednym kliknięciem.",
+      "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind",
+      "sticker": "Zobacz drugi odczyt",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 37321,
+      "sha256": "a73d130c956b117c389ac04f48cb206555aa00c63f7ae2489b01681421c93a21",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/03.jpg",
+      "bytes": 304666,
+      "sha256": "75aed0f5f0f4adfb1ca5216af365af7cb8750957e6344f71798a14d1d737564a",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Przekrój filcowej doliny od nisko położonego pasa po ośnieżony szczyt. Przy pasie dalej 8. Te 30 węzłów też się zgadza. Tyle wieje wyżej. W tym przykładzie ciśnienie 850 hPa wypada mniej więcej 1160 metrów nad lotniskiem. Właśnie tam przeniosłem się jednym kliknięciem.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/03.jpg",
+      "bytes": 38231,
+      "sha256": "af1ffeac7248b46d4ced13b1a6d0c15a73680ab94b360c163ed76ba00d5e7521",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/04.jpg",
+      "bytes": 348525,
+      "sha256": "5eb744cbf9d30fe6fecd4b420473959916f39efaeda2c06a1b6c90a35574ae82",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 4,
+      "alt": "Na filcowej ilustracji szczyty gór wyrastają ponad warstwę chmur. A tu wiatr ustał? W kolejnym zadaniu na grani w ogóle znika liczba. Kusi, żeby wpisać zero. Tyle że góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Tu mapa nie ma czego pokazać.",
+      "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind",
+      "sticker": "Przejdź do zadań",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/04.jpg",
+      "bytes": 49575,
+      "sha256": "90c3bdac3dd2de55129cf4e624d1041084a60d5ae58fa43fcca054afad151bbe",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/04.jpg",
+      "order": 4,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/04.jpg",
+      "bytes": 337519,
+      "sha256": "0ead3d29ffe14a19f5c96f3f740b63388723a7ad3ad4da1f308ef598b5c91c9d",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 4,
+      "alt": "Na filcowej ilustracji szczyty gór wyrastają ponad warstwę chmur. A tu wiatr ustał? W kolejnym zadaniu na grani w ogóle znika liczba. Kusi, żeby wpisać zero. Tyle że góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Tu mapa nie ma czego pokazać.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/04.jpg",
+      "bytes": 46846,
+      "sha256": "7e34db86649a9120ed585238fd21caa80a30d6f1c42318e02587662b0e88efe3",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/04.jpg",
+      "order": 4,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/05.jpg",
+      "bytes": 309287,
+      "sha256": "501a322d259394480a91190d42476eccae615dc8ba2c18d71aed3a0d7c97dfad",
+      "channel": "Stories",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 5,
+      "alt": "Wycinek ekranu z ćwiczeniem o zachmurzeniu. Mapa podaje różne wartości dla lotniska, przełęczy oraz grani. Po co mi ta dolina? Kiedy zmieniam naraz godzinę, miejsce i wysokość, sam mogę się pogubić. Dlatego dodałem „Własną mapę”. Tu w filcowej dolinie zmieniam tylko piętro chmur. Spójrz na liczby.",
+      "storyLink": "https://chmurnik.cloud/#/layers/decoder/cloud-bands",
+      "sticker": "Sprawdź piętra chmur",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/05.jpg",
+      "bytes": 44724,
+      "sha256": "711ef9953d243e585d27499684ff02d60b4ffda65c9f1fce7a8b5f5681a4d8d0",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/05.jpg",
+      "order": 5,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/05.jpg",
+      "bytes": 308032,
+      "sha256": "465bc5a92f8c02cfb116fa1092ad8a61049489c4649b375e2ae816e89d56bb2b",
+      "channel": "Instagram",
+      "type": "Fragment ekranu",
+      "originalLayout": true,
+      "order": 5,
+      "alt": "Wycinek ekranu z ćwiczeniem o zachmurzeniu. Mapa podaje różne wartości dla lotniska, przełęczy oraz grani. Po co mi ta dolina? Kiedy zmieniam naraz godzinę, miejsce i wysokość, sam mogę się pogubić. Dlatego dodałem „Własną mapę”. Tu w filcowej dolinie zmieniam tylko piętro chmur. Spójrz na liczby.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/05.jpg",
+      "bytes": 45324,
+      "sha256": "0ca7c2a0cb598e1a03125e8b50583faa8274c185610ec4c9a313872b2d0b71d6",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/05.jpg",
+      "order": 5,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/06.jpg",
+      "bytes": 412738,
+      "sha256": "8248da03fa41683d25c2161941153f36132848faa439ec369202b9a2dca4a574",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 6,
+      "alt": "Ilustracja Cumulus congestus. Na szczycie wysokiej wieży nad jeziorem odcinają się osobne kłęby. Zapamiętaj czubek. Z chmurami miałem podobny pomysł. Na dwóch zdjęciach zwykle różni się wszystko, od światła po krajobraz. Dlatego na rysunkach zostawiłem to samo jezioro. Popatrz na drobne wypukłości u góry.",
+      "storyLink": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus",
+      "sticker": "Zobacz obie chmury",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/06.jpg",
+      "bytes": 47884,
+      "sha256": "a5ed98e00be73c371b6238d8a6f85ac46d065e85b1a298b32717496f2592e5ff",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/06.jpg",
+      "order": 6,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/06.jpg",
+      "bytes": 353156,
+      "sha256": "7bc4c39bdeb8e8091d89f12250b96ee2ffbdd72913bdb43dd62178722ea5e22c",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 6,
+      "alt": "Ilustracja Cumulus congestus. Na szczycie wysokiej wieży nad jeziorem odcinają się osobne kłęby. Zapamiętaj czubek. Z chmurami miałem podobny pomysł. Na dwóch zdjęciach zwykle różni się wszystko, od światła po krajobraz. Dlatego na rysunkach zostawiłem to samo jezioro. Popatrz na drobne wypukłości u góry.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/06.jpg",
+      "bytes": 42365,
+      "sha256": "4cb79dbabb384d1ecf089f64cb6b98cee5282fe3812714e22cfd8e6153176883",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/06.jpg",
+      "order": 6,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/07.jpg",
+      "bytes": 384893,
+      "sha256": "f7654fb52ae63a63bc8c080e2e9386ccb4c3cdc821907d8312c24faa1727a873",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 7,
+      "alt": "Ilustracja Cumulonimbus calvus nad tym samym jeziorem. U góry wieży widać gładszy zarys. A teraz? Jezioro jest na miejscu. Domek też. Za to u góry zacierają się kontury. Właśnie tego szczegółu szukam, kiedy porównuję Cumulus congestus z Cumulonimbus calvus. Cofnij o jedną planszę.",
+      "storyLink": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus/zdjecia",
+      "sticker": "Porównaj z fotografiami",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/07.jpg",
+      "bytes": 44443,
+      "sha256": "0c3b48873e29065573a20d0c658a7c595cf5282fd7ccd9422a7cb158c3184fb3",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/07.jpg",
+      "order": 7,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/07.jpg",
+      "bytes": 326268,
+      "sha256": "fd48af823c644b31a84c7a7bd6d3c49ad355560656274e3c1fc8835306de2e35",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 7,
+      "alt": "Ilustracja Cumulonimbus calvus nad tym samym jeziorem. U góry wieży widać gładszy zarys. A teraz? Jezioro jest na miejscu. Domek też. Za to u góry zacierają się kontury. Właśnie tego szczegółu szukam, kiedy porównuję Cumulus congestus z Cumulonimbus calvus. Cofnij o jedną planszę.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/07.jpg",
+      "bytes": 39486,
+      "sha256": "2cc4fae3175e3df1e830620cd5e6189f880ba1ee3c85a7fcd1465f678a74de4b",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/07.jpg",
+      "order": 7,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/08.jpg",
+      "bytes": 378327,
+      "sha256": "b1ee3d39615f08b26e1708a41fb1422aa306d41b2b8257d5e37e8c0492eae77e",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 8,
+      "alt": "Jasna chmura o kształcie spłaszczonej soczewki nad jeziorem. Teraz Twoja kolej. W ćwiczeniu „Narysuj chmurę” możesz zacząć od samego kształtu. Zbuduj chmurę z dostępnych elementów, spróbuj ją nazwać i dopiero wtedy sprawdź, które cechy podpowiadają odpowiedź.",
+      "storyLink": "https://chmurnik.cloud/#/atlas/rysuj",
+      "sticker": "Narysuj chmurę",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/08.jpg",
+      "bytes": 47219,
+      "sha256": "266e20a9675e0e961623b2a4a825c01025ba87b9ac031f5d83c4d9869f707b89",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/08.jpg",
+      "order": 8,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/08.jpg",
+      "bytes": 357213,
+      "sha256": "4105a0a4b35bce7e995376961422ad0bc9e9559690f66fe3847f123431214dd3",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 8,
+      "alt": "Jasna chmura o kształcie spłaszczonej soczewki nad jeziorem. Teraz Twoja kolej. W ćwiczeniu „Narysuj chmurę” możesz zacząć od samego kształtu. Zbuduj chmurę z dostępnych elementów, spróbuj ją nazwać i dopiero wtedy sprawdź, które cechy podpowiadają odpowiedź.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/08.jpg",
+      "bytes": 45250,
+      "sha256": "1682593e7e5d76446a716eac9e9e868648839ec07508e3d59441610ea2da6811",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/08.jpg",
+      "order": 8,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/09.jpg",
+      "bytes": 418336,
+      "sha256": "9756949d0379d1b587667604bbead5e6c9909b750033403e02a6dd745e3b3938",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 9,
+      "alt": "Zielone pasma zorzy nad jeziorem. W białym domku na wzgórzu pali się światło. A po zmroku? Na tym samym wzgórzu zapala się światło w oknie. W części „Po zmroku” można przyjrzeć się zorzy. A potem przejść do obłoków srebrzystych i zobaczyć, jak inaczej wyglądają na nocnym niebie.",
+      "storyLink": "https://chmurnik.cloud/#/atlas/noc/aurora",
+      "sticker": "Zajrzyj po zmroku",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/09.jpg",
+      "bytes": 47276,
+      "sha256": "0cf7a1a59829225ec872fc9bd758407a4aad74bd0525a6832707018baae2c2a2",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/09.jpg",
+      "order": 9,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/09.jpg",
+      "bytes": 368666,
+      "sha256": "10e4f6353f23595f1ad0126ba51c7e782906c9b032a8e6ceb75b3fbf4922654f",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 9,
+      "alt": "Zielone pasma zorzy nad jeziorem. W białym domku na wzgórzu pali się światło. A po zmroku? Na tym samym wzgórzu zapala się światło w oknie. W części „Po zmroku” można przyjrzeć się zorzy. A potem przejść do obłoków srebrzystych i zobaczyć, jak inaczej wyglądają na nocnym niebie.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/09.jpg",
+      "bytes": 42495,
+      "sha256": "b1a0b7ae681daa55f07b81a8418cd1e6aec81753937fdb2ea462229c965b706e",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/09.jpg",
+      "order": 9,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/10.jpg",
+      "bytes": 309549,
+      "sha256": "5acdcad40baecaa6fdf12bf4fcf45519b372eebab91a8e88123f22b19935f064",
+      "channel": "Stories",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 10,
+      "alt": "Detal ilustrowanej makiety z pasem startowym, hangarem i rękawem do obserwacji wiatru. Zacznij od jednej zmiany. Wróć na lotnisko i wybierz „Własną mapę”. Tym razem zostaw wysokość w spokoju i zmień tylko godzinę. Jak myślisz, wiatr przy pasie osłabnie czy się wzmocni?",
+      "storyLink": "https://chmurnik.cloud/#/layers/decoder/wind",
+      "sticker": "Wypróbuj Chmurnik",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/10.jpg",
+      "bytes": 41414,
+      "sha256": "4b2b33908974723e4dfa2622a0cd2cfb73850058b13d369d78101f33bd6a63f0",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/10.jpg",
+      "order": 10,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/10.jpg",
+      "bytes": 307492,
+      "sha256": "784289c702f1d3680f28a252016af551c991d5ec33034647c65f48b508320843",
+      "channel": "Instagram",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "order": 10,
+      "alt": "Detal ilustrowanej makiety z pasem startowym, hangarem i rękawem do obserwacji wiatru. Zacznij od jednej zmiany. Wróć na lotnisko i wybierz „Własną mapę”. Tym razem zostaw wysokość w spokoju i zmień tylko godzinę. Jak myślisz, wiatr przy pasie osłabnie czy się wzmocni?",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/10.jpg",
+      "bytes": 41822,
+      "sha256": "d99f08b6fc49d00473c8eb37dc1f1790c361fd2b24dc2f2aaad3234b3ba94871",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/10.jpg",
+      "order": 10,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "facebook/okladka.jpg",
+      "bytes": 262257,
+      "sha256": "1775becf9aaec7283e1abbd635c4abfaca2971145bc5f1c4206646b7fd2bae14",
+      "channel": "Facebook",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "8 czy 30 węzłów? Filcowa dolina z lotniskiem nad rzeką i wysokimi górami.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "previews/facebook/okladka.jpg",
+      "bytes": 51676,
+      "sha256": "5041e58b7a07edead1a3acd3258dde1239281c43ecfc490f721a053815b44692",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "facebook/okladka.jpg",
+      "width": 700,
+      "height": 368
+    },
+    {
+      "file": "uniwersalne/kwadrat.jpg",
+      "bytes": 435700,
+      "sha256": "162e3a8372868641ab6b932ee5dffcf4e309d0e6fc783412a769a941c05810aa",
+      "channel": "Threads, X, Bluesky i Mastodon",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "8 czy 30 węzłów? Filcowa dolina z lotniskiem nad rzeką i wysokimi górami.",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "previews/uniwersalne/kwadrat.jpg",
+      "bytes": 47941,
+      "sha256": "60699053d0f5bfc67a7f9f1074be95843ab92fd1c6ed9200033a0e633c5caca7",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "uniwersalne/kwadrat.jpg",
+      "width": 460,
+      "height": 460
+    },
+    {
+      "file": "linkedin/chmurnik-nad-pasem.pdf",
+      "bytes": 4345093,
+      "sha256": "e749f583825f3d9a513afd11c7a9142979bb6f7507ceaccf0064811893243555",
+      "channel": "LinkedIn",
+      "pages": 10,
+      "type": "Dokument z linkami",
+      "alt": "Ta sama godzina, to samo lotnisko i dwa odczyty wiatru. W tej zagadce wystarczy zauważyć jedną zmianę."
+    },
+    {
+      "file": "previews/linkedin/01.jpg",
+      "bytes": 53662,
+      "sha256": "e5d9bc5ff40aed06474a777d174d64878cdce75eaa62df682a92f7d32859489a",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 1,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/02.jpg",
+      "bytes": 34831,
+      "sha256": "bdb0dd50e2cdb5977ca1701554743e5a3d654b86f58bc15cc11adba9a98ed228",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 2,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/03.jpg",
+      "bytes": 34312,
+      "sha256": "c3ac5cd0a6babf986ee8b5e6379238efd5db129b5f157b63d76cd499b61cafc3",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 3,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/04.jpg",
+      "bytes": 40762,
+      "sha256": "2bbcff0da56244af3fd2f72368eafc48dd86cb284b29e2c045b002a6b173556c",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 4,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/05.jpg",
+      "bytes": 39913,
+      "sha256": "e4ffddd8008db12a1eac2596c4aaf44118aff263cd59987d1aeddd37ba8af9e6",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 5,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/06.jpg",
+      "bytes": 37066,
+      "sha256": "e6604d9a942015d42ac742e2e09f139dbf7a97d28dab4621925020ca91ed54db",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 6,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/07.jpg",
+      "bytes": 34548,
+      "sha256": "e845d2ab167fe9a50c7afa7959aec73e682bc782613019183f2214e254e29252",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 7,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/08.jpg",
+      "bytes": 38845,
+      "sha256": "e2bf3e45719e6c5ea190847e712ea104aa1fed49b65069c5fbcc89aac896521e",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 8,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/09.jpg",
+      "bytes": 37765,
+      "sha256": "fea1e5d510d62f2d00f0a1dae31452d9804f4d36aa72ad9f0cfda0c40e25723e",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 9,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/10.jpg",
+      "bytes": 36801,
+      "sha256": "91d3133c69f6f969b9fb8989b73c898e07a8222c696bbd3e4a0a8cce496848c6",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/chmurnik-nad-pasem.pdf",
+      "page": 10,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 7848,
+      "sha256": "affc3313c5048bbf154e0966052bbeda2abe621ee75c782592283a8b860b181f",
+      "type": "Opisy dostępności"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 4212,
+      "sha256": "e633b6b6758818f8f9d17909c723b0a3b4e41439f15c74c94abf56060feab756",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/instagram.txt",
+      "bytes": 599,
+      "sha256": "98975f6857951512fe3a0b4069875bd6bcc5a5a8a84e79ce3389f0d313317777",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/facebook.txt",
+      "bytes": 782,
+      "sha256": "c1622c09df0a2535792b14c1ab17d125fb1948e7d9faff4655350af90b5bb278",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/linkedin.txt",
+      "bytes": 786,
+      "sha256": "1ecfbbe2b7ba1cfee5a3cf098ed6f7d782c7982dd47736a3740b206fb23baf94",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/threads.txt",
+      "bytes": 310,
+      "sha256": "d4daa359373b0fed1732db351ff5b0115164ce4687453786e41cf190a39d8f96",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/bluesky.txt",
+      "bytes": 246,
+      "sha256": "d5ac3949a14bcef48dcbd4b1a2933cb0a7e14b6ef75ec653f439a553b058a827",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/mastodon.txt",
+      "bytes": 381,
+      "sha256": "efc68d0c5946ce4e71fc8c335262176c3e2cd2f98cdef4d66d0467d40251d4fa",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/x.txt",
+      "bytes": 195,
+      "sha256": "4bf77f64921c3851ecb7d064b1fa190ed8fa339dd438a9b66760d468a6994b65",
+      "type": "Tekst"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 1095,
+      "sha256": "94362f9b2e41e660a5d423d701b1ef0977a3e02670891bac76387c0e2c613933",
+      "type": "Tekst"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 1071,
+      "sha256": "916316e3be8ad1abdeb7495bf808a9d48961f19a829ffd3f98573d70419be9ea",
+      "type": "Tekst"
+    },
+    {
+      "file": "paczki/chmurnik-nad-pasem-calosc.zip",
+      "bytes": 12305808,
+      "sha256": "0b039bdd7ab6c15827115dadfeaffc3a221e7f8353d415931da5180ff8feecbe",
+      "type": "Archiwum ZIP",
+      "channel": "Cała kampania",
+      "included": [
+        "stories/01.jpg",
+        "instagram/01.jpg",
+        "stories/02.jpg",
+        "instagram/02.jpg",
+        "stories/03.jpg",
+        "instagram/03.jpg",
+        "stories/04.jpg",
+        "instagram/04.jpg",
+        "stories/05.jpg",
+        "instagram/05.jpg",
+        "stories/06.jpg",
+        "instagram/06.jpg",
+        "stories/07.jpg",
+        "instagram/07.jpg",
+        "stories/08.jpg",
+        "instagram/08.jpg",
+        "stories/09.jpg",
+        "instagram/09.jpg",
+        "stories/10.jpg",
+        "instagram/10.jpg",
+        "facebook/okladka.jpg",
+        "uniwersalne/kwadrat.jpg",
+        "linkedin/chmurnik-nad-pasem.pdf",
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/chmurnik-nad-pasem-stories.zip",
+      "bytes": 3768947,
+      "sha256": "924d84e8cb05422eecbaeadc92ab3258931af1a41c604db117d077b55825a362",
+      "type": "Archiwum ZIP",
+      "channel": "Stories",
+      "included": [
+        "stories/01.jpg",
+        "stories/02.jpg",
+        "stories/03.jpg",
+        "stories/04.jpg",
+        "stories/05.jpg",
+        "stories/06.jpg",
+        "stories/07.jpg",
+        "stories/08.jpg",
+        "stories/09.jpg",
+        "stories/10.jpg",
+        "teksty/stories-linki.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/chmurnik-nad-pasem-instagram.zip",
+      "bytes": 3492285,
+      "sha256": "a5b538f28535aae5fbb882bf03de73133f1503f942d3e7ee93640eac9afb5137",
+      "type": "Archiwum ZIP",
+      "channel": "Instagram",
+      "included": [
+        "instagram/01.jpg",
+        "instagram/02.jpg",
+        "instagram/03.jpg",
+        "instagram/04.jpg",
+        "instagram/05.jpg",
+        "instagram/06.jpg",
+        "instagram/07.jpg",
+        "instagram/08.jpg",
+        "instagram/09.jpg",
+        "instagram/10.jpg",
+        "teksty/instagram.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/chmurnik-nad-pasem-facebook.zip",
+      "bytes": 265899,
+      "sha256": "502a50cd0db913e63fdd3232d03e4f2386ad66578ec7baa1aa1ea0afa0cc2129",
+      "type": "Archiwum ZIP",
+      "channel": "Facebook",
+      "included": [
+        "facebook/okladka.jpg",
+        "teksty/facebook.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/chmurnik-nad-pasem-linkedin.zip",
+      "bytes": 4352382,
+      "sha256": "1ce308e02edc0949c99d0ee6c3129f2a0538deeceeee2cbe15e43bbd0f4532f0",
+      "type": "Archiwum ZIP",
+      "channel": "LinkedIn",
+      "included": [
+        "linkedin/chmurnik-nad-pasem.pdf",
+        "teksty/linkedin.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/chmurnik-nad-pasem-skrot.zip",
+      "bytes": 440025,
+      "sha256": "c6d39db80e77ed8c82819e57c717f5867ac88b95312c18b575f5c92119025ecb",
+      "type": "Archiwum ZIP",
+      "channel": "Krótkie wpisy",
+      "included": [
+        "uniwersalne/kwadrat.jpg",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/chmurnik-nad-pasem-teksty.zip",
+      "bytes": 18755,
+      "sha256": "756e2470b4b893e7ece6c9a4f493e39b77d8282ef37a8365747868ca36602365",
+      "type": "Archiwum ZIP",
+      "channel": "Teksty i linki",
+      "included": [
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    }
+  ]
+}

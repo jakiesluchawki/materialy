@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 2,
+  "project": "Mieszko",
+  "id": "mieszko-trzy-projekty",
+  "topic": "Gdzie ja mam patrzeć?",
+  "web": "https://linktr.ee/mieszkomahboob",
+  "version": 1,
+  "status": "Do oceny autora",
+  "asOf": "2026-12-12",
+  "release": "Grudzień 2026",
+  "sources": [
+    [
+      "Mieszko Mahboob",
+      "https://linktr.ee/mieszkomahboob"
+    ],
+    [
+      "Początek „Sleigh Ride”",
+      "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl"
+    ],
+    [
+      "Dwie ilustracje w Chmurniku",
+      "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus"
+    ],
+    [
+      "Kosmiczne Laboratorium",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/"
+    ],
+    [
+      "Co złapie magnes?",
+      "https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn"
+    ]
+  ],
+  "channels": [
+    "Stories",
+    "Instagram",
+    "Facebook",
+    "LinkedIn",
+    "Threads, X, Bluesky i Mastodon",
+    "Teksty",
+    "Podgląd"
+  ],
+  "credits": "Porównanie dwóch historycznych wersji paska akordów w Pracowni harmonii i dwóch ekranów wyboru w Kosmicznym Laboratorium. Dwie chmury z ilustrowanego atlasu Chmurnika. Ilustracje i wycinki ekranów pochodzą z projektów autora. W Kosmicznym Laboratorium głosów użyczają Iza Szela i Piotr Makowski.",
+  "typography": "Manrope · SIL Open Font License",
+  "linkZone": [
+    240,
+    1570,
+    600,
+    112
+  ],
+  "files": [
+    {
+      "file": "stories/01.jpg",
+      "bytes": 204048,
+      "sha256": "5da4b23b39f5ecc9153b46a282fac0837d8a07416e6cda648e10e5c17661f211",
+      "channel": "Stories",
+      "type": "Porównanie ekranów",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Dwa widoki tej samej chwili w „Sleigh Ride”. Na górze dwie kropki przy następnym akordzie. Na dole czerwony kolor wypełnia połowę pola obecnego akordu. Gdzie ja mam patrzeć? Gram z nut, zerkam na ręce i jeszcze mam liczyć kropki przy następnym akordzie? W Pracowni harmonii przeniosłem odliczanie pod ten akord, który właśnie gram. Widać, jak ubywa czerwieni.",
+      "storyLink": "https://harmony.mahboob.pl/sleigh-ride?petla=1-2&tempo=50&zrodlo=original&papier=wiersz&widok=piano&lang=pl",
+      "sticker": "Włącz „Sleigh Ride”",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/01.jpg",
+      "bytes": 37653,
+      "sha256": "92112184952cf47929ce957a6f26c2ad05c63daf9c56675dd50b0eadf67015e7",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/01.jpg",
+      "bytes": 195993,
+      "sha256": "c0610b8cb5eeed007b50ab47b69506cef94657124161bf6facc3cb69dc765ebf",
+      "channel": "Instagram",
+      "type": "Porównanie ekranów",
+      "originalLayout": true,
+      "order": 1,
+      "alt": "Dwa widoki tej samej chwili w „Sleigh Ride”. Na górze dwie kropki przy następnym akordzie. Na dole czerwony kolor wypełnia połowę pola obecnego akordu. Gdzie ja mam patrzeć? Gram z nut, zerkam na ręce i jeszcze mam liczyć kropki przy następnym akordzie? W Pracowni harmonii przeniosłem odliczanie pod ten akord, który właśnie gram. Widać, jak ubywa czerwieni.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/01.jpg",
+      "bytes": 37018,
+      "sha256": "1f1e39f9b481b75e198a0322aef6f4fcc76f66c90b31b66e2a680f190e2043a9",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/01.jpg",
+      "order": 1,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/02.jpg",
+      "bytes": 358006,
+      "sha256": "d898cbe909b10044d05a9a26ad3d6baa1a7e24bcfb0f1f43288c922b12782ee2",
+      "channel": "Stories",
+      "type": "Porównanie ilustracji",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Dwie ilustracje chmur nad tym samym jeziorem. Na pierwszej szczyt jest kłębiasty, na drugiej ma gładszy zarys. Po co ten domek? Spróbuj znaleźć różnicę na czubku chmury. W Chmurniku celowo zostawiłem to samo jezioro, wzgórze i domek. Na dwóch zdjęciach zwykle zmienia się wszystko naraz.",
+      "storyLink": "https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus",
+      "sticker": "Porównaj chmury",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/02.jpg",
+      "bytes": 42597,
+      "sha256": "5962ee3d071b3c6748dc307a6b1f2043aa5557d0e3675c19addc8800d9348bd2",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/02.jpg",
+      "bytes": 349215,
+      "sha256": "b39c7c241c805af906bececa6bdc4edb6129835e69bdee802c62781f5d83d31e",
+      "channel": "Instagram",
+      "type": "Porównanie ilustracji",
+      "originalLayout": true,
+      "order": 2,
+      "alt": "Dwie ilustracje chmur nad tym samym jeziorem. Na pierwszej szczyt jest kłębiasty, na drugiej ma gładszy zarys. Po co ten domek? Spróbuj znaleźć różnicę na czubku chmury. W Chmurniku celowo zostawiłem to samo jezioro, wzgórze i domek. Na dwóch zdjęciach zwykle zmienia się wszystko naraz.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/02.jpg",
+      "bytes": 41710,
+      "sha256": "70aa3b630be51728a066457c417c03ce5502ca880bf38a3942ecd88f081ef262",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/02.jpg",
+      "order": 2,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "stories/03.jpg",
+      "bytes": 305177,
+      "sha256": "ca177cfaf3f4b4ecd10c056a27993468db9d2f9733c2e905fe1a995ba08c0351",
+      "channel": "Stories",
+      "type": "Porównanie ekranów",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Ekrany telefonu tej samej wielkości. Po lewej tekst i małe przyciski. Po prawej duży magnes z dwoma spinaczami na tle nieba. Znajdź magnes. W Kosmicznym Laboratorium magnes był małym napisem pod czwórką. Teraz na niebie można go od razu pokazać palcem. Nawet jeśli jeszcze nie umie się czytać.",
+      "storyLink": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/",
+      "sticker": "Zajrzyj do obserwatorium",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "previews/stories/03.jpg",
+      "bytes": 45468,
+      "sha256": "c68a8408f2f83f07403ba62d65ac00430e8878057a1cbfdddb875a24aff1c47e",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "stories/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "instagram/03.jpg",
+      "bytes": 266594,
+      "sha256": "97c7b5e40d200b1355593033408be89738305091b0d69ca7f27a2fde49707a6e",
+      "channel": "Instagram",
+      "type": "Porównanie ekranów",
+      "originalLayout": true,
+      "order": 3,
+      "alt": "Ekrany telefonu tej samej wielkości. Po lewej tekst i małe przyciski. Po prawej duży magnes z dwoma spinaczami na tle nieba. Znajdź magnes. W Kosmicznym Laboratorium magnes był małym napisem pod czwórką. Teraz na niebie można go od razu pokazać palcem. Nawet jeśli jeszcze nie umie się czytać.",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "previews/instagram/03.jpg",
+      "bytes": 39717,
+      "sha256": "62737a08b72af209800d3cb60b2892251525c5dde9f96f676b73c93f3fb416fc",
+      "type": "Miniatura",
+      "channel": "Podgląd",
+      "source": "instagram/03.jpg",
+      "order": 3,
+      "width": 405,
+      "height": 506
+    },
+    {
+      "file": "facebook/okladka.jpg",
+      "bytes": 212307,
+      "sha256": "433176415022277382b3e1e8b70b22d99630b76cc9bdd2892fdedc4f6c7ffec5",
+      "channel": "Facebook",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "Gdzie ja mam patrzeć? Trzy kadry z projektów Mieszka. Fortepian, filcowa chmura i pomarańczowy dinozaur.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "previews/facebook/okladka.jpg",
+      "bytes": 38272,
+      "sha256": "e2662050bf289816deb8b52361072028b53bedcce810fc1197fe2b13ef69e749",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "facebook/okladka.jpg",
+      "width": 700,
+      "height": 368
+    },
+    {
+      "file": "uniwersalne/kwadrat.jpg",
+      "bytes": 269596,
+      "sha256": "1a34a8dd903f714c72491fb343b52ab01f91ef1953009d02ca76726d5674c561",
+      "channel": "Threads, X, Bluesky i Mastodon",
+      "type": "Ilustracja",
+      "originalLayout": true,
+      "alt": "Gdzie ja mam patrzeć? Trzy kadry z projektów Mieszka. Fortepian, filcowa chmura i pomarańczowy dinozaur.",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "previews/uniwersalne/kwadrat.jpg",
+      "bytes": 29732,
+      "sha256": "d903aae057c0e715689579b9014a4c70bbee00ba6b730aa888caf610d96f92eb",
+      "channel": "Podgląd",
+      "type": "Podgląd okładki",
+      "source": "uniwersalne/kwadrat.jpg",
+      "width": 460,
+      "height": 460
+    },
+    {
+      "file": "linkedin/mieszko-trzy-projekty.pdf",
+      "bytes": 1015573,
+      "sha256": "d3f2a163e5d3722f7405dd8d4854c5d6d88bcfad7e0c5414b47827dcf940b0ca",
+      "channel": "LinkedIn",
+      "pages": 3,
+      "type": "Dokument z linkami",
+      "alt": "Dwie kropki nad nutami, jeden domek nad jeziorem i magnes na ekranie telefonu. Trzy drobiazgi z pracy nad moimi projektami."
+    },
+    {
+      "file": "previews/linkedin/01.jpg",
+      "bytes": 34960,
+      "sha256": "242c473013fbd5e3e0063c1a62ae570673faef3d86b48eec14b00e8b80e366cd",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/mieszko-trzy-projekty.pdf",
+      "page": 1,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/02.jpg",
+      "bytes": 37931,
+      "sha256": "c8a8c3d6207b75826cb883cdc99599a1fefa1d7fbc8744f2487bebd6a5238d84",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/mieszko-trzy-projekty.pdf",
+      "page": 2,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "previews/linkedin/03.jpg",
+      "bytes": 37534,
+      "sha256": "e4a312fc8aca79badf4b88d282fbf46dbd6c76dd1a4b60348c60d57155d415f7",
+      "channel": "Podgląd",
+      "type": "Strona PDF",
+      "source": "linkedin/mieszko-trzy-projekty.pdf",
+      "page": 3,
+      "width": 406,
+      "height": 540
+    },
+    {
+      "file": "ALT-TEXT.json",
+      "bytes": 2910,
+      "sha256": "5d7709b5ded8c611cfe1729c6133451121a0beff0da2026a4bf35e468c5d9434",
+      "type": "Opisy dostępności"
+    },
+    {
+      "file": "teksty/stories-linki.txt",
+      "bytes": 1648,
+      "sha256": "97a2219103666b99071ac671cdb0ed46e993086786b90da69e5a389d47cb9eb3",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/instagram.txt",
+      "bytes": 485,
+      "sha256": "7e4e07c643864bb44670204c471cc83be7cb246dc74e9f3e8d78b867635337e9",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/facebook.txt",
+      "bytes": 935,
+      "sha256": "c0d754ee781d9f79823ec4452aa605a72f05eb1a854fee59efedec9ce23be981",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/linkedin.txt",
+      "bytes": 1020,
+      "sha256": "b5ce8930d5c9354d3b63bdcd0d938c4ca5a5e96216dfedd94299b569f9daaccf",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/threads.txt",
+      "bytes": 437,
+      "sha256": "5099ac2e20fc9f7121f7e18f0b193dff0274789df8199ca3344b323d00847b6d",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/bluesky.txt",
+      "bytes": 269,
+      "sha256": "6bf3eac5e95f3ca12b261e4a49aafc2efae201f2ad607c468c498d22d9af8221",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/mastodon.txt",
+      "bytes": 382,
+      "sha256": "6734bf7975cec6a72c93e9f916aac8b67022497a43008052cd0937c7b17da308",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/x.txt",
+      "bytes": 269,
+      "sha256": "44f73eb32af8618ebbfdfe2a37802182adca232ac335a45692c78aa48a5ae164",
+      "type": "Tekst"
+    },
+    {
+      "file": "teksty/trzy-projekty.txt",
+      "bytes": 1115,
+      "sha256": "68f9bc1fcdfd0d7f3d33b50dc5806dc1b691c09b4e27f9a7a6246c7e3de532fd",
+      "type": "Tekst"
+    },
+    {
+      "file": "PUBLIKACJA.txt",
+      "bytes": 1220,
+      "sha256": "35e03d42be18585247dca01fe5a92ee994c5820c40c08e978b6569714fc3fd79",
+      "type": "Tekst"
+    },
+    {
+      "file": "ZRODLA.txt",
+      "bytes": 938,
+      "sha256": "30196b750f7d925b756991bb5d66fb9084aff5c67a493c1b877eea08eb53aca5",
+      "type": "Tekst"
+    },
+    {
+      "file": "paczki/mieszko-trzy-projekty-calosc.zip",
+      "bytes": 3190509,
+      "sha256": "311ee9dbecc4999618c0329fb924a38b7f9aea4b910553b6177f3b482c5e7803",
+      "type": "Archiwum ZIP",
+      "channel": "Cała kampania",
+      "included": [
+        "stories/01.jpg",
+        "instagram/01.jpg",
+        "stories/02.jpg",
+        "instagram/02.jpg",
+        "stories/03.jpg",
+        "instagram/03.jpg",
+        "facebook/okladka.jpg",
+        "uniwersalne/kwadrat.jpg",
+        "linkedin/mieszko-trzy-projekty.pdf",
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "teksty/trzy-projekty.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/mieszko-trzy-projekty-stories.zip",
+      "bytes": 873223,
+      "sha256": "efc23734d64638b924208f142e39e30eb8723f39e2defcd4d0e99a5d12340c9d",
+      "type": "Archiwum ZIP",
+      "channel": "Stories",
+      "included": [
+        "stories/01.jpg",
+        "stories/02.jpg",
+        "stories/03.jpg",
+        "teksty/stories-linki.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/mieszko-trzy-projekty-instagram.zip",
+      "bytes": 816361,
+      "sha256": "b33b074ab1b9fdb9e746b4a6c95b5b2d394f510033f9b34067deb7942f165d22",
+      "type": "Archiwum ZIP",
+      "channel": "Instagram",
+      "included": [
+        "instagram/01.jpg",
+        "instagram/02.jpg",
+        "instagram/03.jpg",
+        "teksty/instagram.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/mieszko-trzy-projekty-facebook.zip",
+      "bytes": 216123,
+      "sha256": "e38e5f36b33fe9d21349fe2d4dada1d807dcddb0a2d5d654639c05bd6f30bba9",
+      "type": "Archiwum ZIP",
+      "channel": "Facebook",
+      "included": [
+        "facebook/okladka.jpg",
+        "teksty/facebook.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/mieszko-trzy-projekty-linkedin.zip",
+      "bytes": 1020584,
+      "sha256": "4233e1222615648381df063906093b4653f0d70efb2d651e233467cb1061ca84",
+      "type": "Archiwum ZIP",
+      "channel": "LinkedIn",
+      "included": [
+        "linkedin/mieszko-trzy-projekty.pdf",
+        "teksty/linkedin.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/mieszko-trzy-projekty-skrot.zip",
+      "bytes": 274167,
+      "sha256": "bf399c65b87831622567338cebcbd7e6b5a6b04b7b99abe58450ef9f017033ed",
+      "type": "Archiwum ZIP",
+      "channel": "Krótkie wpisy",
+      "included": [
+        "uniwersalne/kwadrat.jpg",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    },
+    {
+      "file": "paczki/mieszko-trzy-projekty-teksty.zip",
+      "bytes": 12982,
+      "sha256": "bcf5e1e1fb36fc23401cdbdb956f7edb39622739f5d8608eb12d84842c894408",
+      "type": "Archiwum ZIP",
+      "channel": "Teksty i linki",
+      "included": [
+        "teksty/stories-linki.txt",
+        "teksty/instagram.txt",
+        "teksty/facebook.txt",
+        "teksty/linkedin.txt",
+        "teksty/threads.txt",
+        "teksty/bluesky.txt",
+        "teksty/mastodon.txt",
+        "teksty/x.txt",
+        "teksty/trzy-projekty.txt",
+        "PUBLIKACJA.txt",
+        "ZRODLA.txt",
+        "ALT-TEXT.json"
+      ]
+    }
+  ]
+}

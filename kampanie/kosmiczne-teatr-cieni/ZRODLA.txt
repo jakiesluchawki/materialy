@@ -1,0 +1,39 @@
+Kosmiczne Laboratorium   /   Jak powiększyć dinozaura?
+Do oceny autora · wersja robocza 1 · 2026-12-12
+
+Ilustracje oraz wycinki ekranów pochodzą z Kosmicznego Laboratorium. Głosy w aplikacji ∙ Iza Szela i Piotr Makowski. W tej serii wykorzystano statyczne obrazy, bez nagrań głosu.
+
+Nunito · SIL Open Font License
+
+Stan materiału z 12 grudnia 2026
+Kosmiczne Laboratorium 1.2.0
+
+Kosmiczne Laboratorium · historia wersji na iPhone’a i iPada
+https://apps.apple.com/pl/app/kosmiczne-laboratorium/id6808138806
+
+Obserwatorium
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/
+
+Teatr cieni
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#shadows
+
+Wahadła
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#pendulums
+
+Fale na wodzie
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments#ripples
+
+Doświadczenia
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=experiments
+
+Magnes
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=4#learn
+
+Rzut
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&discovery=2#learn
+
+Kosmiczny plac zabaw
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab#play
+
+Voyager 2
+https://jakiesluchawki.github.io/kosmiczne-laboratorium/?screen=lab&mission=voyager2#play

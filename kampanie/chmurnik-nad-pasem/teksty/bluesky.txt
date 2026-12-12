@@ -1,0 +1,1 @@
+Na ćwiczebnej mapie Chmurnika oba odczyty z okładki są poprawne. Jeden przy lotnisku, drugi ponad kilometr wyżej. A co, jeśli na grani zamiast liczby pojawia się puste pole? Można wpisać zero? https://chmurnik.cloud/#/layers/decoder/wind

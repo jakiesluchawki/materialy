@@ -1,0 +1,6 @@
+Na jednej z map w Chmurniku po wejściu na grań znika liczba. Wiatr ustał?
+
+W tym przykładzie góra wystaje ponad poziom, na którym próbuję odczytać wiatr. Dlatego nie mogę wpisać tam zera. Bardzo lubię takie zagadki. Po jednej zaczynam uważniej przyglądać się całej mapie.
+
+Na początek proponuję zadanie z lotniskiem.
+https://chmurnik.cloud/#/layers/decoder/wind

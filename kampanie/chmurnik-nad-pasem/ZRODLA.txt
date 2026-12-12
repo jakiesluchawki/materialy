@@ -1,0 +1,33 @@
+Chmurnik   /   8 czy 30 węzłów?
+Do oceny autora · wersja robocza 1 · 2026-12-12
+
+Filcowe krajobrazy, chmury i przekrój doliny to ilustracje z Chmurnika. Fragmenty aplikacji pochodzą z ekranów ćwiczeń. Para zdjęć jest dostępna w atlasie pod podanym adresem. Żadna fotografia z atlasu nie jest częścią tej paczki. Materiał edukacyjny, na przykładzie fikcyjnego lotniska.
+
+Fraunces i Manrope · SIL Open Font License
+
+Stan materiału z 12 grudnia 2026
+Chmurnik 1.6
+
+Chmurnik · historia wersji na iPhone’a i iPada
+https://apps.apple.com/pl/app/chmurnik/id6782159027
+
+Mapy i warstwy
+https://chmurnik.cloud/#/layers
+
+Jak czytać Windy · wiatr
+https://chmurnik.cloud/#/layers/decoder/wind
+
+Jak czytać Windy · piętra chmur
+https://chmurnik.cloud/#/layers/decoder/cloud-bands
+
+Dwie ilustracje
+https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus
+
+Dwie fotografie w atlasie
+https://chmurnik.cloud/#/atlas/zestaw/congestus,calvus/zdjecia
+
+Narysuj chmurę
+https://chmurnik.cloud/#/atlas/rysuj
+
+Po zmroku · zorza
+https://chmurnik.cloud/#/atlas/noc/aurora
